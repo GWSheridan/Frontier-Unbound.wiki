@@ -1,0 +1,17 @@
+# Commands and backups
+
+| Command | What it does |
+| --- | --- |
+| `/frontier stats` | Shows current stage, border width, FXP and the next threshold. |
+| `/frontier leaderboard` | Lists up to ten player contributions. |
+| `/frontier admin activate` | Explains activation for an existing world. |
+| `/frontier admin activate confirm` | Activates Frontier after checking the starting column and online player positions. |
+| `/frontier admin validate` | Validates the settings file for future activations. |
+| `/frontier admin export` | Exports the active settings snapshot into the world directory. |
+| `/frontier admin backup` | Creates a timestamped progression backup. |
+| `/frontier admin difficulty <preset> [confirm]` | Changes the preset when the world's difficulty lock permits it. |
+| `/frontier admin addxp <amount> [player]` | Grants FXP and optionally credits one player's contribution. |
+
+Administrator commands require the server's administrative command permission.
+
+The main progression file is `data/frontierunbound/progression.json` inside the world directory. Export and backup commands write beside it. Keep full world backups as well as Frontier snapshots. If a progression file cannot be read, preserve it and inspect the server log before repairing a copy.
