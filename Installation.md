@@ -2,6 +2,8 @@
 
 Frontier Unbound 0.1.0-alpha.2 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
 
+Download the JAR for your loader from the [0.1.0-alpha.2 prerelease](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.2). It includes SHA-256 checksums for the three JARs.
+
 | Loader | Install |
 | --- | --- |
 | NeoForge | Install [NeoForge 26.3.0.118](https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.118/) and add the JAR ending in `-neoforge.jar` to `mods`. |
