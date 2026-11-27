@@ -4,6 +4,6 @@ Install the loader's Minecraft 26.3 server with Java 25. Place the matching Fron
 
 For a fresh world, put any [server settings](Difficulty-and-configuration) in `config/frontierunbound.json` before the first startup. The server log records the selected starting column after successful activation.
 
-An existing world stays inactive until an administrator confirms activation. Test activation on a copy, since a narrow starting border can block access to players' bases. Choose a suitable `startingWidth` before activation, and have online players gather within that territory. Use `/frontier admin activate` for the warning and `/frontier admin activate confirm` when ready.
+An existing world stays inactive until an administrator confirms activation. Test activation on a copy, since a narrow starting border can block access to players' bases. Choose a suitable `startingWidth` for Classic or Directional. Chunk Unlocks begins in a single column. Have online players gather within the starting territory before running `/frontier admin activate confirm`.
 
-Frontier XP is cooperative. Everyone contributes to the same world milestone, and `/frontier leaderboard` shows individual contributions. In both modes, Frontier controls Overworld territory. A Directional world requires a compatible Frontier Unbound client on every connection. [Directional expansion](Directional-expansion)
+Frontier XP is cooperative. Everyone contributes to the same world milestone, and `/frontier leaderboard` shows individual contributions. Frontier territory applies in the Overworld. Directional and Chunk Unlocks require a compatible Frontier Unbound client on every connection. [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks)

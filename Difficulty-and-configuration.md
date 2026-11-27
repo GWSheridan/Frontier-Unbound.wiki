@@ -21,6 +21,15 @@ Start with the complete [bundled preset](https://github.com/GWSheridan/Frontier-
 
 Set `difficultyLock` to `UNLOCKED` for administrator changes, `SOFT` to require the command's `confirm` argument, or `PERMANENT` to prevent in-game difficulty changes. Review a permanent lock before activation.
 
-Set `expansionMode` to `CLASSIC` or `DIRECTIONAL` in a preset before creating or activating a world. Older presets default to Classic. Classic uses `animationTicks` for automatic growth. Directional applies each confirmed extension immediately and uses `maximumWidth` to cap the total growth allocated across both axes. An active world's mode is stored with its progression. [Directional expansion](Directional-expansion)
+Set `expansionMode` to `CLASSIC`, `DIRECTIONAL`, or `CHUNK` before creating or activating a world. Older presets default to Classic. Classic uses `animationTicks` for automatic growth. Directional applies each confirmed extension immediately and uses `maximumWidth` to cap the total growth across both axes. Chunk Unlocks uses a one-column start and the settings below. Each active world's mode and rules are saved with its progression. [Directional expansion](Directional-expansion)
+
+| Setting in `chunkRules` | Default | Effect |
+| --- | --- | --- |
+| `bootstrapCost` | `2` | Spendable FXP to open the full starting chunk. |
+| `cost` | `6` | Spendable FXP per neighbouring chunk. |
+| `maxChunks` | `1024` | Total chunks, including the starting chunk. Accepts values from 1 to 4096. |
+| `adjacency` | `EDGE` | Require a shared edge. `EDGE_OR_CORNER` also allows a shared corner. |
+
+Both prices are positive whole numbers. Difficulty adjusts world stage thresholds. Chunk prices come directly from `chunkRules`. [Chunk Unlocks](Chunk-Unlocks)
 
 Reward rules are read in order. Use an exact registry ID, a `#namespace:tag` for a tagged registry, `namespace:*` for every eligible entry in one mod, or `*` to match all eligible entries. Set `dimension` when a rule applies only in a specific dimension. The first matching rule supplies the reward, including a reward of zero.

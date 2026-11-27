@@ -7,7 +7,7 @@ In singleplayer, choose **Create New World** and set the Minecraft options you w
 ## Casual Player
 
 1. Choose one of the seven Frontier difficulties, or choose **Custom** and enter a Frontier XP multiplier. The time estimate uses the default progression. The final review shows the actual FXP requirement for the selected preset.
-2. Enter a starting width in blocks. The default **1 × 1** territory begins in one column. Choose **Classic** for automatic square expansion or **Directional** to select an edge for each expansion. The starter kit is available while the territory is under 16 blocks wide. Select a difficulty lock.
+2. Choose **Classic** for automatic square expansion, **Directional** to select an edge for each expansion, or **Chunk Unlocks** to purchase neighbouring chunks on a map. Classic and Directional accept a starting width in blocks. Chunk Unlocks always starts with one column. Select a starter kit preference and difficulty lock.
 3. Choose **Review** and check the settings. A new Permanent lock requires **Lock and Create**. **Back** lets you revise the choices before creating the world.
 
 ![The Casual Player setup shows Directional expansion selected for a 1-block starting territory](images/setup-territory.png)
@@ -15,6 +15,10 @@ In singleplayer, choose **Create New World** and set the Minecraft options you w
 ![The review confirms Normal difficulty, a 1 by 1 starting territory, and Directional expansion](images/setup-review.png)
 
 When the world opens, use `/frontier stats` to check your difficulty and territory. [Getting started](Getting-started)
+
+![The territory screen shows Chunk Unlocks selected and a single starting column](images/chunk-setup.png)
+
+Follow the map walkthrough to unlock your first full chunk. [Chunk Unlocks](Chunk-Unlocks)
 
 ## Modpack Developer
 

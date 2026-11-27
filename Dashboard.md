@@ -6,6 +6,8 @@ Press **M** while playing or open **Options → Frontier Dashboard**. To change 
 
 The Dashboard shows your current world stage, Overworld territory size and origin, earned and spendable FXP, and your personal contribution. In Classic it shows the next square size. In Directional it shows how many blocks the next edge extension adds. Choose **Plan Expansion** to preview it. [Directional expansion](Directional-expansion)
 
+In a Chunk Unlocks world, the Dashboard and optional HUD show your territory as a starting column or a chunk count. The progress bar uses spendable FXP. Select **Chunk Map** to inspect the territory, select neighbours, and confirm purchases. [Chunk Unlocks](Chunk-Unlocks)
+
 The dashboard uses progression sent by the world you're playing in. On a dedicated server, both the client and server need a compatible Frontier Unbound build. An existing world needs to activate Frontier progression before the dashboard shows stats.
 
 ## Optional progress HUD

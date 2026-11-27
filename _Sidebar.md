@@ -5,6 +5,7 @@
 - [World setup](World-setup)
 - [Getting started](Getting-started)
 - [Directional expansion](Directional-expansion)
+- [Chunk Unlocks](Chunk-Unlocks)
 - [Frontier Dashboard and HUD](Dashboard)
 - [Frontier notifications](Notifications)
 - [Dedicated servers](Dedicated-servers)
