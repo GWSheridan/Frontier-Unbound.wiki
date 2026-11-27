@@ -2,6 +2,8 @@
 
 Territory expansions and newly reached stages appear in the top-left corner for five seconds. These are automatic notices. Run `/frontier stats` whenever you want the full progression details in chat.
 
+The optional progress HUD has separate settings for an always-visible readout during play. [Dashboard and HUD](Dashboard)
+
 ![The default top-left overlay says Territory expanded and shows a 5 by 5 border](images/notification-overlay.png)
 
 Open **Pause Menu → Options → Frontier Notifications**. The live preview shows where the notice will appear as you change each control.
