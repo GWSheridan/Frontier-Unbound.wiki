@@ -38,7 +38,7 @@ Reward rules are read in order. Use an exact registry ID, a `#namespace:tag` for
 
 ## World upgrade tree
 
-From 0.1.0-alpha.10, set `upgrades` to a list of node definitions in a world preset. The list replaces the bundled catalogue. An empty list disables world upgrades. Leave the field absent to use the six bundled upgrades. Export an active default world with `/frontier admin export` for a full example.
+Set `upgrades` to a list of node definitions in a world preset. The list replaces the bundled catalogue. An empty list disables world upgrades. Leave the field absent to use the eight bundled upgrades in 0.1.0-alpha.11. Export an active default world with `/frontier admin export` for a full example.
 
 ```json
 "upgrades": [
@@ -70,14 +70,16 @@ From 0.1.0-alpha.10, set `upgrades` to a list of node definitions in a world pre
 | `id` | Unique lowercase letters, numbers, and underscores. Up to 40 characters |
 | `name` | Display name up to 48 characters |
 | `branch` | `EXPANSION`, `MINING`, `AGRICULTURE`, `COMBAT`, `EXPLORATION`, `PROTECTION`, `DIMENSIONS`, `FORTUNE`, `AUTOMATION`, or `MASTERY` |
-| `tier` | `BASIC` or `REINFORCED` |
+| `tier` | `BASIC`, `REINFORCED`, or `ADVANCED` |
 | `price` | Positive whole amount of spendable world FXP |
-| `effect` and `value` | `CHUNK_DISCOUNT` with 1–90 percent, or `MINING_BONUS` or `HARVEST_BONUS` with 1–100 bonus FXP |
+| `effect` and `value` | `CHUNK_DISCOUNT` with 1–90 percent. `MINING_BONUS`, `HARVEST_BONUS`, `COMBAT_BONUS`, and `BIOME_BONUS` take 1–100 bonus FXP |
 | `requires` | Up to eight unique upgrade IDs present in the list. Cycles and missing IDs are rejected |
 
 The catalogue supports up to 128 definitions. It is saved with the world at activation. Run `/frontier admin validate` on a server preset or import it through **Modpack Developer** during world setup. A legacy `surveyUpgrade` still supplies the price and discount of Survey Lines when the preset omits `upgrades`.
 
-Each effect uses the strongest purchased value. Chunk discounts require Chunk Unlocks and round down to whole FXP savings. An upgrade stays unavailable if it would leave the chunk price unchanged. Mining and harvest bonuses apply only to eligible Overworld rewards. [Frontier Nexus and World Upgrades](Frontier-Nexus)
+Each effect uses the strongest purchased value. Chunk discounts require Chunk Unlocks and round down to whole FXP savings. An upgrade stays unavailable if it would leave the chunk price unchanged. Mining, harvest, combat, and biome bonuses apply only to Overworld actions that already earn FXP. Biome discovery still pays once per biome.
+
+When alpha.11 opens a save with the exact bundled alpha.10 catalogue, it adds Vanguard Discipline and Cartographer's Log. Previous purchases and other custom catalogues carry forward. [Frontier Nexus and World Upgrades](Frontier-Nexus)
 
 ## Survey Lines
 

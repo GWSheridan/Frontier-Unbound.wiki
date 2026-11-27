@@ -8,7 +8,7 @@ Earn Frontier XP through survival play to expand the Overworld. Origins starts w
 
 The optional Dimension Progression setting gives the Nether and the End their own territory and FXP. Modpack presets can configure other dimensions and choose how their progression relates to the Overworld. [Dimension progression and portal travel](Dimension-progression)
 
-Craft a Basic or Reinforced Frontier Nexus to open the World Dashboard, Territory Map, and World Upgrade Tree. Buy world upgrades in Expansion, Mining, and Agriculture. [Frontier Nexus and World Upgrades](Frontier-Nexus)
+Craft a Frontier Nexus to open the World Dashboard, Territory Map, and World Upgrade Tree. The Advanced tier unlocks the first Combat and Exploration upgrades. [Frontier Nexus and World Upgrades](Frontier-Nexus)
 
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.
 
