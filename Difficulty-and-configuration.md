@@ -15,6 +15,8 @@ The alpha has seven presets and a Custom multiplier. Estimated hours in the orig
 
 Frontier difficulty controls FXP thresholds independently of Minecraft's combat difficulty. Changing a preset preserves the highest unlocked milestone.
 
+When creating a singleplayer world, choose Casual Player to set difficulty in the game or Modpack Developer to import and export presets. [World setup guide](World-setup)
+
 Start with the complete [bundled preset](https://github.com/GWSheridan/Frontier-Unbound/blob/main/common/src/main/resources/data/frontierunbound/default-settings.json). Save it as `config/frontierunbound.json` and edit the fields for your next world. Use `/frontier admin validate` to check the proposed file. At activation, the server saves a copy with that world's progression.
 
 Set `difficultyLock` to `UNLOCKED` for administrator changes, `SOFT` to require the command's `confirm` argument, or `PERMANENT` to prevent in-game difficulty changes. Review a permanent lock before activation.

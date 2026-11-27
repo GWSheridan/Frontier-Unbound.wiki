@@ -1,0 +1,29 @@
+# World setup
+
+In singleplayer, choose **Create New World** and set the Minecraft options you want, such as the name and seed. Choose **Create New World** again to open Frontier Unbound setup. You can go back to change the Minecraft options before creating the world.
+
+![The Frontier Unbound setup screen offers Casual Player and Modpack Developer](images/setup-chooser.png)
+
+## Casual Player
+
+1. Choose one of the seven Frontier difficulties, or choose **Custom** and enter a Frontier XP multiplier. The time estimate uses the default progression. The final review shows the actual FXP requirement for the selected preset.
+2. Enter a starting width in blocks. The default **1 × 1** territory begins in one column. **Classic** expands a square border. The starter kit is available while the territory is under 16 blocks wide. Select a difficulty lock.
+3. Choose **Review** and check the settings. A new Permanent lock requires **Lock and Create**. **Back** lets you revise the choices before creating the world.
+
+![The Casual Player setup shows starting territory, starter kit and difficulty lock controls](images/setup-territory.png)
+
+![The review shows Custom difficulty, a 7 by 7 territory, and the Lock and Create confirmation](images/setup-review.png)
+
+When the world opens, use `/frontier stats` to check your difficulty and territory. [Getting started](Getting-started)
+
+## Modpack Developer
+
+Choose **Modpack Developer** to work with presets in the same JSON format as the server configuration. Drop a preset onto the page or enter its path and select **Import**. Invalid files leave the current selection in place.
+
+Choose **Export Preset** to save the displayed world configuration under `config/frontierunbound-presets`. Choose **Review** to use it in the new world. The game stores the chosen settings with that world.
+
+![The Modpack Developer setup screen shows the preset path, import and export controls, and a successful validation](images/setup-presets.png)
+
+If the installed `config/frontierunbound.json` uses Soft or Permanent lock, the pack controls difficulty and progression. The Casual Player controls and imported presets can still set the starting width within the installed maximum and turn the starter kit on or off.
+
+For configuration on dedicated servers, follow the server guide. [Dedicated servers](Dedicated-servers)

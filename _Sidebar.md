@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Installation](Installation)
+- [World setup](World-setup)
 - [Getting started](Getting-started)
 - [Frontier notifications](Notifications)
 - [Dedicated servers](Dedicated-servers)

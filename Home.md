@@ -8,4 +8,4 @@ Earn Frontier XP through survival play to expand the Overworld. Origins starts w
 
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.
 
-[Installation](Installation) · [Getting started with in-game screenshots](Getting-started) · [Frontier notifications](Notifications) · [Server configuration](Difficulty-and-configuration)
+[Installation](Installation) · [World setup](World-setup) · [Getting started with in-game screenshots](Getting-started) · [Frontier notifications](Notifications) · [Server configuration](Difficulty-and-configuration)

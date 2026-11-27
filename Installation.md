@@ -1,8 +1,8 @@
 # Installation
 
-Frontier Unbound 0.1.0-alpha.3 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
+Frontier Unbound 0.1.0-alpha.4 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
 
-Download the JAR for your loader from the 0.1.0-alpha.3 prerelease. It fixes a first-join issue that could spawn players outside the Origins border. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.3](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.3)
+Download the JAR for your loader from the 0.1.0-alpha.4 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.4](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.4)
 
 | Loader | Install |
 | --- | --- |
@@ -10,4 +10,4 @@ Download the JAR for your loader from the 0.1.0-alpha.3 prerelease. It fixes a f
 | Forge | Install [Forge 66.1.9](https://files.minecraftforge.net/net/minecraftforge/forge/index_26.3.html) and add the JAR ending in `-forge.jar` to `mods`. |
 | Fabric | Install [Fabric Loader](https://fabricmc.net/use/installer/) 0.20.1 and add Fabric API 0.167.0+26.3 and the JAR ending in `-fabric.jar` to `mods`. |
 
-After loading Minecraft, [create a fresh survival world](Getting-started) or follow the [dedicated server instructions](Dedicated-servers).
+After loading Minecraft, [set up a new singleplayer world](World-setup) or follow the [dedicated server instructions](Dedicated-servers).
