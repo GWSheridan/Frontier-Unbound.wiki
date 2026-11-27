@@ -20,9 +20,9 @@ Use the buttons below the map to pan, or focus the grid and use the keyboard arr
 
 Purchases preserve lifetime earned FXP and the world's stage. Separate limits and optional corner adjacency can be configured before activation. [Chunk rules and configuration](Difficulty-and-configuration)
 
-From 0.1.0-alpha.9, buy **Survey Lines** through the Frontier Nexus to reduce subsequent neighbouring chunk costs. With the bundled rules, a neighbour costs **5 FXP** after the upgrade. The map shows the current price before confirmation. [Survey Lines](Frontier-Nexus#buy-survey-lines)
+Buy **Survey Lines** through either Frontier Nexus tier to reduce the default neighbouring chunk price to **5 FXP**. From 0.1.0-alpha.10, buy **Chartered Routes** through a Reinforced Nexus to reduce it further to **4 FXP**. Survey Lines is a prerequisite. The map shows the current price before confirmation. [Expansion upgrades](Frontier-Nexus#buy-survey-lines)
 
-![The chunk map previews a neighbouring chunk at its discounted 5 FXP price](images/chunk-survey-price.png)
+![The chunk map previews a neighbouring chunk at its discounted 4 FXP price after Chartered Routes](images/chunk-chartered-price.png)
 
 ![The map shows an L-shaped territory with the diagonal gap still locked](images/chunk-expanded.png)
 

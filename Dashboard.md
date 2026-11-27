@@ -2,7 +2,7 @@
 
 Press **M** while playing or open **Options → Frontier Dashboard**. To change the shortcut, find **Open Frontier Dashboard** under **Options → Controls → Key Binds**.
 
-You can also use a placed Basic Frontier Nexus and choose **World Dashboard**. [Frontier Nexus](Frontier-Nexus)
+You can also use a placed Basic or Reinforced Frontier Nexus and choose **World Dashboard**. [Frontier Nexus](Frontier-Nexus)
 
 ![The Frontier Dashboard shows the Survival stage, a 16 by 16 border, earned FXP, and the next expansion](images/dashboard.png)
 

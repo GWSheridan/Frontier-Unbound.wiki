@@ -30,19 +30,55 @@ Set `expansionMode` to `CLASSIC`, `DIRECTIONAL`, or `CHUNK` before creating or a
 | `maxChunks` | `1024` | Total chunks, including the starting chunk. Accepts values from 1 to 4096. |
 | `adjacency` | `EDGE` | Require a shared edge. `EDGE_OR_CORNER` also allows a shared corner. |
 
-Both prices are positive whole numbers. Difficulty adjusts world stage thresholds. The price in `chunkRules.cost` applies until the world purchases Survey Lines. [Chunk Unlocks](Chunk-Unlocks)
+Both prices are positive whole numbers. Difficulty adjusts world stage thresholds. Neighbouring chunks use `chunkRules.cost` as the base price before world upgrade discounts. [Chunk Unlocks](Chunk-Unlocks)
 
 Set `dimensions.enabled` to `true` before activating a world to enable dimension progression and safe portal travel. Dimension widths, gates, XP pools and reward overrides are set under `dimensions.rules`. [Dimension preset fields and example](Dimension-progression#configure-dimensions)
 
 Reward rules are read in order. Use an exact registry ID, a `#namespace:tag` for a tagged registry, `namespace:*` for every eligible entry in one mod, or `*` to match all eligible entries. Set `dimension` when a rule applies only in a specific dimension. The first matching rule supplies the reward, including a reward of zero.
 
+## World upgrade tree
+
+From 0.1.0-alpha.10, set `upgrades` to a list of node definitions in a world preset. The list replaces the bundled catalogue. An empty list disables world upgrades. Leave the field absent to use the six bundled upgrades. Export an active default world with `/frontier admin export` for a full example.
+
+```json
+"upgrades": [
+  {
+    "id": "prospectors_ledger",
+    "name": "Prospector's Ledger",
+    "branch": "MINING",
+    "tier": "BASIC",
+    "price": 20,
+    "effect": "MINING_BONUS",
+    "value": 1,
+    "requires": []
+  },
+  {
+    "id": "deep_survey",
+    "name": "Deep Survey",
+    "branch": "MINING",
+    "tier": "REINFORCED",
+    "price": 45,
+    "effect": "MINING_BONUS",
+    "value": 2,
+    "requires": ["prospectors_ledger"]
+  }
+]
+```
+
+| Field | Supported values |
+| --- | --- |
+| `id` | Unique lowercase letters, numbers, and underscores. Up to 40 characters |
+| `name` | Display name up to 48 characters |
+| `branch` | `EXPANSION`, `MINING`, `AGRICULTURE`, `COMBAT`, `EXPLORATION`, `PROTECTION`, `DIMENSIONS`, `FORTUNE`, `AUTOMATION`, or `MASTERY` |
+| `tier` | `BASIC` or `REINFORCED` |
+| `price` | Positive whole amount of spendable world FXP |
+| `effect` and `value` | `CHUNK_DISCOUNT` with 1–90 percent, or `MINING_BONUS` or `HARVEST_BONUS` with 1–100 bonus FXP |
+| `requires` | Up to eight unique upgrade IDs present in the list. Cycles and missing IDs are rejected |
+
+The catalogue supports up to 128 definitions. It is saved with the world at activation. Run `/frontier admin validate` on a server preset or import it through **Modpack Developer** during world setup. A legacy `surveyUpgrade` still supplies the price and discount of Survey Lines when the preset omits `upgrades`.
+
+Each effect uses the strongest purchased value. Chunk discounts require Chunk Unlocks and round down to whole FXP savings. An upgrade stays unavailable if it would leave the chunk price unchanged. Mining and harvest bonuses apply only to eligible Overworld rewards. [Frontier Nexus and World Upgrades](Frontier-Nexus)
+
 ## Survey Lines
 
-Set `surveyUpgrade` in a preset for a new Chunk Unlocks world. Older presets inherit the bundled defaults. These rules are saved with the world at activation.
-
-| Setting in `surveyUpgrade` | Default | Effect |
-| --- | ---: | --- |
-| `price` | `12` | One-time price in spendable world FXP. Must be a positive whole number. |
-| `discountPercent` | `20` | Percentage reduction from the regular neighbouring chunk price. Accepts whole numbers from 1 to 90. |
-
-The savings round down to the nearest whole FXP. If there is no saving at the configured price, the upgrade stays unavailable. [Buy Survey Lines](Frontier-Nexus#buy-survey-lines)
+To carry forward a legacy setting, keep `surveyUpgrade.price` and `surveyUpgrade.discountPercent` in the preset and leave `upgrades` absent. To customize the full tree, edit the `survey_lines` node in the catalogue. [Buy Survey Lines](Frontier-Nexus#buy-survey-lines)
