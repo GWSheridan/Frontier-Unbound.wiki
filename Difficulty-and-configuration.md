@@ -32,4 +32,6 @@ Set `expansionMode` to `CLASSIC`, `DIRECTIONAL`, or `CHUNK` before creating or a
 
 Both prices are positive whole numbers. Difficulty adjusts world stage thresholds. Chunk prices come directly from `chunkRules`. [Chunk Unlocks](Chunk-Unlocks)
 
+Set `dimensions.enabled` to `true` before activating a world to enable dimension progression and safe portal travel. Dimension widths, gates, XP pools and reward overrides are set under `dimensions.rules`. [Dimension preset fields and example](Dimension-progression#configure-dimensions)
+
 Reward rules are read in order. Use an exact registry ID, a `#namespace:tag` for a tagged registry, `namespace:*` for every eligible entry in one mod, or `*` to match all eligible entries. Set `dimension` when a rule applies only in a specific dimension. The first matching rule supplies the reward, including a reward of zero.

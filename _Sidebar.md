@@ -6,6 +6,7 @@
 - [Getting started](Getting-started)
 - [Directional expansion](Directional-expansion)
 - [Chunk Unlocks](Chunk-Unlocks)
+- [Dimension progression](Dimension-progression)
 - [Frontier Dashboard and HUD](Dashboard)
 - [Frontier notifications](Notifications)
 - [Dedicated servers](Dedicated-servers)

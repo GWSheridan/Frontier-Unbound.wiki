@@ -7,3 +7,5 @@ For a fresh world, put any [server settings](Difficulty-and-configuration) in `c
 An existing world stays inactive until an administrator confirms activation. Test activation on a copy, since a narrow starting border can block access to players' bases. Choose a suitable `startingWidth` for Classic or Directional. Chunk Unlocks begins in a single column. Have online players gather within the starting territory before running `/frontier admin activate confirm`.
 
 Frontier XP is cooperative. Everyone contributes to the same world milestone, and `/frontier leaderboard` shows individual contributions. Frontier territory applies in the Overworld. Directional and Chunk Unlocks require a compatible Frontier Unbound client on every connection. [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks)
+
+Set `dimensions.enabled` to `true` in the activation preset to manage configured dimensions. Players need matching client and server builds for those worlds. [Dimension progression](Dimension-progression)

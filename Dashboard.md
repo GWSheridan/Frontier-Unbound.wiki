@@ -8,6 +8,8 @@ The Dashboard shows your current world stage, Overworld territory size and origi
 
 In a Chunk Unlocks world, the Dashboard and optional HUD show your territory as a starting column or a chunk count. The progress bar uses spendable FXP. Select **Chunk Map** to inspect the territory, select neighbours, and confirm purchases. [Chunk Unlocks](Chunk-Unlocks)
 
+When dimension progression is enabled, select **Dimensions** to check each dimension's entry requirement, territory, FXP, and next expansion. The Dimensions screen opens on your current dimension when travelling beyond the Overworld. [Dimension progression](Dimension-progression)
+
 The dashboard uses progression sent by the world you're playing in. On a dedicated server, both the client and server need a compatible Frontier Unbound build. An existing world needs to activate Frontier progression before the dashboard shows stats.
 
 ## Optional progress HUD

@@ -26,4 +26,4 @@ Purchases preserve lifetime earned FXP and the world's stage. Separate limits an
 
 The blue vanilla border marks the starting column. After you buy the full chunk, use the Chunk Map to check the shape of your unlocked territory. The server checks movement, player teleport destinations, and direct block interactions against the unlocked chunks. Minecraft's `/tp` can print a success message even when the player remains in place.
 
-For Nether travel, a return portal needs a valid landing inside unlocked Overworld territory. Portal generation searches for room entirely inside unlocked chunks. If the normal search finds no usable site, the portal does not excavate a fallback site. [Frontier notifications](Notifications)
+For Nether travel, a return portal needs a valid landing inside unlocked Overworld territory. Portal generation searches for room entirely inside unlocked chunks. With dimension progression enabled, Frontier can redirect a failed return to safe ground near the Overworld starting column. [Dimension progression and portal travel](Dimension-progression)

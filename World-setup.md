@@ -6,19 +6,23 @@ In singleplayer, choose **Create New World** and set the Minecraft options you w
 
 ## Casual Player
 
-1. Choose one of the seven Frontier difficulties, or choose **Custom** and enter a Frontier XP multiplier. The time estimate uses the default progression. The final review shows the actual FXP requirement for the selected preset.
+1. Choose one of the seven Frontier difficulties, or choose **Custom** and enter a Frontier XP multiplier. Turn **Dimension progression** on here if you want Frontier territory and travel rules in the Nether and the End. The final review shows the selected settings.
 2. Choose **Classic** for automatic square expansion, **Directional** to select an edge for each expansion, or **Chunk Unlocks** to purchase neighbouring chunks on a map. Classic and Directional accept a starting width in blocks. Chunk Unlocks always starts with one column. Select a starter kit preference and difficulty lock.
 3. Choose **Review** and check the settings. A new Permanent lock requires **Lock and Create**. **Back** lets you revise the choices before creating the world.
 
 ![The Casual Player setup shows Directional expansion selected for a 1-block starting territory](images/setup-territory.png)
 
-![The review confirms Normal difficulty, a 1 by 1 starting territory, and Directional expansion](images/setup-review.png)
+![The review confirms Normal difficulty, a 1 by 1 starting territory, and dimension progression enabled](images/setup-review.png)
 
 When the world opens, use `/frontier stats` to check your difficulty and territory. [Getting started](Getting-started)
 
 ![The territory screen shows Chunk Unlocks selected and a single starting column](images/chunk-setup.png)
 
 Follow the map walkthrough to unlock your first full chunk. [Chunk Unlocks](Chunk-Unlocks)
+
+![The difficulty screen has Dimension progression turned on for this new world](images/dimensions-setup.png)
+
+The review screen shows whether dimension progression is enabled. [Dimension progression and portal travel](Dimension-progression)
 
 ## Modpack Developer
 

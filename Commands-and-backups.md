@@ -11,6 +11,8 @@
 | `/frontier admin backup` | Creates a timestamped progression backup. |
 | `/frontier admin difficulty <preset> [confirm]` | Changes the preset when the world's difficulty lock permits it. |
 | `/frontier admin addxp <amount> [player]` | Grants FXP and optionally credits one player's contribution. |
+| `/frontier admin dimensionxp <dimension> <amount>` | Grants local FXP in a visited independent or linked dimension. |
+| `/frontier return` | Searches for a safe spot in the Overworld starting territory from another dimension when dimension progression is enabled. |
 
 Administrator commands require the server's administrative command permission.
 
