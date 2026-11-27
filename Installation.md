@@ -1,6 +1,6 @@
 # Installation
 
-Frontier Unbound 0.1.0-alpha.1 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
+Frontier Unbound 0.1.0-alpha.2 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
 
 | Loader | Install |
 | --- | --- |

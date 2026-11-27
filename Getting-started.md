@@ -14,6 +14,8 @@ Open chat and run `/frontier stats` to see how much FXP you have earned and the 
 
 After the survey, this Normal world has **2 FXP** and a **3 × 3** border. The next expansion is at **6 FXP**.
 
+Starting with 0.1.0-alpha.2, expansions and stage milestones also show a brief [on-screen notification](Notifications). You can move, resize, or hide it in Options.
+
 Open **Pause Menu → Advancements** and select the Frontier Unbound compass tab. The native advancement tree tracks the ten named stages from Origins to Unbound.
 
 ![The native Frontier Unbound Advancements screen shows the completed Origins compass and the upcoming Survival and Pioneer stages](images/advancements.png)

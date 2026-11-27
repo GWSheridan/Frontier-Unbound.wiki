@@ -1,0 +1,23 @@
+# Frontier notifications
+
+Territory expansions and newly reached stages appear in the top-left corner for five seconds. These are automatic notices. Run `/frontier stats` whenever you want the full progression details in chat.
+
+![The default top-left overlay says Territory expanded and shows a 5 by 5 border](images/notification-overlay.png)
+
+Open **Pause Menu → Options → Frontier Notifications**. The live preview shows where the notice will appear as you change each control.
+
+| Control | What it does |
+| --- | --- |
+| Notifications | Turns Frontier progression notices on or off |
+| Scale | Adjusts the notice between 50% and 200% |
+| Horizontal | Moves the notice from the left edge at 0% to the right edge at 100% |
+| Vertical | Moves the notice from the top at 0% to the bottom at 100% |
+| Reset to Defaults | Returns to the top-left position at 100% scale |
+
+![The notification settings screen previews an enlarged card toward the right](images/notification-settings.png)
+
+Click **Done** to save. The controls apply to your client across worlds and servers.
+
+![The Survival milestone notice appears on the right after changing its position and scale](images/notification-moved.png)
+
+The example uses 150% scale, 100% horizontal position, and 25% vertical position.
