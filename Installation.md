@@ -1,8 +1,8 @@
 # Installation
 
-Frontier Unbound 0.1.0-alpha.2 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
+Frontier Unbound 0.1.0-alpha.3 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
 
-Download the JAR for your loader from the [0.1.0-alpha.2 prerelease](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.2). It includes SHA-256 checksums for the three JARs.
+Download the JAR for your loader from the 0.1.0-alpha.3 prerelease. It fixes a first-join issue that could spawn players outside the Origins border. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.3](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.3)
 
 | Loader | Install |
 | --- | --- |
