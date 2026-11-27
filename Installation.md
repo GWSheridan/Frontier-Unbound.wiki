@@ -1,8 +1,8 @@
 # Installation
 
-Frontier Unbound 0.1.0-alpha.8 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
+Frontier Unbound 0.1.0-alpha.9 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
 
-Download the JAR for your loader from the 0.1.0-alpha.8 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.8](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.8)
+Download the JAR for your loader from the 0.1.0-alpha.9 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.9](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.9)
 
 | Loader | Install |
 | --- | --- |
@@ -11,3 +11,5 @@ Download the JAR for your loader from the 0.1.0-alpha.8 prerelease. The release 
 | Fabric | Install [Fabric Loader](https://fabricmc.net/use/installer/) 0.20.1 and add Fabric API 0.167.0+26.3 and the JAR ending in `-fabric.jar` to `mods`. |
 
 After loading Minecraft, [set up a new singleplayer world](World-setup) or follow the [dedicated server instructions](Dedicated-servers).
+
+Keep a world backup when upgrading from an earlier alpha. Once a world buys Survey Lines, use alpha.9 or later to load its progression.

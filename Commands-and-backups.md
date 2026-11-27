@@ -20,4 +20,6 @@ Use **Dashboard → Plan Expansion** to preview and confirm Directional growth. 
 
 Use **Dashboard → Chunk Map** to preview and confirm a neighbouring chunk. On the server console, `frontier claim <chunkX> <chunkZ> <quotedCost>` uses the same balance, adjacency, and limit checks. Supply chunk coordinates from the map and the current price from `frontier stats`. [Chunk Unlocks](Chunk-Unlocks)
 
+Use **Frontier Nexus → World Upgrades** to review and purchase Survey Lines. The owner or a server administrator can use `/frontier upgrade survey_lines <quotedCost>` with the current upgrade price. The server checks the territory mode, starting chunk, shared balance, and purchase history. [World Upgrades](Frontier-Nexus#buy-survey-lines)
+
 The main progression file is `data/frontierunbound/progression.json` inside the world directory. Export and backup commands write beside it. Keep full world backups as well as Frontier snapshots. If a progression file cannot be read, preserve it and inspect the server log before repairing a copy.

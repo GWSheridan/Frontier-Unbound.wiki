@@ -30,8 +30,19 @@ Set `expansionMode` to `CLASSIC`, `DIRECTIONAL`, or `CHUNK` before creating or a
 | `maxChunks` | `1024` | Total chunks, including the starting chunk. Accepts values from 1 to 4096. |
 | `adjacency` | `EDGE` | Require a shared edge. `EDGE_OR_CORNER` also allows a shared corner. |
 
-Both prices are positive whole numbers. Difficulty adjusts world stage thresholds. Chunk prices come directly from `chunkRules`. [Chunk Unlocks](Chunk-Unlocks)
+Both prices are positive whole numbers. Difficulty adjusts world stage thresholds. The price in `chunkRules.cost` applies until the world purchases Survey Lines. [Chunk Unlocks](Chunk-Unlocks)
 
 Set `dimensions.enabled` to `true` before activating a world to enable dimension progression and safe portal travel. Dimension widths, gates, XP pools and reward overrides are set under `dimensions.rules`. [Dimension preset fields and example](Dimension-progression#configure-dimensions)
 
 Reward rules are read in order. Use an exact registry ID, a `#namespace:tag` for a tagged registry, `namespace:*` for every eligible entry in one mod, or `*` to match all eligible entries. Set `dimension` when a rule applies only in a specific dimension. The first matching rule supplies the reward, including a reward of zero.
+
+## Survey Lines
+
+Set `surveyUpgrade` in a preset for a new Chunk Unlocks world. Older presets inherit the bundled defaults. These rules are saved with the world at activation.
+
+| Setting in `surveyUpgrade` | Default | Effect |
+| --- | ---: | --- |
+| `price` | `12` | One-time price in spendable world FXP. Must be a positive whole number. |
+| `discountPercent` | `20` | Percentage reduction from the regular neighbouring chunk price. Accepts whole numbers from 1 to 90. |
+
+The savings round down to the nearest whole FXP. If there is no saving at the configured price, the upgrade stays unavailable. [Buy Survey Lines](Frontier-Nexus#buy-survey-lines)

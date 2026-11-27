@@ -8,4 +8,6 @@ An existing world stays inactive until an administrator confirms activation. Tes
 
 Frontier XP is cooperative. Everyone contributes to the same world milestone, and `/frontier leaderboard` shows individual contributions. Frontier territory applies in the Overworld. Directional and Chunk Unlocks require a compatible Frontier Unbound client on every connection. [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks)
 
+Players can browse World Upgrades through a Basic Frontier Nexus. An administrator can buy Survey Lines once for the shared world in Chunk Unlocks mode. Set the purchase price and discount in the preset before activation. [Frontier Nexus](Frontier-Nexus) · [Survey Lines preset fields](Difficulty-and-configuration#survey-lines)
+
 Set `dimensions.enabled` to `true` in the activation preset to manage configured dimensions. Players need matching client and server builds for those worlds. [Dimension progression](Dimension-progression)

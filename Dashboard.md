@@ -2,6 +2,8 @@
 
 Press **M** while playing or open **Options → Frontier Dashboard**. To change the shortcut, find **Open Frontier Dashboard** under **Options → Controls → Key Binds**.
 
+You can also use a placed Basic Frontier Nexus and choose **World Dashboard**. [Frontier Nexus](Frontier-Nexus)
+
 ![The Frontier Dashboard shows the Survival stage, a 16 by 16 border, earned FXP, and the next expansion](images/dashboard.png)
 
 The Dashboard shows your current world stage, Overworld territory size and origin, earned and spendable FXP, and your personal contribution. In Classic it shows the next square size. In Directional it shows how many blocks the next edge extension adds. Choose **Plan Expansion** to preview it. [Directional expansion](Directional-expansion)

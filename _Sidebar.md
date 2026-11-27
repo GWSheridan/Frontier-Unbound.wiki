@@ -7,6 +7,7 @@
 - [Directional expansion](Directional-expansion)
 - [Chunk Unlocks](Chunk-Unlocks)
 - [Dimension progression](Dimension-progression)
+- [Frontier Nexus and World Upgrades](Frontier-Nexus)
 - [Frontier Dashboard and HUD](Dashboard)
 - [Frontier notifications](Notifications)
 - [Dedicated servers](Dedicated-servers)
