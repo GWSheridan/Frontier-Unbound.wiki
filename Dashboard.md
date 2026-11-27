@@ -4,7 +4,7 @@ Press **M** while playing or open **Options → Frontier Dashboard**. To change 
 
 ![The Frontier Dashboard shows the Survival stage, a 16 by 16 border, earned FXP, and the next expansion](images/dashboard.png)
 
-The dashboard shows your current world stage, the size and origin of the Overworld territory, earned and spendable FXP, and your personal contribution. The next expansion section shows the next larger border and its FXP requirement. The map illustration is decorative.
+The Dashboard shows your current world stage, Overworld territory size and origin, earned and spendable FXP, and your personal contribution. In Classic it shows the next square size. In Directional it shows how many blocks the next edge extension adds. Choose **Plan Expansion** to preview it. [Directional expansion](Directional-expansion)
 
 The dashboard uses progression sent by the world you're playing in. On a dedicated server, both the client and server need a compatible Frontier Unbound build. An existing world needs to activate Frontier progression before the dashboard shows stats.
 

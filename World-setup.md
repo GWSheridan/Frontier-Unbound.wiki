@@ -7,12 +7,12 @@ In singleplayer, choose **Create New World** and set the Minecraft options you w
 ## Casual Player
 
 1. Choose one of the seven Frontier difficulties, or choose **Custom** and enter a Frontier XP multiplier. The time estimate uses the default progression. The final review shows the actual FXP requirement for the selected preset.
-2. Enter a starting width in blocks. The default **1 × 1** territory begins in one column. **Classic** expands a square border. The starter kit is available while the territory is under 16 blocks wide. Select a difficulty lock.
+2. Enter a starting width in blocks. The default **1 × 1** territory begins in one column. Choose **Classic** for automatic square expansion or **Directional** to select an edge for each expansion. The starter kit is available while the territory is under 16 blocks wide. Select a difficulty lock.
 3. Choose **Review** and check the settings. A new Permanent lock requires **Lock and Create**. **Back** lets you revise the choices before creating the world.
 
-![The Casual Player setup shows starting territory, starter kit and difficulty lock controls](images/setup-territory.png)
+![The Casual Player setup shows Directional expansion selected for a 1-block starting territory](images/setup-territory.png)
 
-![The review shows Custom difficulty, a 7 by 7 territory, and the Lock and Create confirmation](images/setup-review.png)
+![The review confirms Normal difficulty, a 1 by 1 starting territory, and Directional expansion](images/setup-review.png)
 
 When the world opens, use `/frontier stats` to check your difficulty and territory. [Getting started](Getting-started)
 
@@ -24,6 +24,6 @@ Choose **Export Preset** to save the displayed world configuration under `config
 
 ![The Modpack Developer setup screen shows the preset path, import and export controls, and a successful validation](images/setup-presets.png)
 
-If the installed `config/frontierunbound.json` uses Soft or Permanent lock, the pack controls difficulty and progression. The Casual Player controls and imported presets can still set the starting width within the installed maximum and turn the starter kit on or off.
+If the installed `config/frontierunbound.json` uses Soft or Permanent lock, the pack controls difficulty, progression and expansion mode. The Casual Player controls and imported presets can still set the starting width within the installed maximum and turn the starter kit on or off.
 
 For configuration on dedicated servers, follow the server guide. [Dedicated servers](Dedicated-servers)

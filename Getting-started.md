@@ -1,6 +1,6 @@
 # Getting started
 
-Create a new survival world after installing Frontier Unbound. In the setup screen, choose **Casual Player** and keep the default starting width to follow this walkthrough. If the mod finds a safe column near spawn, you start in that column at **Origins** with a **1 × 1** border. The default starter kit includes wooden tools, logs, bread, and torches. [World setup guide](World-setup)
+Create a new survival world after installing Frontier Unbound. In setup, choose **Casual Player**, keep the default starting width, and select **Classic** to follow this walkthrough. You start at **Origins** with a **1 × 1** border once the mod finds a safe column near spawn. The default starter kit includes wooden tools, logs, bread, and torches. [World setup guide](World-setup) · [Directional expansion](Directional-expansion)
 
 ![Origins in Minecraft with a blue border, starter supplies, and zero Frontier XP](images/origins.png)
 

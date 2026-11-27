@@ -2,7 +2,7 @@
 
 | Command | What it does |
 | --- | --- |
-| `/frontier stats` | Shows current stage, border width, FXP and the next threshold. |
+| `/frontier stats` | Shows current stage, territory width and depth, FXP, and the next threshold or available expansion. |
 | `/frontier leaderboard` | Lists up to ten player contributions. |
 | `/frontier admin activate` | Explains activation for an existing world. |
 | `/frontier admin activate confirm` | Activates Frontier after checking the starting column and online player positions. |
@@ -13,5 +13,7 @@
 | `/frontier admin addxp <amount> [player]` | Grants FXP and optionally credits one player's contribution. |
 
 Administrator commands require the server's administrative command permission.
+
+Use **Dashboard → Plan Expansion** to preview and confirm Directional growth. Use `/frontier stats` for both dimensions of the rectangle. Minecraft's `/worldborder get` reports a single size. [Directional expansion](Directional-expansion)
 
 The main progression file is `data/frontierunbound/progression.json` inside the world directory. Export and backup commands write beside it. Keep full world backups as well as Frontier snapshots. If a progression file cannot be read, preserve it and inspect the server log before repairing a copy.

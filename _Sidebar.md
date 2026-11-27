@@ -4,6 +4,7 @@
 - [Installation](Installation)
 - [World setup](World-setup)
 - [Getting started](Getting-started)
+- [Directional expansion](Directional-expansion)
 - [Frontier Dashboard and HUD](Dashboard)
 - [Frontier notifications](Notifications)
 - [Dedicated servers](Dedicated-servers)
