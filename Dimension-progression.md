@@ -14,6 +14,20 @@ Turn **Dimension progression** on during **Casual Player** setup or set `"dimens
 
 ![The End screen shows its wider starting territory and the Return to Overworld button](images/dimensions-end.png)
 
+## Nether Wayfinding
+
+From **0.1.0-alpha.12**, open an **Enchanted Nexus** and choose **World Upgrades → Dimensions**. Nether Wayfinding costs **90 spendable Overworld FXP**. It discounts Nether expansion milestones by up to 20% after the world difficulty and dimension multiplier are applied.
+
+With the bundled rules at Normal difficulty, 450 earned Nether FXP leaves the territory at **64 × 64** before the upgrade. The first expansion normally requires **500 Nether FXP**.
+
+![Before Nether Wayfinding the visited Nether is 64 by 64, with 450 FXP earned and 500 needed for growth](images/dimensions-wayfinding-before.png)
+
+With Nether Wayfinding, the first expansion requires **400 Nether FXP**. At 450 FXP, buying the upgrade expands the border to **96 × 96** immediately. The next milestone requires **1,200 Nether FXP**.
+
+![After buying Nether Wayfinding the Nether is 96 by 96 and the next expansion requires 1200 FXP](images/dimensions-wayfinding-after.png)
+
+The entry gate still uses the configured `entryXp` value, normally 120 earned Overworld FXP. In Linked mode the `overworldXp` requirement on each step applies separately. [Frontier Nexus recipe and upgrades](Frontier-Nexus#protection-and-dimensions)
+
 ## Safe portals and return
 
 Nether portals use Minecraft's usual coordinate scaling and exit search. Frontier checks entry before the search and verifies that the landing has solid support, clearance, and room inside the unlocked border. It checks nearby positions when the proposed exit is unsafe. A return portal with no valid landing can route to safe ground near the Overworld starting column.

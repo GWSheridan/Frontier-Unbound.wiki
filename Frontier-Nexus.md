@@ -1,8 +1,8 @@
 # Frontier Nexus and World Upgrades
 
-The Frontier Nexus is a craftable block that opens the World Dashboard, Territory Map, and World Upgrade Tree. **0.1.0-alpha.11** adds the Advanced tier and the first Combat and Exploration upgrades. All tiers use the same world progression. The Territory Map is available in Directional and Chunk Unlocks worlds.
+The Frontier Nexus is a craftable block that opens the World Dashboard, Territory Map, and World Upgrade Tree. **0.1.0-alpha.12** adds the Enchanted tier and the first Protection and Dimensions upgrades. All tiers use the same world progression. The Territory Map is available in Directional and Chunk Unlocks worlds.
 
-![Advanced and Reinforced Frontier Nexus blocks placed beside each other in the Overworld](images/nexus-advanced-block.png)
+![The Enchanted Nexus with its purple amethyst core sits beside an Advanced Nexus in the Overworld](images/nexus-enchanted-block.png)
 
 ## Craft and use the Basic Nexus
 
@@ -38,18 +38,30 @@ Combine a **Reinforced Frontier Nexus**, **3 gold ingots**, **2 amethyst shards*
 | Middle | Amethyst shard | Reinforced Nexus | Amethyst shard |
 | Bottom | Empty | Compass | Empty |
 
-The recipe appears in the recipe book when you obtain a Reinforced Nexus. All three tiers are under **Functional Blocks** in Creative. Place a Nexus inside unlocked territory and press your normal **Use Item/Place Block** control to open it. Use a pickaxe to recover it when moving it.
+The recipe appears in the recipe book when you obtain a Reinforced Nexus.
 
-![The Advanced Nexus menu shows the world stage, spendable FXP, and shortcuts to the dashboard, map, and upgrades](images/nexus-advanced-menu.png)
+## Craft and use the Enchanted Nexus
+
+Combine an **Advanced Frontier Nexus**, **3 crying obsidian**, **2 amethyst shards**, and **1 enchanted book** in a crafting table. The recipe accepts any enchanted book and consumes it.
+
+| | Left | Middle | Right |
+| --- | --- | --- | --- |
+| Top | Crying obsidian | Crying obsidian | Crying obsidian |
+| Middle | Amethyst shard | Advanced Nexus | Amethyst shard |
+| Bottom | Empty | Enchanted book | Empty |
+
+The recipe appears in the recipe book when you obtain an Advanced Nexus. All Nexus tiers are under **Functional Blocks** in Creative. Place a Nexus inside unlocked territory and press your normal **Use Item/Place Block** control to open it. Use a pickaxe to recover it when moving it.
+
+![The Enchanted Nexus menu shows the world stage, spendable FXP, and shortcuts to the dashboard, map, and upgrades](images/nexus-enchanted-menu.png)
 
 ## Buy world upgrades
 
 1. Use a Nexus and choose **World Upgrades**.
-2. Select **Branch** to switch between Expansion, Mining, Agriculture, Combat, and Exploration. Choose an upgrade to see its effect, required tier, prerequisites, and price.
+2. Select **Branch** to browse Expansion, Mining, Agriculture, Combat, Exploration, Protection, and Dimensions. Choose an upgrade to see its effect, required tier, prerequisites, and price.
 3. Choose **Review purchase**, then **Confirm purchase**. The singleplayer world owner or a server administrator can confirm. Other players can browse.
 4. For an upgrade above Basic, open the tree from a Nexus of the required tier or higher and stay within use range until the purchase completes.
 
-![The Reinforced Nexus can preview Vanguard Discipline and shows the Advanced tier required for purchase](images/nexus-vanguard-tier-lock.png)
+![The Advanced Nexus can preview Frontier Ward and shows the Enchanted tier required for purchase](images/nexus-ward-tier-lock.png)
 
 When a large GUI scale or a small window leaves less room, the tree shows one upgrade at a time. Use the arrows beside **Branch** when the branch has more upgrades to browse.
 
@@ -92,5 +104,22 @@ With the bundled rules, a rewarded zombie kill grants **7 FXP** with Vanguard Di
 ![The Combat branch shows the 65 FXP confirmation for Vanguard Discipline at an Advanced Nexus](images/nexus-vanguard-review.png)
 
 ![The Exploration branch shows Cartographer's Log unlocked with its 15 FXP discovery bonus](images/nexus-cartographers-log.png)
+
+## Protection and Dimensions
+
+Both upgrades require an **Enchanted Nexus**.
+
+| Branch | Upgrade | Cost | Effect |
+| --- | --- | ---: | --- |
+| Protection | Frontier Ward | 80 FXP | Reduces damage attributed to hostile mobs by 20% while the player is inside unlocked Overworld territory |
+| Dimensions | Nether Wayfinding | 90 FXP | Lowers earned-FXP requirements for Nether territory milestones by up to 20% in worlds with a managed Nether |
+
+Frontier Ward reduces incoming damage before Minecraft applies armour and effects. With the bundled values, a hostile hit that starts at 10 damage is reduced to 8. The protection applies world-wide within unlocked Overworld territory, so players can move away from the Nexus after purchase.
+
+![The Protection branch asks the player to confirm spending 80 FXP on Frontier Ward](images/nexus-frontier-ward.png)
+
+Turn on **Dimension progression** at world setup to use Nether Wayfinding with the bundled Nether rules. At Normal difficulty, it lowers the first expansion from **500 to 400 earned Nether FXP**. A visited Nether already above the new threshold expands immediately. [Nether milestones and portal entry](Dimension-progression#nether-wayfinding)
+
+![The Dimensions branch shows Nether Wayfinding and the 90 FXP purchase confirmation](images/nexus-nether-wayfinding.png)
 
 [Chunk Unlocks](Chunk-Unlocks) · [Configure the upgrade tree](Difficulty-and-configuration#world-upgrade-tree)
