@@ -9,7 +9,7 @@
 | `/frontier admin validate` | Validates the settings file for future activations. |
 | `/frontier admin export` | Exports the active settings snapshot into the world directory. |
 | `/frontier admin backup` | Creates a timestamped progression backup. |
-| `/frontier admin difficulty <preset> [confirm]` | Changes the preset when the world's difficulty lock permits it. |
+| `/frontier admin difficulty <preset> [confirm]` | Changes the preset when the world's difficulty lock permits it. Changes before first completion remove preset mastery eligibility. |
 | `/frontier admin addxp <amount> [player]` | Grants FXP and optionally credits one player's contribution. |
 | `/frontier admin dimensionxp <dimension> <amount>` | Grants local FXP in a visited independent or linked dimension. |
 | `/frontier return` | Searches for a safe spot in the Overworld starting territory from another dimension when dimension progression is enabled. |
@@ -22,4 +22,4 @@ Use **Dashboard → Chunk Map** to preview and confirm a neighbouring chunk. On 
 
 Use **Frontier Nexus → World Upgrades** to review purchases. The owner or a server administrator can use `/frontier upgrade <id> <quotedCost>` with the current upgrade price. For example, `/frontier upgrade nether_wayfinding 90` uses the default price for Nether Wayfinding in a world with a managed Nether. For an in-game purchase above Basic, first open a Nexus of the required tier or higher and stay within use range. The server console can purchase at any tier and still checks the price, balance, prerequisites, and territory rules. [World Upgrades](Frontier-Nexus#buy-world-upgrades)
 
-The main progression file is `data/frontierunbound/progression.json` inside the world directory. Export and backup commands write beside it. Keep full world backups as well as Frontier snapshots. If a progression file cannot be read, preserve it and inspect the server log before repairing a copy.
+The main progression file is `data/frontierunbound/progression.json` inside the world directory. Difficulty history is part of that progression file. Export writes a settings preset for future activation. Backup writes a progression snapshot with the world’s recorded history. Keep full world backups as well as Frontier snapshots. If a progression file cannot be read, preserve it and inspect the server log before repairing a copy.

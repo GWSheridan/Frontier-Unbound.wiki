@@ -29,7 +29,29 @@ One player can make purchases for everyone. Each player earns the shared goals w
 
 ## Difficulty mastery
 
-**No Turning Back** requires reaching the final configured Frontier stage in a world with a permanent difficulty lock. **Uncompromising** additionally requires Frontier difficulty set to **Legendary**. Choose the lock in World Setup or the server preset before activating progression. An unlocked or soft-locked world can still earn the regular Frontier stage advancements.
+Reach the final configured Frontier stage using the same named Frontier difficulty from world activation through completion. The seven preset goals sit beyond **Frontier Unbound** in the advancement tree. A qualifying world earns its own preset goal, and players who join later receive that shared goal.
+
+| Frontier difficulty | Advancement |
+| --- | --- |
+| Peaceful | A Gentle Beginning |
+| Casual | Taking It Easy |
+| Normal | The True Pioneer |
+| Hard | Against the Odds |
+| Extreme | Beyond Extreme |
+| Nightmare | Surviving the Nightmare |
+| Legendary | Living Legend |
+
+![Living Legend is awarded on the native Frontier tab after finishing on Legendary](images/advancements-living-legend.png)
+
+Every preset used before first completion is recorded in the world save. Changing Frontier difficulty before completion, including an administrator change or a later return to the starting preset, removes preset mastery eligibility. Difficulty changes after first completion preserve the earned result. Minecraft’s separate combat difficulty can be changed independently. Custom Frontier difficulty can earn the normal stage goals.
+
+**No Turning Back** requires a permanent lock as well as final stage completion. **Uncompromising** requires a permanently locked Legendary world. **Living Legend** can also be earned in an unlocked or soft-locked world that stayed on Legendary from activation through completion.
+
+![World Setup review shows Frontier difficulty Legendary and a permanent lock before creation](images/advancements-legendary-world-setup.png)
+
+![Uncompromising is awarded after completing a permanently locked Legendary world](images/advancements-uncompromising.png)
+
+A permanent lock in a pre-alpha.15 save verifies its preset from activation. Older unlocked and soft-locked worlds keep their earned stage goals and continue progressing. Their earlier preset history is unknown. Restoring a backup restores the history recorded in that backup.
 
 [Difficulty presets and locks](Difficulty-and-configuration)
 
