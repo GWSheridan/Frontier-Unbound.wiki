@@ -46,8 +46,6 @@ Use a regular furnace for Ironworks. Its challenge bonus is separate from the da
 
 ## Fourth batch
 
-![Page 4 shows the five new goals, including the completed Apiary Rounds and Wither Watch challenges](images/world-challenges.png)
-
 | Challenge | Default goal | World bonus |
 | --- | --- | ---: |
 | Apiary Rounds | Use a glass bottle on a full Overworld hive or nest while campfire smoke reaches it. Collect 12 bottles this way. | 75 FXP |
@@ -58,9 +56,23 @@ Use a regular furnace for Ironworks. Its challenge bonus is separate from the da
 
 For **Apiary Rounds**, light a campfire below the hive, leave a path for the smoke, and use a glass bottle when the hive is full. For **Track Layers**, press **F3 + G** to see chunk borders. Ordinary, powered, detector, and activator rails all qualify. **Nether Wart Harvest** works with both vanilla travel and Frontier's optional Dimension Progression. [Dimension progression](Dimension-progression)
 
-![The top-left Frontier notification shows the shared 75 FXP bonus beside an apiary with campfires beneath the hives](images/apiary-rounds-completion.png)
+## Fifth batch
 
-Counts and completion survive restarting the game or server. Updating to alpha.47 keeps your existing challenge rules and progress and adds the new goals with their bundled targets.
+![Page 5 shows Lamp Network complete and the other four new challenges in progress](images/world-challenges.png)
+
+| Challenge | Default goal | World bonus |
+| --- | --- | ---: |
+| Compost Crew | Collect bone meal by hand from a ready Overworld composter 16 times. | 60 FXP |
+| Lamp Network | Light a redstone lamp with a lever attached directly to it in each of six distinct Overworld chunks. | 105 FXP |
+| Pack Patrol | Have your tamed wolves deliver 12 killing blows to hostile mobs in the Overworld. Stay in the Overworld with your wolves. | 95 FXP |
+| Anchor Stations | Use glowstone to bring a respawn anchor to full charge in each of four distinct Nether chunks. | 135 FXP |
+| Breath Reserve | Use glass bottles to collect dragon's breath from the Ender Dragon's clouds in the End six times. | 160 FXP |
+
+For **Lamp Network**, start with an unlit lamp and attach a lever to one of its faces. Flip the lever by hand and repeat in another chunk. The lamp's chunk determines the credit. Press **F3 + G** to view chunk borders. **Anchor Stations** and **Breath Reserve** work with both vanilla travel and Frontier's optional Dimension Progression. [Dimension progression](Dimension-progression)
+
+![The top-left Frontier notification shows 105 FXP after a lever attached to the sixth redstone lamp lights it](images/lamp-network-completion.png)
+
+Counts and completion survive restarting the game or server. Updating to alpha.48 keeps your existing challenge rules and progress and adds the new goals with their bundled targets.
 
 ## Configure a world preset
 
@@ -75,6 +87,6 @@ Use `worldChallenges` in a modpack preset or in `config/frontierunbound.json` be
 }
 ```
 
-Add the section to a complete preset. The first batch uses `miners_fortune`, `bountiful_harvest`, `growing_herd`, `frontier_defender`, and `overworld_scout`. The second batch uses `rivers_bounty`, `workshop_circuit`, `wool_stockpile`, `trailside_relics`, and `nether_delver`. The third batch uses `ironworks`, `shield_line`, `waystone_network`, `gilded_exchange`, and `end_city_sweep`. The fourth batch uses `apiary_rounds`, `track_layers`, `pearl_relay`, `nether_wart_harvest`, and `wither_watch`.
+Add the section to a complete preset. The first batch uses `miners_fortune`, `bountiful_harvest`, `growing_herd`, `frontier_defender`, and `overworld_scout`. The second batch uses `rivers_bounty`, `workshop_circuit`, `wool_stockpile`, `trailside_relics`, and `nether_delver`. The third batch uses `ironworks`, `shield_line`, `waystone_network`, `gilded_exchange`, and `end_city_sweep`. The fourth batch uses `apiary_rounds`, `track_layers`, `pearl_relay`, `nether_wart_harvest`, and `wither_watch`. The fifth batch uses `compost_crew`, `lamp_network`, `pack_patrol`, `anchor_stations`, and `breath_reserve`.
 
 Workshop Circuit accepts a target of at most six. A lower target can be met with any combination of that many distinct qualifying workstations. Rules are saved at activation. The goals have no timer and retain their preset targets when the world's Frontier difficulty changes. [Server configuration and preset validation](Difficulty-and-configuration)
