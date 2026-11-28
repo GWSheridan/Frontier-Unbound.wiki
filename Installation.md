@@ -1,8 +1,8 @@
 # Installation
 
-Frontier Unbound 0.1.0-alpha.12 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
+Frontier Unbound 0.1.0-alpha.13 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
 
-Download the JAR for your loader from the 0.1.0-alpha.12 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.12](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.12)
+Download the JAR for your loader from the 0.1.0-alpha.13 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.13](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.13)
 
 | Loader | Install |
 | --- | --- |
@@ -12,4 +12,4 @@ Download the JAR for your loader from the 0.1.0-alpha.12 prerelease. The release
 
 After loading Minecraft, [set up a new singleplayer world](World-setup) or follow the [dedicated server instructions](Dedicated-servers).
 
-Keep a world backup when upgrading from an earlier alpha. Alpha.12 preserves existing world upgrades. Use alpha.12 or later to reopen a world saved with the expanded catalogue.
+Keep a world backup when upgrading from an earlier alpha. Alpha.13 preserves existing world upgrades. Use alpha.13 or later to reopen a world saved with the expanded catalogue.

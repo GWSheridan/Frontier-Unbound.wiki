@@ -1,8 +1,8 @@
 # Frontier Nexus and World Upgrades
 
-The Frontier Nexus is a craftable block that opens the World Dashboard, Territory Map, and World Upgrade Tree. **0.1.0-alpha.12** adds the Enchanted tier and the first Protection and Dimensions upgrades. All tiers use the same world progression. The Territory Map is available in Directional and Chunk Unlocks worlds.
+The Frontier Nexus is a craftable block that opens the World Dashboard, Territory Map, and World Upgrade Tree. **0.1.0-alpha.13** adds the Ancient tier and the first Fortune and Automation upgrades. All tiers use the same world progression. The Territory Map is available in Directional and Chunk Unlocks worlds.
 
-![The Enchanted Nexus with its purple amethyst core sits beside an Advanced Nexus in the Overworld](images/nexus-enchanted-block.png)
+![The Ancient Nexus with its amber face sits beside an Enchanted Nexus in the Overworld](images/nexus-ancient-block.png)
 
 ## Craft and use the Basic Nexus
 
@@ -54,10 +54,24 @@ The recipe appears in the recipe book when you obtain an Advanced Nexus. All Nex
 
 ![The Enchanted Nexus menu shows the world stage, spendable FXP, and shortcuts to the dashboard, map, and upgrades](images/nexus-enchanted-menu.png)
 
+## Craft and use the Ancient Nexus
+
+Combine an **Enchanted Frontier Nexus**, **3 mossy stone bricks**, **2 copper ingots**, and **1 clock** in a crafting table.
+
+| | Left | Middle | Right |
+| --- | --- | --- | --- |
+| Top | Mossy stone bricks | Mossy stone bricks | Mossy stone bricks |
+| Middle | Copper ingot | Enchanted Nexus | Copper ingot |
+| Bottom | Empty | Clock | Empty |
+
+The recipe appears in the recipe book when you obtain an Enchanted Nexus. Place the Ancient Nexus inside unlocked territory and use it to open **World Upgrades**.
+
+![The Ancient Nexus menu shows the shared spendable balance and the World Upgrades button](images/nexus-ancient-menu.png)
+
 ## Buy world upgrades
 
 1. Use a Nexus and choose **World Upgrades**.
-2. Select **Branch** to browse Expansion, Mining, Agriculture, Combat, Exploration, Protection, and Dimensions. Choose an upgrade to see its effect, required tier, prerequisites, and price.
+2. Select **Branch** to browse Expansion, Mining, Agriculture, Combat, Exploration, Protection, Dimensions, Fortune, and Automation. Choose an upgrade to see its effect, required tier, prerequisites, and price.
 3. Choose **Review purchase**, then **Confirm purchase**. The singleplayer world owner or a server administrator can confirm. Other players can browse.
 4. For an upgrade above Basic, open the tree from a Nexus of the required tier or higher and stay within use range until the purchase completes.
 
@@ -122,4 +136,25 @@ Turn on **Dimension progression** at world setup to use Nether Wayfinding with t
 
 ![The Dimensions branch shows Nether Wayfinding and the 90 FXP purchase confirmation](images/nexus-nether-wayfinding.png)
 
-[Chunk Unlocks](Chunk-Unlocks) · [Configure the upgrade tree](Difficulty-and-configuration#world-upgrade-tree)
+## Fortune and Automation
+
+Both upgrades require an **Ancient Nexus** and use the shared spendable balance.
+
+| Branch | Upgrade | Cost | Bundled effect |
+| --- | --- | ---: | --- |
+| Fortune | Prospector's Luck | 100 FXP | 15% chance to earn 10 extra FXP from eligible diamond or emerald ore |
+| Automation | Foundry Charter | 110 FXP | 2 shared FXP per approved furnace recipe, up to 120 FXP per 24,000 Overworld game ticks |
+
+**Prospector's Luck** rolls when naturally generated diamond or emerald ore, including deepslate variants, already earns mining FXP in unlocked Overworld territory. Break the ore with the correct tool. Player-placed ore stays ineligible when moved by a piston. The vanilla Fortune enchantment still controls item drops.
+
+![The Fortune branch shows the 100 FXP confirmation for Prospector's Luck](images/nexus-prospectors-luck.png)
+
+**Foundry Charter** pays when a regular furnace inside unlocked Overworld territory finishes smelting **raw iron, raw copper, or raw gold**. Hoppers can feed or empty the furnace. FXP goes to the world as soon as each recipe finishes, so players can collect the result later. The allowance is shared across all furnaces, survives server restarts, and refreshes every 24,000 elapsed Overworld game ticks. Smelting continues normally after the allowance runs out.
+
+![A hopper feeds raw copper into a lit regular furnace inside unlocked territory](images/nexus-foundry-hopper.png)
+
+![The Automation branch shows Foundry Charter and the 110 FXP purchase confirmation](images/nexus-foundry-charter.png)
+
+![Foundry Charter is owned and shows the shared furnace allowance at zero after 120 FXP has been earned](images/nexus-foundry-allowance.png)
+
+[Chunk Unlocks](Chunk-Unlocks) · [Configure the upgrade tree](Difficulty-and-configuration#world-upgrade-tree) · [Configure furnace rewards](Difficulty-and-configuration#furnace-rewards)

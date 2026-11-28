@@ -38,7 +38,7 @@ Reward rules are read in order. Use an exact registry ID, a `#namespace:tag` for
 
 ## World upgrade tree
 
-Set `upgrades` to a list of node definitions in a world preset. The list replaces the bundled catalogue. An empty list disables world upgrades. Leave the field absent to use the ten bundled upgrades in 0.1.0-alpha.12. Export an active default world with `/frontier admin export` for a full example.
+Set `upgrades` to a list of node definitions in a world preset. The list replaces the bundled catalogue. An empty list disables world upgrades. Leave the field absent to use the twelve bundled upgrades in 0.1.0-alpha.13. Export an active default world with `/frontier admin export` for a full example.
 
 ```json
 "upgrades": [
@@ -70,9 +70,9 @@ Set `upgrades` to a list of node definitions in a world preset. The list replace
 | `id` | Unique lowercase letters, numbers, and underscores. Up to 40 characters |
 | `name` | Display name up to 48 characters |
 | `branch` | `EXPANSION`, `MINING`, `AGRICULTURE`, `COMBAT`, `EXPLORATION`, `PROTECTION`, `DIMENSIONS`, `FORTUNE`, `AUTOMATION`, or `MASTERY` |
-| `tier` | `BASIC`, `REINFORCED`, `ADVANCED`, or `ENCHANTED` |
+| `tier` | `BASIC`, `REINFORCED`, `ADVANCED`, `ENCHANTED`, or `ANCIENT` |
 | `price` | Positive whole amount of spendable world FXP |
-| `effect` and `value` | `CHUNK_DISCOUNT`, `HOSTILE_DAMAGE_REDUCTION`, and `NETHER_MILESTONE_DISCOUNT` take 1–90 percent. `MINING_BONUS`, `HARVEST_BONUS`, `COMBAT_BONUS`, and `BIOME_BONUS` take 1–100 bonus FXP |
+| `effect` and `value` | `CHUNK_DISCOUNT`, `HOSTILE_DAMAGE_REDUCTION`, and `NETHER_MILESTONE_DISCOUNT` take 1–90 percent. `MINING_BONUS`, `HARVEST_BONUS`, `COMBAT_BONUS`, and `BIOME_BONUS` take 1–100 bonus FXP. `FORTUNE_CHANCE` takes a 1–100 percent chance of 10 extra FXP. `FURNACE_REWARD` takes 1–100 FXP per approved recipe |
 | `requires` | Up to eight unique upgrade IDs present in the list. Cycles and missing IDs are rejected |
 
 The catalogue supports up to 128 definitions. It is saved with the world at activation. Run `/frontier admin validate` on a server preset or import it through **Modpack Developer** during world setup. A legacy `surveyUpgrade` still supplies the price and discount of Survey Lines when the preset omits `upgrades`.
@@ -81,7 +81,24 @@ Each effect uses the strongest purchased value. Chunk discounts require Chunk Un
 
 Hostile damage reduction applies within unlocked Overworld territory. Nether milestone discounts apply to the earned-FXP part of managed Nether expansion and round down to whole FXP savings. The Dimensions node requires an enabled Nether rule and a remaining milestone that the effect can reduce.
 
-When alpha.12 opens a save with the exact previous bundled catalogue, it adds the new bundled upgrades. Previous purchases and other custom catalogues carry forward. [Frontier Nexus and World Upgrades](Frontier-Nexus)
+When alpha.13 opens a save with the exact previous bundled catalogue, it adds the Ancient upgrades. Previous purchases and other custom catalogues carry forward. [Frontier Nexus and World Upgrades](Frontier-Nexus)
+
+## Furnace rewards
+
+Set `furnaceRewards` in the world preset before activation. These are the bundled values.
+
+```json
+"furnaceRewards": {
+  "dailyCap": 120,
+  "recipes": [
+    "minecraft:iron_ingot_from_smelting_raw_iron",
+    "minecraft:copper_ingot_from_smelting_raw_copper",
+    "minecraft:gold_ingot_from_smelting_raw_gold"
+  ]
+}
+```
+
+`dailyCap` is a shared allowance of 1–1,000,000 FXP per 24,000 elapsed Overworld game ticks. Sleeping, changing daylight time with commands, and restarting the server leave the current allowance intact. `recipes` accepts up to 256 unique namespaced recipe IDs. Use an empty list to disable furnace rewards and make the bundled Foundry Charter unavailable for purchase. Eligible recipes must complete in a regular furnace inside unlocked Overworld territory. [Foundry Charter](Frontier-Nexus#fortune-and-automation)
 
 ## Survey Lines
 
