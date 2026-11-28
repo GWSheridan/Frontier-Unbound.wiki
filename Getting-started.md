@@ -16,8 +16,6 @@ After the survey, this Normal world has **2 FXP** and a **3 × 3** border. The n
 
 Expansions and stage milestones show a brief on-screen notification. You can move, resize, or hide it in Options. [Notification settings](Notifications)
 
-Open **Pause Menu → Advancements** and select the Frontier Unbound compass tab. The native advancement tree tracks the ten named stages from Origins to Unbound.
+Open **Pause Menu → Advancements** and select the Frontier Unbound compass tab. The native tree tracks the ten named stages from Origins to Unbound and has goals for territory, Nexus upgrades, and difficulty mastery. [Frontier advancements guide](Advancements)
 
-![The native Frontier Unbound Advancements screen shows the completed Origins compass and the upcoming Survival and Pioneer stages](images/advancements.png)
-
-The gold compass shows a completed milestone. The campfire and spyglass represent the upcoming Survival and Pioneer stages. More stages appear as you progress.
+![The native Frontier Unbound advancement tab shows stage, territory, and Nexus milestones](images/advancements-frontier-tab.png)

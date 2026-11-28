@@ -10,6 +10,8 @@ The optional Dimension Progression setting gives the Nether and the End their ow
 
 Craft a Frontier Nexus to open the World Dashboard, Territory Map, and World Upgrade Tree. The Ancient tier opens the first Fortune and Automation upgrades. [Frontier Nexus and World Upgrades](Frontier-Nexus)
 
+The Frontier Unbound compass tab in Minecraft’s Advancements screen tracks world milestones and personal crafting goals. [Frontier advancements](Advancements)
+
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.
 
 [Installation](Installation) · [World setup](World-setup) · [Getting started with in-game screenshots](Getting-started) · [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks) · [Dashboard and HUD](Dashboard) · [Frontier notifications](Notifications) · [Server configuration](Difficulty-and-configuration)

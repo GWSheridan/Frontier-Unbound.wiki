@@ -4,6 +4,7 @@
 - [Installation](Installation)
 - [World setup](World-setup)
 - [Getting started](Getting-started)
+- [Frontier advancements](Advancements)
 - [Directional expansion](Directional-expansion)
 - [Chunk Unlocks](Chunk-Unlocks)
 - [Dimension progression](Dimension-progression)
