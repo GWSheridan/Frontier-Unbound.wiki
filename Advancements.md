@@ -235,6 +235,9 @@ These goals track your own placements and block interactions in unlocked Overwor
 | Copper Care | Scrape an exposed copper block with an axe, and apply honeycomb to an oxidized copper block. |
 | Hall of Books | Place a lectern, a bookshelf, and a chiseled bookshelf. |
 | Beacon Base | Complete a 3 × 3 layer of valid beacon base blocks directly below a beacon. |
+| Bridgewright | Place the wooden slab that completes a straight span of at least five single wooden slabs over water at the same block height. |
+| Waterline Works | Place a wooden stair and a wooden fence into water so each block is waterlogged on placement. |
+| Light on Demand | Flip a lever mounted directly on an unlit redstone lamp so the lamp switches on. |
 
 ![Framed and Glazed shows all three building materials completed](images/advancements-building-framed.png)
 
@@ -262,6 +265,12 @@ For Beacon Base, mix any valid beacon materials across the nine blocks. Place th
 
 ![Beacon Base is complete after placing a beacon over a full 3 × 3 foundation](images/advancements-beacon-base.png)
 
+Start from one bank and extend the **Bridgewright** span from the side of each slab. Keep a water block directly beneath each of the five deck blocks.
+
+![An in-game Bridgewright example shows five wooden slabs spanning the water between stone brick banks](images/bridgewright-span.png)
+
+For **Waterline Works**, aim at a support block beside or beneath a water source and place the stair or fence into the water. For **Light on Demand**, mount the lever on the lamp itself and start with the lamp off.
+
 ### Exploration
 
 Frontier checks your position, biome, and means of travel about once per second in Survival or Adventure. Stay in a qualifying location or keep travelling until the game records the goal.
@@ -280,6 +289,9 @@ Frontier checks your position, biome, and means of travel about once per second 
 | Canopy Walk | Stand on leaf blocks in an unlocked jungle biome. |
 | Reef Diver | Swim underwater in an unlocked warm ocean biome. |
 | Cave Survey | Visit lush caves and dripstone caves inside unlocked Overworld territory. |
+| Ice Lane | Ride a boat while it rests on packed ice or blue ice. |
+| Powder Trek | Stand on top of powder snow while wearing leather boots. |
+| Petals and Pale Oaks | Visit a Cherry Grove and a Pale Garden inside unlocked Overworld territory. |
 
 ![Water’s Edge shows one of two biome visits recorded](images/advancements-exploration-water.png)
 
@@ -306,6 +318,10 @@ For Reef Diver, sprint while moving underwater until Frontier records your swim.
 ![Reef Diver is complete after swimming underwater in a warm ocean](images/advancements-reef-diver.png)
 
 ![Cave Survey shows one of the two cave biomes visited](images/advancements-cave-survey.png)
+
+For **Petals and Pale Oaks**, stay in each biome until Frontier records the visit. The two criteria can be completed in either order.
+
+![Petals and Pale Oaks shows one of the two biome visits recorded](images/advancements-petals-and-pale-oaks.png)
 
 A modpack creator can add one-time FXP to any of these personal goals through the Advancement Rewards editor. With the bundled rules, eligible survival actions still pay their usual FXP. [Edit advancement rewards](#edit-advancement-rewards-in-game)
 
