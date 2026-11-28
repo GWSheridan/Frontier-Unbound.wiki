@@ -2,7 +2,7 @@
 
 In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unbound** compass tab. The parchment map contains the ten world stages from Humble Beginnings to Frontier Unbound. Drag the map to follow branches beyond the visible area. Hover over an icon for its requirement.
 
-![The Frontier Unbound tab shows the World Upgrades branch and its milestones](images/advancements-frontier-tab.png)
+![The Frontier Unbound tab shows the Farming branch and its personal goals](images/advancements-frontier-tab.png)
 
 ## Territory and dimensions
 
@@ -75,7 +75,7 @@ One player can make purchases for everyone. Each player earns the shared goals w
 
 ## Survival advancements
 
-Survival goals are personal to each player and count actions in unlocked Overworld territory. Mining, harvest, and combat goals use actions that qualify for Frontier XP. Other goals track planting, block placement, biome visits, distance, or elevation. New completions appear in the Frontier notification overlay. Each player’s criteria, including partial progress, save with Minecraft’s advancement records.
+Survival goals are personal to each player and count actions in unlocked Overworld territory. Mining, mature crop-breaking, and combat goals use actions that qualify for Frontier XP. Other goals track picking berries, using a hoe, planting, building, and exploring. New completions appear in the Frontier notification overlay. Each player’s criteria, including partial progress, save with Minecraft’s advancement records.
 
 ### Mining
 
@@ -88,16 +88,20 @@ Use the correct tool on naturally generated ore. Ore placed by a player in an ac
 | Rare Finds | Mine one eligible diamond ore and emerald ore. |
 | Deep Spectrum | Mine eligible deepslate redstone and deepslate lapis ore. |
 | Handle with Care | Mine eligible natural diamond ore with a Silk Touch tool. |
+| Lucky Strike | Mine eligible natural diamond or emerald ore with a tool enchanted with Fortune III or higher. |
+| Highland Vein | Mine eligible natural emerald ore at Y 96 or higher. |
 
 ![Rare Finds is completed in the native Frontier tab after mining diamond and emerald ore](images/survival-advancement-mining.png)
 
-Frontier records the Silk Touch tool held when the break starts. A successful break still counts if the tool uses its last durability.
+Frontier records the tool’s enchantments when the break starts. A successful break still counts if the tool uses its last durability.
 
 ![Handle with Care is complete after mining natural diamond ore with Silk Touch](images/advancements-handle-with-care.png)
 
+![Lucky Strike is complete after mining natural diamond ore with Fortune III](images/advancements-lucky-strike.png)
+
 ### Farming
 
-Harvest fully grown crops by breaking them. Replanting and harvesting the same crop again counts toward A Full Basket once it matures.
+Break fully grown field crops for the crop harvest goals. Replanting and harvesting the same crop again counts toward A Full Basket once it matures.
 
 | Goal | How to complete it |
 | --- | --- |
@@ -106,12 +110,18 @@ Harvest fully grown crops by breaking them. Replanting and harvesting the same c
 | A Full Basket | Harvest 16 eligible mature crops. The advancement tooltip shows your progress. |
 | Water at the Roots | Harvest an eligible mature crop from fully hydrated farmland. |
 | Heirloom Plot | Plant torchflower seeds and a pitcher pod inside unlocked Overworld territory. |
+| Berry Forager | Use your normal interaction control to pick sweet berries from a fully grown bush and glow berries from a berry-bearing cave vine. |
+| Soil to Seedbed | Use a hoe to turn coarse dirt into dirt, then use a hoe to turn dirt into farmland. Both steps can be done on the same block. |
 
 ![A Full Basket shows 15 of 16 eligible harvests completed](images/survival-advancement-farming.png)
 
 Heirloom Plot records each planting when you use the seed or pod on farmland. Water at the Roots checks the farmland below the crop at harvest.
 
 ![Heirloom Plot shows both sniffer plantings recorded](images/advancements-heirloom-plot.png)
+
+![Berry Forager shows one of the two berry harvests recorded](images/advancements-berry-forager.png)
+
+![Soil to Seedbed shows both hoeing steps complete](images/advancements-soil-to-seedbed.png)
 
 ### Combat
 
@@ -124,12 +134,18 @@ Earn credit for the defeat of a hostile mob that qualifies for combat FXP. Frien
 | Countershot | Defeat an eligible skeleton with an arrow you fired. |
 | Night Watch | Defeat an eligible hostile mob where the sky is visible during the Overworld night. |
 | Close Quarters | Land the killing melee blow on an eligible creeper with a sword from at most three blocks away. |
+| Long Shot | Defeat an eligible hostile mob with an arrow you fired while at least 32 blocks away from it. |
+| Spearhead | Defeat an eligible hostile mob with a thrown trident. |
 
 ![Countershot is completed in the native Frontier tab after defeating a skeleton with a player-fired arrow](images/survival-advancement-combat.png)
 
 Night Watch uses the target’s sky visibility and the Overworld clock from 13,000 through 22,999 daylight ticks. Close Quarters measures the distance to the creeper at the killing blow.
 
 ![Night Watch is complete after defeating a hostile mob outdoors at night](images/advancements-night-watch.png)
+
+Long Shot measures the straight-line distance from the player to the mob when the killing arrow hits. Bow and crossbow arrows qualify.
+
+![Long Shot is complete after a qualifying arrow hit at 32 blocks](images/advancements-long-shot.png)
 
 ### Building
 
