@@ -2,7 +2,7 @@
 
 In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unbound** compass tab. The parchment map contains the ten world stages from Humble Beginnings to Frontier Unbound. Drag the map to follow branches beyond the visible area. Hover over an icon for its requirement.
 
-![The Frontier Unbound tab shows the Farming branch and its personal goals](images/advancements-frontier-tab.png)
+![The Frontier Unbound tab shows the Building branch and its personal goals](images/advancements-frontier-tab.png)
 
 ## Territory and dimensions
 
@@ -149,7 +149,7 @@ Long Shot measures the straight-line distance from the player to the mob when th
 
 ### Building
 
-Place each listed block yourself in unlocked Overworld territory while in Survival or Adventure. For goals with several items, you can place them at different sites in the same world.
+These goals track your own placements in unlocked Overworld territory while in Survival or Adventure.
 
 | Goal | How to complete it |
 | --- | --- |
@@ -159,6 +159,9 @@ Place each listed block yourself in unlocked Overworld territory while in Surviv
 | Specialist’s Workshop | Place a blast furnace, smoker, and stonecutter. |
 | Signal Works | Place a repeater, comparator, and redstone lamp. |
 | From the Ground Up | Place a scaffolding block with five uninterrupted scaffolding blocks directly beneath it. |
+| Working Entrance | Place an iron door and a stone pressure plate directly beside each other on the same floor. |
+| Smoke Signal | Place a lit campfire directly on a hay bale, or add the hay beneath an already lit campfire. Regular and soul campfires both count. |
+| Town Square | Place a bell, a decorated pot, and any banner. Standing and wall banners both count. |
 
 ![Framed and Glazed shows all three building materials completed](images/advancements-building-framed.png)
 
@@ -168,9 +171,19 @@ Hold scaffolding and use it on the side of an existing scaffolding block to exte
 
 ![From the Ground Up is complete after placing the sixth block of a straight scaffolding column](images/advancements-ground-up.png)
 
+Working Entrance records the placement that completes the pair. Put the plate directly next to the lower half of the door, then step on it to try the entrance.
+
+![Working Entrance shows the completed iron door and pressure plate requirement](images/advancements-working-entrance.png)
+
+Smoke Signal records the placement that completes the stack. Keep the campfire lit when placing it or when adding the hay underneath.
+
+![Smoke Signal is complete after building a lit campfire on a hay bale](images/advancements-smoke-signal.png)
+
+For Town Square, the bell, pot, and banner can be placed at separate sites.
+
 ### Exploration
 
-Frontier checks the biome and position of each Survival or Adventure player about once per second. Stay in a qualifying location until the game records the visit.
+Frontier checks your position, biome, and means of travel about once per second in Survival or Adventure. Stay in a qualifying location or keep travelling until the game records the goal.
 
 | Goal | How to complete it |
 | --- | --- |
@@ -180,6 +193,9 @@ Frontier checks the biome and position of each Survival or Adventure player abou
 | Forest Circuit | Visit a forest, taiga, and jungle inside unlocked territory. |
 | Below the Surface | Reach Y −40 or lower inside unlocked territory where the sky is blocked. |
 | Bluewater Voyage | Ride a boat in an unlocked deep ocean biome. |
+| Drylands Route | Visit a desert, a savanna, and badlands inside unlocked territory. Each visit is saved separately. |
+| Trail Rider | Ride a tamed horse in unlocked territory at least 64 horizontal blocks from the starting column. |
+| High Flight | Glide at Y 128 or higher in unlocked Overworld territory. |
 
 ![Water’s Edge shows one of two biome visits recorded](images/advancements-exploration-water.png)
 
@@ -192,6 +208,14 @@ Forest Circuit records one visit for each category. Birch forest, old growth pin
 Deep ocean, deep cold ocean, deep lukewarm ocean, and deep frozen ocean biomes qualify for Bluewater Voyage. Stay aboard until Frontier records the visit.
 
 ![Bluewater Voyage shows the completed deep-ocean boating requirement](images/advancements-bluewater-voyage.png)
+
+Windswept savanna and eroded badlands qualify for Drylands Route.
+
+![Drylands Route shows two of the three biome visits recorded](images/advancements-drylands-route.png)
+
+Start your elytra glide well above Y 128 to give Frontier time to record High Flight before you descend past the threshold.
+
+![High Flight is complete after gliding above the required altitude](images/advancements-high-flight.png)
 
 A modpack creator can add one-time FXP to any of these personal goals through the Advancement Rewards editor. With the bundled rules, eligible survival actions still pay their usual FXP. [Edit advancement rewards](#edit-advancement-rewards-in-game)
 

@@ -18,7 +18,7 @@ Expansions and stage milestones show a brief on-screen notification. You can mov
 
 Open **Pause Menu → Advancements** and select the Frontier Unbound compass tab. The native tree tracks the ten named stages from Origins to Unbound and has goals for territory, Nexus upgrades, difficulty mastery, and personal survival actions. [Frontier advancements guide](Advancements)
 
-![The native Frontier Unbound tab shows the Farming branch](images/advancements-frontier-tab.png)
+![The native Frontier Unbound tab shows the Building branch](images/advancements-frontier-tab.png)
 
 Try **First Vein** by mining eligible natural ore, **First Harvest** by harvesting a mature crop, or **Hold the Line** by defeating an eligible hostile mob. [Survival advancement requirements](Advancements#survival-advancements)
 
@@ -29,3 +29,5 @@ Use a hoe twice on coarse dirt to prepare a plot and earn **Soil to Seedbed**. F
 Place a crafting table, regular furnace, and chest to earn **A Place to Work**. As your territory expands, reach a point 64 blocks from the starting column to earn **First Trail**. [Building](Advancements#building) · [Exploration](Advancements#exploration)
 
 Build a straight column of six scaffolding blocks for **From the Ground Up**, or take a boat into an unlocked deep ocean biome for **Bluewater Voyage**. [More Building and Exploration goals](Advancements#building)
+
+Build an iron door with a stone pressure plate directly next to it for **Working Entrance**. Once your territory is wide enough, ride a tamed horse 64 horizontal blocks from your starting column for **Trail Rider**. [Building goals](Advancements#building) · [Exploration goals](Advancements#exploration)

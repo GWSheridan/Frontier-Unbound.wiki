@@ -1,8 +1,8 @@
 # Installation
 
-Frontier Unbound 0.1.0-alpha.24 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
+Frontier Unbound 0.1.0-alpha.25 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
 
-Download the JAR for your loader from the 0.1.0-alpha.24 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.24](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.24)
+Download the JAR for your loader from the 0.1.0-alpha.25 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.25](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.25)
 
 | Loader | Install |
 | --- | --- |
@@ -12,4 +12,4 @@ Download the JAR for your loader from the 0.1.0-alpha.24 prerelease. The release
 
 After loading Minecraft, [set up a new singleplayer world](World-setup) or follow the [dedicated server instructions](Dedicated-servers).
 
-Keep a world backup when upgrading from an earlier alpha. Alpha.24 adds six personal Mining, Farming, and Combat goals. Players can earn them through qualifying actions in new or existing worlds. [Survival advancements](Advancements#survival-advancements)
+Keep a world backup when upgrading from an earlier alpha. Alpha.25 adds six personal Building and Exploration goals. Players can earn them through qualifying actions in new or existing worlds. [Survival advancements](Advancements#survival-advancements)
