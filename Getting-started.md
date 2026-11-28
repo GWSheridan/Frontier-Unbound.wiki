@@ -51,3 +51,5 @@ Try **Railhead** by building a straight section with a powered rail between two 
 Once your world owns upgrades for mining, crop harvesting, and combat, earn one boosted FXP reward from each activity for **Three Trades**. In a managed Nether, hand an adult piglin a gold ingot for **Golden Offering**. [Nexus goals](Advancements#nexus-and-world-upgrades) · [Dimension goals](Advancements#personal-dimension-travel)
 
 Shear a white sheep and a sheep of any other colour for **Shepherd’s Tally**. Face a skeleton and raise your shield in time to block its arrow for **Arrow Guard**. [Farming goals](Advancements#farming) · [Combat goals](Advancements#combat)
+
+Crouch and place a hopper against a barrel for **Stockroom Chute**. Look for both a Swamp and a Mangrove Swamp as your territory grows for **Marsh Circuit**. [Building goals](Advancements#building) · [Exploration goals](Advancements#exploration)

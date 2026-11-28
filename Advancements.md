@@ -307,6 +307,9 @@ These goals track your own placements and block interactions in unlocked Overwor
 | Railhead | Complete a level, straight run with one powered rail between two ordinary rails. |
 | Cast in Colour | Place concrete powder so it hardens into concrete immediately on contact with water. |
 | Listening Room | Start playing a music disc in a jukebox directly beside a note block on the same level. |
+| Hanging Light | Hang a lantern or soul lantern directly below a vertical iron chain. |
+| Stockroom Chute | Place a hopper with its outlet pointing into a barrel. Placing the barrel at an existing hopper outlet also counts. |
+| Windowsill Garden | Use an empty flower pot to plant a fern and use an empty pot to plant a small flower such as a poppy. |
 
 ![Framed and Glazed shows all three building materials completed](images/advancements-building-framed.png)
 
@@ -346,9 +349,15 @@ For **Railhead**, align the rails on the same floor with a regular rail directly
 
 For **Cast in Colour**, place concrete powder directly into a water source by aiming at a support block beneath it. For **Listening Room**, place your note block first, then insert a disc into the adjacent jukebox.
 
+For **Stockroom Chute**, crouch and place the hopper against the side or top of the barrel. The narrow outlet should point into the barrel. Drop an item into the hopper to check that it arrives in the barrel.
+
+![A side-facing hopper has its narrow outlet connected to the barrel on its right](images/stockroom-chute-example.png)
+
+For **Hanging Light**, attach the iron chain vertically and aim at its underside with the lantern.
+
 ### Exploration
 
-Frontier checks your position, biome, and means of travel about once per second in Survival or Adventure. Stay in a qualifying location or keep travelling until the game records the goal.
+Frontier checks most Exploration goals about once per second in Survival or Adventure. Bubble columns and powered rail travel are checked every tick, so even a short ride can count.
 
 | Goal | How to complete it |
 | --- | --- |
@@ -370,6 +379,9 @@ Frontier checks your position, biome, and means of travel about once per second 
 | Village Visitor | Step into a generated village structure in unlocked territory. |
 | Layers of History | Finish brushing suspicious sand and suspicious gravel inside unlocked Overworld territory. |
 | Pearl Traverse | Teleport at least 24 blocks horizontally with an ender pearl. Both the position you leave and the landing point must be inside unlocked Overworld territory. |
+| Marsh Circuit | Visit a Swamp and a Mangrove Swamp inside unlocked Overworld territory. |
+| Ride the Current | Enter an upward bubble column over soul sand and a downward bubble column over magma. |
+| Powered Passage | Ride a moving minecart over a powered rail that is receiving redstone power. |
 
 ![Water’s Edge shows one of two biome visits recorded](images/advancements-exploration-water.png)
 
@@ -406,6 +418,10 @@ For **Layers of History**, brush suspicious sand at a desert pyramid and suspici
 ![Layers of History shows one of two excavations recorded after brushing suspicious sand](images/advancements-layers-of-history.png)
 
 **Pearl Traverse** measures the horizontal distance between where you are when the pearl lands and where it teleports you.
+
+![Marsh Circuit shows one of the two swamp visits recorded in the Frontier advancement tab](images/advancements-marsh-circuit.png)
+
+For **Ride the Current**, use water source blocks throughout each column. Soul sand pushes you up and magma pulls you down. For **Powered Passage**, power the rail with a redstone source and roll over it while seated in the minecart.
 
 A modpack creator can add one-time FXP to any of these personal goals through the Advancement Rewards editor. With the bundled rules, eligible survival actions still pay their usual FXP. [Edit advancement rewards](#edit-advancement-rewards-in-game)
 
