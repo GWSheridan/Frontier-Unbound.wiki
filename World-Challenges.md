@@ -34,8 +34,6 @@ On older saves, Nether Delver uses the ore placement history recorded by the old
 
 ## Third batch
 
-![Page 3 shows Ironworks complete and four other shared challenges in progress](images/world-challenges.png)
-
 | Challenge | Default goal | World bonus |
 | --- | --- | ---: |
 | Ironworks | Smelt 32 raw iron in regular Overworld furnaces. Each finished smelt counts, including when hoppers handle the input and output. | 80 FXP |
@@ -46,9 +44,23 @@ On older saves, Nether Delver uses the ore placement history recorded by the old
 
 Use a regular furnace for Ironworks. Its challenge bonus is separate from the daily Foundry Dividend allowance. For Waystone Network, press **F3 + G** to see chunk borders and hover over the row in the Dashboard for the distance reminder. Gilded Exchange and End City Sweep work with both vanilla travel and Frontier's optional Dimension Progression. [Dimension progression](Dimension-progression)
 
-![The top-left Frontier notification shows the shared 80 FXP bonus after the last Ironworks smelt](images/ironworks-completion.png)
+## Fourth batch
 
-Counts and completion survive restarting the game or server. Updating to alpha.46 keeps existing challenge progress and adds the new goals with bundled targets.
+![Page 4 shows the five new goals, including the completed Apiary Rounds and Wither Watch challenges](images/world-challenges.png)
+
+| Challenge | Default goal | World bonus |
+| --- | --- | ---: |
+| Apiary Rounds | Use a glass bottle on a full Overworld hive or nest while campfire smoke reaches it. Collect 12 bottles this way. | 75 FXP |
+| Track Layers | Place a rail in each of eight different unlocked Overworld chunks. | 100 FXP |
+| Pearl Relay | Use an ender pearl to teleport at least 24 blocks horizontally six times. Both ends of each jump must be inside unlocked Overworld territory. | 110 FXP |
+| Nether Wart Harvest | Break 24 fully grown nether wart plants in the Nether. | 90 FXP |
+| Wither Watch | Deliver the killing blow to a Wither in the Overworld. | 300 FXP |
+
+For **Apiary Rounds**, light a campfire below the hive, leave a path for the smoke, and use a glass bottle when the hive is full. For **Track Layers**, press **F3 + G** to see chunk borders. Ordinary, powered, detector, and activator rails all qualify. **Nether Wart Harvest** works with both vanilla travel and Frontier's optional Dimension Progression. [Dimension progression](Dimension-progression)
+
+![The top-left Frontier notification shows the shared 75 FXP bonus beside an apiary with campfires beneath the hives](images/apiary-rounds-completion.png)
+
+Counts and completion survive restarting the game or server. Updating to alpha.47 keeps your existing challenge rules and progress and adds the new goals with their bundled targets.
 
 ## Configure a world preset
 
@@ -63,6 +75,6 @@ Use `worldChallenges` in a modpack preset or in `config/frontierunbound.json` be
 }
 ```
 
-Add the section to a complete preset. The first batch uses `miners_fortune`, `bountiful_harvest`, `growing_herd`, `frontier_defender`, and `overworld_scout`. The second batch uses `rivers_bounty`, `workshop_circuit`, `wool_stockpile`, `trailside_relics`, and `nether_delver`. The third batch uses `ironworks`, `shield_line`, `waystone_network`, `gilded_exchange`, and `end_city_sweep`.
+Add the section to a complete preset. The first batch uses `miners_fortune`, `bountiful_harvest`, `growing_herd`, `frontier_defender`, and `overworld_scout`. The second batch uses `rivers_bounty`, `workshop_circuit`, `wool_stockpile`, `trailside_relics`, and `nether_delver`. The third batch uses `ironworks`, `shield_line`, `waystone_network`, `gilded_exchange`, and `end_city_sweep`. The fourth batch uses `apiary_rounds`, `track_layers`, `pearl_relay`, `nether_wart_harvest`, and `wither_watch`.
 
 Workshop Circuit accepts a target of at most six. A lower target can be met with any combination of that many distinct qualifying workstations. Rules are saved at activation. The goals have no timer and retain their preset targets when the world's Frontier difficulty changes. [Server configuration and preset validation](Difficulty-and-configuration)

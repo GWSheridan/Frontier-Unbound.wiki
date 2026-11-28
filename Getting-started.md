@@ -16,7 +16,7 @@ After the survey, this Normal world has **2 FXP** and a **3 × 3** border. The n
 
 Expansions and stage milestones show a brief on-screen notification. You can move, resize, or hide it in Options. [Notification settings](Notifications)
 
-Press **M** and choose **World Challenges** to see goals that the whole world works toward. For **Bountiful Harvest**, grow and harvest 32 mature crops to earn a one-time world bonus of 45 FXP. Use **Next** to browse the other goals, including **Ironworks** on the third page. [World challenges](World-Challenges)
+Press **M** and choose **World Challenges** to see goals that the whole world works toward. For **Bountiful Harvest**, grow and harvest 32 mature crops to earn a one-time world bonus of 45 FXP. Use **Next** to browse the other goals, including **Apiary Rounds** and **Track Layers** on page four. [World challenges](World-Challenges)
 
 Open **Pause Menu → Advancements** and select the Frontier Unbound compass tab. The native tree tracks the ten named stages from Origins to Unbound and has goals for territory, Nexus upgrades, difficulty mastery, and personal survival actions. [Frontier advancements guide](Advancements)
 
