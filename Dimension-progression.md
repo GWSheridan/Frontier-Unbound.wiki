@@ -47,11 +47,14 @@ The personal **Ember Crossing** and **The Far Shore** advancements track safe ar
 - **Lava Ferryman** records a ride on a strider in lava inside unlocked Nether territory. Saddle a strider and use a warped fungus on a stick to steer it into lava.
 - **Anchor Point** records the fourth glowstone charge added to a respawn anchor in unlocked Nether territory. Use glowstone blocks to charge the anchor.
 - **Soul Runner** records a sprint across soul sand or soul soil in unlocked Nether territory while you wear boots with Soul Speed.
+- **Golden Offering** records an adult piglin accepting a gold ingot that you hand it in unlocked Nether territory.
+- **Borrowed Fire** records a ghast defeat from a returned ghast fireball inside unlocked Nether territory.
 - **Shellbreaker** records a qualifying player-attributed shulker defeat inside unlocked End territory. Expand towards the outer islands to reach an End city.
 - **Chorus Gardener** records planting a chorus flower directly on end stone in unlocked End territory.
 - **Outer Islands** records a visit to End Highlands and End Barrens in unlocked End territory. Expand toward the outer islands and stay in each biome until Frontier records the visit.
 - **A Fixed Point** records a lodestone compass bound inside unlocked territory in each managed dimension. Use a compass on a lodestone in the Nether and the End in either order.
 - **Void Glide** records elytra flight over an empty column within the unlocked End border. Fly over a gap between islands until Frontier records the glide.
+- **Dragon’s Draught** records using a glass bottle near a dragon’s breath cloud inside unlocked End territory.
 - **Boundless Horizons** is shared by the world. Reach the final configured expansion in both dimensions. With the bundled Normal rules, the final widths are **1,024** blocks in the Nether and **8,192** blocks in the End.
 
 ![The End Unfolds shows the shared End expansion goal completed](images/advancements-the-end-unfolds.png)

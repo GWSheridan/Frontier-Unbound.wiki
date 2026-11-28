@@ -152,6 +152,8 @@ Both upgrades require an **Enchanted Nexus**.
 
 Frontier Ward reduces incoming damage before Minecraft applies armour and effects. With the bundled values, a hostile hit that starts at 10 damage is reduced to 8. The protection applies world-wide within unlocked Overworld territory, so players can move away from the Nexus after purchase.
 
+Survive a hostile hit that Frontier Ward reduces to earn **Ward at Work**. The hit must remove health or absorption.
+
 ![The Protection branch asks the player to confirm spending 80 FXP on Frontier Ward](images/nexus-frontier-ward.png)
 
 Turn on **Dimension progression** at world setup to use Nether Wayfinding with the bundled Nether rules. At Normal difficulty, it lowers the first expansion from **500 to 400 earned Nether FXP**. A visited Nether already above the new threshold expands immediately. [Nether milestones and portal entry](Dimension-progression#nether-wayfinding)
@@ -176,6 +178,8 @@ Both upgrades require an **Ancient Nexus** and use the shared spendable balance.
 **Foundry Charter** pays when a regular furnace inside unlocked Overworld territory finishes smelting **raw iron, raw copper, or raw gold**. Hoppers can feed or empty the furnace. FXP goes to the world as soon as each recipe finishes, so players can collect the result later. The allowance is shared across all furnaces, survives server restarts, and refreshes every 24,000 elapsed Overworld game ticks. Smelting continues normally after the allowance runs out.
 
 Triggering the mining bonus earns the personal **Fortune in Action** advancement. The first paid furnace smelt earns the shared **Foundry Output** advancement. An existing world's saved furnace earnings count. [Nexus advancement examples](Advancements#nexus-and-world-upgrades)
+
+For **Three Trades**, use the separate world bonuses for mining, crop harvesting, and combat. For **Hastened Access**, open a placed Ancient Nexus with Haste II or stronger active. [Personal Nexus goals](Advancements#nexus-and-world-upgrades)
 
 ![A hopper feeds raw copper into a lit regular furnace inside unlocked territory](images/nexus-foundry-hopper.png)
 

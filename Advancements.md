@@ -36,12 +36,15 @@ Enable **Dimension Progression** and earn enough Overworld FXP to open the gates
 | Lava Ferryman | Ride a strider in lava within unlocked territory in a managed Nether. |
 | Anchor Point | Use glowstone to add the fourth charge to a respawn anchor in unlocked territory in a managed Nether. |
 | Soul Runner | Sprint across soul sand or soul soil while wearing Soul Speed boots in unlocked territory in a managed Nether. |
+| Golden Offering | Use your interact control to hand a gold ingot to an adult piglin in unlocked territory in a managed Nether. |
+| Borrowed Fire | Defeat a ghast with a returned ghast fireball in unlocked territory in a managed Nether. |
 | End Cartographer | Reach an unlocked End position at least 64 horizontal blocks from the world’s first managed End arrival. |
 | Shellbreaker | Defeat a shulker that qualifies for Frontier XP inside unlocked territory in a managed End. |
 | Chorus Gardener | Plant a chorus flower directly on end stone in unlocked territory in a managed End. |
 | Outer Islands | Visit End Highlands and End Barrens inside unlocked territory in a managed End. |
 | A Fixed Point | Bind a compass to a lodestone inside unlocked territory in each of the two managed dimensions. Either order works. |
 | Void Glide | Glide with elytra above an empty column in unlocked managed End territory. |
+| Dragon’s Draught | Collect dragon’s breath with a glass bottle inside unlocked territory in a managed End. |
 | Safe Passage | Use **Return to Overworld** in the Dimensions screen or `/frontier return` once from each managed dimension. |
 
 ![Ember Crossing is completed after arriving in the managed Nether](images/advancements-ember-crossing.png)
@@ -67,6 +70,10 @@ Enable **Dimension Progression** and earn enough Overworld FXP to open the gates
 ![A Fixed Point shows one of the two lodestone compass bindings recorded](images/advancements-a-fixed-point.png)
 
 Place a lodestone at a useful landmark and use a compass on it to record progress toward **A Fixed Point**. For **Void Glide**, stay within the unlocked border while gliding over a gap with no terrain or blocks in the column.
+
+For **Dragon’s Draught**, bring glass bottles to the dragon fight and use one within reach of a lingering breath cloud.
+
+![Dragon’s Draught is complete after a glass bottle collects dragon’s breath in the managed End](images/advancements-dragons-draught.png)
 
 Frontier checks travel about once per second. Keep sprinting on soul terrain, stay inside the qualifying biome, or stay aboard your strider until the game records the goal. Expand toward the outer End islands to find both biomes for **Outer Islands**.
 
@@ -98,6 +105,9 @@ Minecraft saves the two return criteria separately. Each player can return from 
 | Fortune in Action | Trigger the Nexus FXP bonus while mining eligible natural diamond or emerald ore in unlocked Overworld territory. |
 | Foundry Output | Earn the world's first FXP payout from an approved recipe in a regular furnace in unlocked Overworld territory. |
 | Wayfinder’s Charter | Own an upgrade that discounts Nether expansion and unlock at least one managed Nether expansion. |
+| Three Trades | Personally earn upgraded mining, crop harvest, and combat FXP in unlocked Overworld territory. |
+| Ward at Work | Survive a hostile hit that a world Protection upgrade reduces in unlocked Overworld territory. |
+| Hastened Access | Open an Ancient Nexus with Haste II or stronger active in unlocked Overworld territory. |
 
 The five crafting goals require each player to take the appropriate Nexus from a crafting table’s result slot.
 
@@ -126,6 +136,12 @@ One player can make purchases for everyone. Each player earns the shared goals w
 **Foundry Output** and **Wayfinder’s Charter** are shared. With the bundled catalog, buy **Foundry Charter** and let a furnace finish smelting raw iron, copper, or gold for its first payout. For **Wayfinder’s Charter**, the world can buy **Nether Wayfinding** before or after its first managed Nether expansion.
 
 ![Foundry Output is complete after an eligible regular furnace credits its first shared FXP payout](images/advancements-foundry-output.png)
+
+With the bundled catalog, **Prospector’s Ledger**, **Harvest Records**, and **Vanguard Discipline** can provide the three bonuses for **Three Trades**. Once the upgrades are owned, mine eligible natural ore, harvest a qualifying ripe crop, and defeat a mob that grants combat FXP.
+
+![Three Trades shows two of three upgraded FXP rewards recorded](images/advancements-three-trades.png)
+
+For **Ward at Work**, buy **Frontier Ward** and survive a reduced hit that removes health or absorption. For **Hastened Access**, set a four-tier beacon to Haste II and use your Ancient Nexus while the effect is active.
 
 ## Survival advancements
 
