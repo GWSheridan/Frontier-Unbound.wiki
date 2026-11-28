@@ -37,3 +37,5 @@ Build an iron door with a stone pressure plate directly next to it for **Working
 For **Copper Care**, use an axe on an exposed copper block and honeycomb on an oxidized copper block. [Copper and other Building goals](Advancements#building)
 
 Once you have an Advanced Nexus, put a crafting table and a smithing table directly beside it for **Nexus Workshop**. With **Dimension Progression** turned on, you can earn **Anchor Point** by fully charging a respawn anchor in the managed Nether. [Nexus guide](Frontier-Nexus#build-a-nexus-workshop) · [Dimension goals](Advancements#personal-dimension-travel)
+
+For **Gourd Harvest**, leave room beside your melon and pumpkin stems, then break each fruit while it is still attached. To earn **Rail Miner**, ride a minecart while mining eligible natural iron and gold ore. [Farming goals](Advancements#farming) · [Mining goals](Advancements#mining)

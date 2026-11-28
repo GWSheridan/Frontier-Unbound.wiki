@@ -111,7 +111,7 @@ One player can make purchases for everyone. Each player earns the shared goals w
 
 ## Survival advancements
 
-Survival goals are personal to each player and count actions in unlocked Overworld territory. Mining, mature crop-breaking, and combat goals use actions that qualify for Frontier XP. Other goals track crop care, beekeeping, berry picking, planting, building, and exploring. New completions appear in the Frontier notification overlay. Each player’s criteria, including partial progress, save with Minecraft’s advancement records.
+Survival goals are personal to each player and count actions in unlocked Overworld territory. Mining, field-crop harvest, and combat goals use actions that qualify for Frontier XP. Other goals track fruit and stalk harvesting, crop care, beekeeping, berry picking, planting, building, and exploring. New completions appear in the Frontier notification overlay. Each player’s criteria, including partial progress, save with Minecraft’s advancement records.
 
 ### Mining
 
@@ -128,6 +128,8 @@ Use the correct tool on naturally generated ore. Ore placed by a player in an ac
 | Highland Vein | Mine eligible natural emerald ore at Y 96 or higher. |
 | A Coal Seam | Mine eight eligible natural coal ore blocks. Both regular and deepslate coal ore count. |
 | Under Pressure | Mine eligible natural deepslate diamond ore at Y −48 or lower. |
+| Submerged Seam | Mine eligible natural ore while your eyes are underwater. |
+| Rail Miner | Mine eligible natural iron ore and gold ore while riding a minecart. Stone and deepslate variants both count. |
 
 ![Rare Finds is completed in the native Frontier tab after mining diamond and emerald ore](images/survival-advancement-mining.png)
 
@@ -140,6 +142,8 @@ Frontier records the tool’s enchantments when the break starts. A successful b
 A Coal Seam counts one step per qualifying block you break.
 
 ![A Coal Seam shows seven of eight eligible coal ore blocks mined](images/advancements-a-coal-seam.png)
+
+Mine from a stationary or moving cart for **Rail Miner**. Put the track within reach of natural ore and ride the cart for both breaks.
 
 ### Farming
 
@@ -156,6 +160,8 @@ Break fully grown field crops for the crop harvest goals. Replanting and harvest
 | Soil to Seedbed | Use a hoe to turn coarse dirt into dirt, then use a hoe to turn dirt into farmland. Both steps can be done on the same block. |
 | Calm Harvest | Use shears to collect honeycomb and a glass bottle to collect honey from full bee nests or hives reached by lit campfire smoke. |
 | A Little Encouragement | Use bone meal to bring a field crop such as wheat to full maturity. |
+| Gourd Harvest | Break a melon and a pumpkin while each fruit is still attached to its matching stem. |
+| Cut and Come Again | Cut sugar cane and bamboo above their bases, leaving a block of the same stalk below each cut. |
 
 ![A Full Basket shows 15 of 16 eligible harvests completed](images/survival-advancement-farming.png)
 
@@ -170,6 +176,10 @@ Heirloom Plot records each planting when you use the seed or pod on farmland. Wa
 Keep a lit campfire beneath a full nest or hive so its smoke can reach it. For Calm Harvest, collect honeycomb and bottled honey from separate full sources or revisit the same one after it fills again.
 
 ![Calm Harvest shows one of the two smoked harvests recorded](images/advancements-calm-harvest.png)
+
+For **Gourd Harvest**, leave a free block beside each mature stem so the fruit can grow there. Harvest the fruit and leave the stem in place.
+
+![Gourd Harvest shows one of two attached fruits harvested](images/advancements-gourd-harvest.png)
 
 ### Combat
 
@@ -186,6 +196,8 @@ Earn credit for the defeat of a hostile mob that qualifies for combat FXP. Frien
 | Spearhead | Defeat an eligible hostile mob with a thrown trident. |
 | Hammerfall | Land the killing blow on an eligible hostile mob with a falling mace smash. |
 | Thin Margin | Defeat an eligible hostile mob while alive with two hearts or less. Frontier adds any absorption hearts to your current health when it checks the goal. |
+| Blast Control | Defeat an eligible hostile mob with a TNT explosion credited to you. |
+| Breathless Duel | Land the killing melee blow on an eligible hostile mob while your eyes are underwater. |
 
 ![Countershot is completed in the native Frontier tab after defeating a skeleton with a player-fired arrow](images/survival-advancement-combat.png)
 
@@ -200,6 +212,10 @@ Long Shot measures the straight-line distance from the player to the mob when th
 ![Hammerfall is complete after a killing mace smash](images/advancements-hammerfall.png)
 
 ![Thin Margin is complete after a hostile defeat at two hearts of total health](images/advancements-thin-margin.png)
+
+For **Blast Control**, light the TNT yourself with flint and steel so Minecraft credits you with the blast.
+
+![Breathless Duel is complete after a killing sword attack underwater](images/advancements-breathless-duel.png)
 
 ### Building
 
