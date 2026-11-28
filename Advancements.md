@@ -69,6 +69,20 @@ A preset can configure exact rewards for eligible vanilla or modded advancements
 
 Configured rewards apply to new completions by survival or adventure players. Existing completion records stay visible in the tab. Saved claims prevent a repeat payout after revocation, re-granting, or restarting the server. Frontier stage, territory, upgrade, and mastery goals award recognition in the tab and stay outside the FXP rule set. Eligible vanilla completions without an exact rule still use the world’s regular advancement reward rules.
 
+## Edit advancement rewards in-game
+
+1. Start creating a new world and choose **Modpack Developer** in Frontier setup. Import an existing preset if you want to edit it.
+2. Choose **Advancement Rewards…** and search by advancement name or namespaced ID. Search includes eligible entries from the data packs selected for this world. An imported rule for an absent pack remains editable.
+3. Choose an advancement. Enter a whole FXP amount from 0 to 1,000,000 and choose **Player** or **World** under **Once per**. Choose **Save Rule**. A zero-value rule suppresses the legacy payout for that ID. **Remove Rule** deletes the exact rule. Other eligible advancements then use the regular reward settings.
+4. Choose **Validate** to check your preset. The result lists how many saved rules reference advancements absent from the loaded packs.
+5. Choose **Export Preset** to write the JSON to `config/frontierunbound-presets`, or **Done** to use the edited settings in the new world.
+
+![The editor shows Stone Age set to 48 Frontier XP once per world](images/advancement-editor-rule.png)
+
+![The filtered catalogue shows two saved reward rules and a successful preset validation](images/advancement-editor-validated.png)
+
+For a dedicated server, install the exported preset before activating Frontier. [Preset fields and rules](Difficulty-and-configuration#advancement-rewards)
+
 ## Existing worlds
 
 Joining an existing world fills in shared goals that its saved progress already meets. Craft and take a Basic Nexus to earn Compass in Stone if that personal advancement is still incomplete.

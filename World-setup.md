@@ -28,10 +28,12 @@ The review screen shows whether dimension progression is enabled. [Dimension pro
 
 Choose **Modpack Developer** to work with presets in the same JSON format as the server configuration. Drop a preset onto the page or enter its path and select **Import**. Invalid files leave the current selection in place.
 
+Choose **Advancement Rewards…** to search loaded advancement names or IDs and set one-time FXP rewards. The editor can validate and export the preset. Choose **Done** to return to setup with the edited preset. [Advancement reward editor walkthrough](Advancements#edit-advancement-rewards-in-game)
+
 Choose **Export Preset** to save the displayed world configuration under `config/frontierunbound-presets`. Choose **Review** to use it in the new world. The game stores the chosen settings with that world.
 
-![The Modpack Developer setup screen shows the preset path, import and export controls, and a successful validation](images/setup-presets.png)
+![Modpack Developer setup shows the Advancement Rewards button and the location of the exported preset](images/setup-presets.png)
 
-If the installed `config/frontierunbound.json` uses Soft or Permanent lock, the pack controls difficulty, progression and expansion mode. The Casual Player controls and imported presets can still set the starting width within the installed maximum and turn the starter kit on or off.
+If the installed `config/frontierunbound.json` uses Soft or Permanent lock, the pack controls difficulty, progression, expansion mode, and advancement rewards. The Casual Player controls and imported presets can still set the starting width within the installed maximum and turn the starter kit on or off.
 
 For configuration on dedicated servers, follow the server guide. [Dedicated servers](Dedicated-servers)

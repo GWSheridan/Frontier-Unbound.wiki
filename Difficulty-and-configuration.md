@@ -38,7 +38,7 @@ Reward rules are read in order. Use an exact registry ID, a `#namespace:tag` for
 
 ## Advancement rewards
 
-Set `advancementRewards` in a world preset before activation. Use the full namespaced ID of each advancement. This example keeps the bundled Compass in Stone payout and adds a shared payout for Stone Age.
+Use **Advancement Rewards…** in Modpack Developer setup to edit this section in-game, or set `advancementRewards` in a world preset before activation. [Editor walkthrough](Advancements#edit-advancement-rewards-in-game) Use the full namespaced ID of each advancement. This example keeps the bundled Compass in Stone payout and adds a shared payout for Stone Age.
 
 ```json
 "advancementRewards": {
