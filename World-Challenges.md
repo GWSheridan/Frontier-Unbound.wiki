@@ -2,11 +2,9 @@
 
 Press **M** to open the Frontier Dashboard, then choose **World Challenges**. Use **Next** and **Previous** to switch pages when more than five challenges are active. You can also reach the Dashboard from **Options** or a placed Frontier Nexus. [Frontier Dashboard and HUD](Dashboard)
 
-Every Survival or Adventure player adds to the same counters. Play inside unlocked Overworld territory for the Overworld goals and inside any applicable Nether boundary for **Nether Delver**. Progress is automatic, and each goal adds its bonus to the world's earned and spendable Frontier XP once. Ordinary activity FXP still counts toward the player's personal contribution.
+Every Survival or Adventure player adds to the same counters. Each action must take place in the challenge's dimension and within its applicable Frontier territory. Each goal automatically adds its bonus to the world's earned and spendable Overworld FXP once. Ordinary activity FXP still counts toward the player's personal contribution.
 
 ## First batch
-
-![Page 1 shows a completed Bountiful Harvest and partial progress on the other four challenges](images/world-challenges.png)
 
 | Challenge | Default goal | World bonus |
 | --- | --- | ---: |
@@ -22,8 +20,6 @@ If you are starting out, expand the first few columns, then plant a wheat patch 
 
 ## Second batch
 
-![Page 2 shows a completed Workshop Circuit and partial fishing, shearing, archaeology, and Nether mining progress](images/world-challenges-second-page.png)
-
 | Challenge | Default goal | World bonus |
 | --- | --- | ---: |
 | River's Bounty | Reel in a fish 16 times with a fishing rod in the Overworld. | 70 FXP |
@@ -34,9 +30,25 @@ If you are starting out, expand the first few columns, then plant a wheat patch 
 
 Fishing counts one step per reel with a fish. Junk, treasure, and empty reels give no credit. Hover over **Workshop Circuit** to see the six qualifying blocks. **Nether Delver** excludes player-placed ore and works with either vanilla Nether travel or Frontier's optional Dimension Progression. Its bonus goes to the world's Overworld FXP balance. [Dimension progression](Dimension-progression)
 
-Counts and completion survive restarting the game or server. Updating an alpha.44 save preserves its first five challenges and adds the next five with bundled targets.
-
 On older saves, Nether Delver uses the ore placement history recorded by the old build. Alpha.45 records new placements of all three qualifying Nether ores.
+
+## Third batch
+
+![Page 3 shows Ironworks complete and four other shared challenges in progress](images/world-challenges.png)
+
+| Challenge | Default goal | World bonus |
+| --- | --- | ---: |
+| Ironworks | Smelt 32 raw iron in regular Overworld furnaces. Each finished smelt counts, including when hoppers handle the input and output. | 80 FXP |
+| Shield Line | Block 16 skeleton-fired arrows with a shield in the Overworld. | 70 FXP |
+| Waystone Network | Bind a compass to a lodestone at least 32 blocks horizontally from the origin in each of four distinct Overworld chunks. | 130 FXP |
+| Gilded Exchange | Hand gold ingots directly to adult piglins in the Nether. Count 12 accepted offers. | 90 FXP |
+| End City Sweep | Defeat eight shulkers in the End. | 150 FXP |
+
+Use a regular furnace for Ironworks. Its challenge bonus is separate from the daily Foundry Dividend allowance. For Waystone Network, press **F3 + G** to see chunk borders and hover over the row in the Dashboard for the distance reminder. Gilded Exchange and End City Sweep work with both vanilla travel and Frontier's optional Dimension Progression. [Dimension progression](Dimension-progression)
+
+![The top-left Frontier notification shows the shared 80 FXP bonus after the last Ironworks smelt](images/ironworks-completion.png)
+
+Counts and completion survive restarting the game or server. Updating to alpha.46 keeps existing challenge progress and adds the new goals with bundled targets.
 
 ## Configure a world preset
 
@@ -51,6 +63,6 @@ Use `worldChallenges` in a modpack preset or in `config/frontierunbound.json` be
 }
 ```
 
-Add the section to a complete preset. The first batch uses `miners_fortune`, `bountiful_harvest`, `growing_herd`, `frontier_defender`, and `overworld_scout`. The second batch uses `rivers_bounty`, `workshop_circuit`, `wool_stockpile`, `trailside_relics`, and `nether_delver`.
+Add the section to a complete preset. The first batch uses `miners_fortune`, `bountiful_harvest`, `growing_herd`, `frontier_defender`, and `overworld_scout`. The second batch uses `rivers_bounty`, `workshop_circuit`, `wool_stockpile`, `trailside_relics`, and `nether_delver`. The third batch uses `ironworks`, `shield_line`, `waystone_network`, `gilded_exchange`, and `end_city_sweep`.
 
 Workshop Circuit accepts a target of at most six. A lower target can be met with any combination of that many distinct qualifying workstations. Rules are saved at activation. The goals have no timer and retain their preset targets when the world's Frontier difficulty changes. [Server configuration and preset validation](Difficulty-and-configuration)
