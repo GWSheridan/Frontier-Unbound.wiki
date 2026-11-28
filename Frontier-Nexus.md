@@ -4,6 +4,8 @@ The Frontier Nexus is a craftable block that opens the World Dashboard, Territor
 
 ![The Ancient Nexus with its amber face sits beside an Enchanted Nexus in the Overworld](images/nexus-ancient-block.png)
 
+Crafting each available Nexus tier earns a personal advancement. Take the crafted Nexus from the result slot to record it in your Frontier tab. [Nexus crafting goals](Advancements#nexus-and-world-upgrades)
+
 ## Craft and use the Basic Nexus
 
 Arrange **4 stone bricks**, **2 iron ingots**, **2 copper ingots**, and **1 emerald** in a crafting table.

@@ -17,13 +17,39 @@ In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unb
 
 [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks) · [Dimension progression](Dimension-progression)
 
+### Personal dimension travel
+
+Enable **Dimension Progression** and earn enough Overworld FXP to open the gates. These goals track each player’s own arrivals and returns. Charted Depths above tracks the world’s shared Nether expansion.
+
+| Goal | How to complete it |
+| --- | --- |
+| Ember Crossing | Safely enter a Frontier-managed Nether in Survival or Adventure. |
+| The Far Shore | Safely enter a Frontier-managed End in Survival or Adventure. |
+| Safe Passage | Use **Return to Overworld** in the Dimensions screen or `/frontier return` once from each managed dimension. |
+
+![Ember Crossing is completed after arriving in the managed Nether](images/advancements-ember-crossing.png)
+
+![Safe Passage shows one of two successful returns recorded](images/advancements-safe-passage-partial.png)
+
+![Safe Passage is complete after returning safely from the Nether and the End](images/advancements-safe-passage-complete.png)
+
+Minecraft saves the two return criteria separately. Each player can return from the dimensions in either order. [Entering dimensions and returning safely](Dimension-progression#safe-portals-and-return)
+
 ## Nexus and world upgrades
 
 | Goal | How to complete it |
 | --- | --- |
-| Compass in Stone | Take a Basic Frontier Nexus from the result slot after crafting it. Each player crafts their own to earn this advancement. |
+| Compass in Stone | Craft a Basic Frontier Nexus. |
+| Stonebound | Craft a Reinforced Frontier Nexus. |
+| The Surveyor’s Lens | Craft an Advanced Frontier Nexus. |
+| Amethyst Attunement | Craft an Enchanted Frontier Nexus. |
+| Timeworn Heart | Craft an Ancient Frontier Nexus. |
 | Foundations of Power | Buy the world's first shared upgrade. |
 | A Place for Every Tool | Own a shared upgrade in each of three different branches. For example, buy Prospector’s Ledger in Mining, Harvest Records in Agriculture, and Vanguard Discipline in Combat. |
+
+The five crafting goals require each player to take the appropriate Nexus from a crafting table’s result slot.
+
+![Timeworn Heart is completed in the Frontier tab after crafting an Ancient Nexus](images/advancements-timeworn-heart.png)
 
 One player can make purchases for everyone. Each player earns the shared goals when the world meets the requirement or when they join a world that already has. [Frontier Nexus recipes and World Upgrades](Frontier-Nexus)
 

@@ -34,6 +34,8 @@ Nether portals use Minecraft's usual coordinate scaling and exit search. Frontie
 
 Use **Return to Overworld** from the Dimensions screen or `/frontier return` to try that same safe route from another dimension. If the search fails, you stay in your current dimension. Frontier gives travel warnings through the existing movable notification overlay. [Notification settings](Notifications)
 
+The personal **Ember Crossing** and **The Far Shore** advancements track safe arrivals in the managed Nether and End. Use **Return to Overworld** from both destinations to complete **Safe Passage**. [Travel advancement requirements](Advancements#personal-dimension-travel)
+
 ## Configure dimensions
 
 Each registered dimension appears in the view when dimension progression is enabled. Provide an entry under `dimensions.rules` for each managed dimension. Use `"*"` for other registered dimensions with no specific rule. Nether and End each use an explicit rule.
