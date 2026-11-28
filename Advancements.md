@@ -40,6 +40,8 @@ Enable **Dimension Progression** and earn enough Overworld FXP to open the gates
 | Borrowed Fire | Defeat a ghast with a returned ghast fireball in unlocked territory in a managed Nether. |
 | Basalt Circuit | Visit Basalt Deltas and Nether Wastes inside unlocked territory in a managed Nether. |
 | Fireproof Dive | Submerge your eyes in lava while you have Fire Resistance in unlocked territory in a managed Nether. |
+| Light From Below | Harvest a glowstone block with Silk Touch in unlocked territory in a managed Nether. |
+| Nether Canopy | Use bone meal to grow a huge crimson fungus and a huge warped fungus in unlocked territory in a managed Nether. |
 | End Cartographer | Reach an unlocked End position at least 64 horizontal blocks from the world’s first managed End arrival. |
 | Shellbreaker | Defeat a shulker that qualifies for Frontier XP inside unlocked territory in a managed End. |
 | Chorus Gardener | Plant a chorus flower directly on end stone in unlocked territory in a managed End. |
@@ -48,6 +50,7 @@ Enable **Dimension Progression** and earn enough Overworld FXP to open the gates
 | Void Glide | Glide with elytra above an empty column in unlocked managed End territory. |
 | Dragon’s Draught | Collect dragon’s breath with a glass bottle inside unlocked territory in a managed End. |
 | End Lift | Be airborne with Levitation in unlocked territory in a managed End. |
+| End Cache | Craft a shulker box from two shulker shells and a chest in unlocked territory in a managed End. |
 | Safe Passage | Use **Return to Overworld** in the Dimensions screen or `/frontier return` once from each managed dimension. |
 
 ![Ember Crossing is completed after arriving in the managed Nether](images/advancements-ember-crossing.png)
@@ -81,6 +84,10 @@ For **Dragon’s Draught**, bring glass bottles to the dragon fight and use one 
 **Basalt Circuit** records the two biomes separately. For **Fireproof Dive**, apply Fire Resistance before diving and stay submerged until Frontier records it. A shulker projectile can lift you off the ground for **End Lift**.
 
 ![Basalt Circuit shows one of two Nether biome visits recorded](images/advancements-basalt-circuit.png)
+
+For **Nether Canopy**, plant each fungus on its matching nylium and leave room for the trunk and cap. Use bone meal until it grows. For **End Cache**, take the finished box from the crafting table while you are in the managed End.
+
+![Nether Canopy shows one of two huge Nether fungi grown](images/advancements-nether-canopy.png)
 
 Frontier checks travel about once per second. Keep sprinting on soul terrain, stay inside the qualifying biome, or stay aboard your strider until the game records the goal. Expand toward the outer End islands to find both biomes for **Outer Islands**.
 
@@ -118,6 +125,9 @@ Minecraft saves the two return criteria separately. Each player can return from 
 | Survey Dividend | Be the player who earns a boosted first Overworld biome discovery reward using a World Upgrade. |
 | Surveyed Claim | Confirm a neighbouring chunk purchase that costs less because of a World Upgrade in a Chunk Unlocks world. |
 | Foundry Shift | Fill the shared regular-furnace FXP allowance within one reward period. |
+| Nexus Bearing | Bind a compass to a lodestone directly beside any Nexus on the same level in unlocked Overworld territory. |
+| Outpost Investment | Buy a World Upgrade at an unlocked Overworld Nexus at least 64 horizontal blocks from the starting column. |
+| Wayfinder’s Breakthrough | Personally earn Nether FXP that triggers an expansion before the milestone’s full requirement thanks to an active World Upgrade. |
 
 The five crafting goals require each player to take the appropriate Nexus from a crafting table’s result slot.
 
@@ -160,6 +170,12 @@ For **Surveyed Claim**, buy **Survey Lines** after opening the starting chunk, t
 ![Surveyed Claim is complete in the Frontier advancement tab after a discounted neighbouring chunk purchase](images/advancements-surveyed-claim.png)
 
 With the bundled **Foundry Charter**, 60 approved smelts in one 24,000-tick reward period fill the 120 FXP allowance for **Foundry Shift**. Smelts can be split across regular furnaces in unlocked Overworld territory. The goal is shared and stays earned when the allowance refreshes. [Furnace and upgrade guide](Frontier-Nexus#fortune-and-automation)
+
+For **Nexus Bearing**, place the lodestone against a side of the Nexus and use a compass on the lodestone. For **Outpost Investment**, open the distant Nexus and confirm an upgrade purchase there.
+
+For **Wayfinder’s Breakthrough**, buy **Nether Wayfinding** and earn a local reward while close to the reduced threshold. For example, under the bundled Normal rules, moving from 2,879 to 2,885 Nether FXP by mining quartz clears the discounted third milestone at 2,880 FXP. Its undiscounted requirement is 3,600 FXP. [Nether Wayfinding guide](Dimension-progression#nether-wayfinding)
+
+![Wayfinder’s Breakthrough is complete after a mining payout crosses the discounted Nether expansion threshold](images/advancements-wayfinders-breakthrough.png)
 
 ## Survival advancements
 

@@ -59,3 +59,5 @@ In a Chunk Unlocks world, buy **Survey Lines** and confirm a discounted neighbou
 Use a pickaxe to mine natural stone and deepslate for **Across the Strata**. Bring an empty bucket to an adult cow and an adult goat for **Milk Run**. [Mining goals](Advancements#mining) · [Farming goals](Advancements#farming)
 
 Wire a comparator to read a chiseled bookshelf, then add a book for **Library Signal**. As your territory grows into the mountains, visit Snowy Slopes and Frozen Peaks for **Frostline Circuit**. [Building goals](Advancements#building) · [Exploration goals](Advancements#exploration)
+
+Place a lodestone beside a Nexus and bind a compass to it for **Nexus Bearing**. In a managed Nether, grow a huge crimson fungus and a huge warped fungus for **Nether Canopy**. [Nexus goals](Advancements#nexus-and-world-upgrades) · [Dimension goals](Advancements#personal-dimension-travel)

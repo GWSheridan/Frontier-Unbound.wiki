@@ -8,6 +8,8 @@ Crafting each available Nexus tier earns a personal advancement. Take the crafte
 
 ![Nexus Network shows five of five Nexus tiers opened](images/advancements-nexus-network.png)
 
+Bind a compass to a lodestone beside a Nexus for **Nexus Bearing**. At a Nexus at least 64 horizontal blocks from the starting column, open its menu and confirm an upgrade purchase for **Outpost Investment**. [Nexus advancement requirements](Advancements#nexus-and-world-upgrades)
+
 Place any Nexus at least 64 horizontal blocks from your Frontier starting column to earn **Outpost Nexus**. The placement must be in unlocked Overworld territory while you are in Survival or Adventure.
 
 ![Outpost Nexus is complete after a qualifying placement](images/advancements-outpost-nexus.png)
@@ -163,6 +165,8 @@ Survive a hostile hit that Frontier Ward reduces to earn **Ward at Work**. The h
 Turn on **Dimension progression** at world setup to use Nether Wayfinding with the bundled Nether rules. At Normal difficulty, it lowers the first expansion from **500 to 400 earned Nether FXP**. A visited Nether already above the new threshold expands immediately. [Nether milestones and portal entry](Dimension-progression#nether-wayfinding)
 
 **Wayfinder’s Charter** unlocks for the world once it owns the Nether expansion discount and has unlocked an expansion in the managed Nether. Either condition can be met first. [Nexus advancement requirements](Advancements#nexus-and-world-upgrades)
+
+**Wayfinder’s Breakthrough** goes to the player whose Nether FXP reward triggers an expansion while the world is still below the milestone’s undiscounted requirement.
 
 ![The Dimensions branch shows Nether Wayfinding and the 90 FXP purchase confirmation](images/nexus-nether-wayfinding.png)
 

@@ -30,6 +30,8 @@ The entry gate still uses the configured `entryXp` value, normally 120 earned Ov
 
 Owning the discount and unlocking at least one managed Nether expansion completes the shared **Wayfinder’s Charter** advancement.
 
+With the discount active, personally earn the local FXP that crosses a reduced milestone before its undiscounted requirement to earn **Wayfinder’s Breakthrough**. [Nexus advancement requirements](Advancements#nexus-and-world-upgrades)
+
 ## Safe portals and return
 
 Nether portals use Minecraft's usual coordinate scaling and exit search. Frontier checks entry before the search and verifies that the landing has solid support, clearance, and room inside the unlocked border. It checks nearby positions when the proposed exit is unsafe. A return portal with no valid landing can route to safe ground near the Overworld starting column.
@@ -51,6 +53,8 @@ The personal **Ember Crossing** and **The Far Shore** advancements track safe ar
 - **Borrowed Fire** records a ghast defeat from a returned ghast fireball inside unlocked Nether territory.
 - **Basalt Circuit** records separate visits to Basalt Deltas and Nether Wastes in unlocked Nether territory.
 - **Fireproof Dive** records going eye-deep in Nether lava while Fire Resistance is active.
+- **Light From Below** records using Silk Touch to harvest a glowstone block in unlocked Nether territory.
+- **Nether Canopy** records growing huge crimson and warped fungi with bone meal on their matching nylium in unlocked Nether territory.
 - **Shellbreaker** records a qualifying player-attributed shulker defeat inside unlocked End territory. Expand towards the outer islands to reach an End city.
 - **Chorus Gardener** records planting a chorus flower directly on end stone in unlocked End territory.
 - **Outer Islands** records a visit to End Highlands and End Barrens in unlocked End territory. Expand toward the outer islands and stay in each biome until Frontier records the visit.
@@ -58,6 +62,7 @@ The personal **Ember Crossing** and **The Far Shore** advancements track safe ar
 - **Void Glide** records elytra flight over an empty column within the unlocked End border. Fly over a gap between islands until Frontier records the glide.
 - **Dragon’s Draught** records using a glass bottle near a dragon’s breath cloud inside unlocked End territory.
 - **End Lift** records being airborne with Levitation in unlocked End territory. A hit from a shulker projectile can lift you.
+- **End Cache** records taking a crafted shulker box from a crafting table in unlocked End territory.
 - **Boundless Horizons** is shared by the world. Reach the final configured expansion in both dimensions. With the bundled Normal rules, the final widths are **1,024** blocks in the Nether and **8,192** blocks in the End.
 
 ![The End Unfolds shows the shared End expansion goal completed](images/advancements-the-end-unfolds.png)
