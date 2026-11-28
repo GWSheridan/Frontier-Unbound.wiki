@@ -2,7 +2,7 @@
 
 In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unbound** compass tab. The parchment map contains the ten world stages from Humble Beginnings to Frontier Unbound. Drag the map to follow branches beyond the visible area. Hover over an icon for its requirement.
 
-![The Frontier Unbound advancements tab shows territory, Nexus crafting, and survival branches](images/advancements-frontier-tab.png)
+![The Frontier Unbound tab places personal survival goals alongside shared world upgrades](images/advancements-frontier-tab.png)
 
 ## Territory and dimensions
 
@@ -29,7 +29,7 @@ One player can make purchases for everyone. Each player earns the shared goals w
 
 ## Survival advancements
 
-The nine survival goals introduced in **0.1.0-alpha.18** are personal to each player. Complete them through actions that qualify for Frontier XP in unlocked Overworld territory. New completions appear in the Frontier notification overlay. Each player’s criteria, including partial progress, save with Minecraft’s advancement records.
+Survival goals are personal to each player and count actions in unlocked Overworld territory. Mining, farming, and combat goals use actions that qualify for Frontier XP. Building and Exploration goals use block placement, biome visits, distance, and elevation. New completions appear in the Frontier notification overlay. Each player’s criteria, including partial progress, save with Minecraft’s advancement records.
 
 ### Mining
 
@@ -67,7 +67,33 @@ Earn credit for the defeat of a hostile mob that qualifies for combat FXP. Frien
 
 ![Countershot is completed in the native Frontier tab after defeating a skeleton with a player-fired arrow](images/survival-advancement-combat.png)
 
-A modpack creator can add one-time FXP to any of these nine goals through the Advancement Rewards editor. The bundled setup still pays the usual FXP for eligible survival actions. [Edit advancement rewards](#edit-advancement-rewards-in-game)
+### Building
+
+Place each listed block yourself in Survival or Adventure mode. Your placements can be at different sites in the same world.
+
+| Goal | How to complete it |
+| --- | --- |
+| A Place to Work | Place a crafting table, regular furnace, and chest. |
+| Framed and Glazed | Place a wooden door, wooden stairs, and a glass pane. Clear and stained panes both count. |
+| Lights Along the Way | Place a torch, lantern, and campfire. Regular and soul variants both count. |
+
+![Framed and Glazed shows all three building materials completed](images/advancements-building-framed.png)
+
+### Exploration
+
+Frontier checks the biome and position of each Survival or Adventure player about once per second. Stay in a qualifying location until the game records the visit.
+
+| Goal | How to complete it |
+| --- | --- |
+| First Trail | Reach unlocked land at least 64 horizontal blocks from the Frontier starting column. |
+| Water’s Edge | Visit a river biome and an ocean biome within unlocked territory. Each visit is saved separately. |
+| Above the Tree Line | Reach Y 120 or higher while in an unlocked mountain biome. |
+
+![Water’s Edge shows one of two biome visits recorded](images/advancements-exploration-water.png)
+
+![Above the Tree Line is completed in the native Frontier tab at Y 120 in a mountain biome](images/advancements-exploration-mountain.png)
+
+A modpack creator can add one-time FXP to any of these personal goals through the Advancement Rewards editor. With the bundled rules, eligible survival actions still pay their usual FXP. [Edit advancement rewards](#edit-advancement-rewards-in-game)
 
 ## Difficulty mastery
 
