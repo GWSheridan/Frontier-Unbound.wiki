@@ -18,7 +18,7 @@ Expansions and stage milestones show a brief on-screen notification. You can mov
 
 Open **Pause Menu → Advancements** and select the Frontier Unbound compass tab. The native tree tracks the ten named stages from Origins to Unbound and has goals for territory, Nexus upgrades, difficulty mastery, and personal survival actions. [Frontier advancements guide](Advancements)
 
-![The native Frontier Unbound tab shows the Building branch](images/advancements-frontier-tab.png)
+![The native Frontier Unbound tab shows the shared World Upgrades milestones](images/advancements-frontier-tab.png)
 
 Try **First Vein** by mining eligible natural ore, **First Harvest** by harvesting a mature crop, or **Hold the Line** by defeating an eligible hostile mob. [Survival advancement requirements](Advancements#survival-advancements)
 

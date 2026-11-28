@@ -8,6 +8,10 @@ Crafting each available Nexus tier earns a personal advancement. Take the crafte
 
 ![Nexus Network shows five of five Nexus tiers opened](images/advancements-nexus-network.png)
 
+Place any Nexus at least 64 horizontal blocks from your Frontier starting column to earn **Outpost Nexus**. The placement must be in unlocked Overworld territory while you are in Survival or Adventure.
+
+![Outpost Nexus is complete after a qualifying placement](images/advancements-outpost-nexus.png)
+
 ## Craft and use the Basic Nexus
 
 Arrange **4 stone bricks**, **2 iron ingots**, **2 copper ingots**, and **1 emerald** in a crafting table.
@@ -82,6 +86,10 @@ The recipe appears in the recipe book when you obtain an Enchanted Nexus. Place 
 ![The Advanced Nexus can preview Frontier Ward and shows the Enchanted tier required for purchase](images/nexus-ward-tier-lock.png)
 
 Any upgrade with a prerequisite counts toward **Branch Builder**. For example, buy **Deep Survey** after **Prospector’s Ledger**. Buying **Prospector’s Luck** or **Foundry Charter** unlocks **Ancient Investment**. These are shared milestones. Players joining later receive them from the world’s saved purchases. [World upgrade advancements](Advancements#nexus-and-world-upgrades)
+
+With the bundled catalog, buying **Prospector’s Ledger** and **Deep Survey** completes Mining for **The Whole Branch**. A custom branch qualifies when the world owns all of its configured upgrades and the branch has at least two.
+
+For **Upgrade Ladder**, the tier printed on each upgrade counts. Prospector’s Ledger, Deep Survey, Vanguard Discipline, Frontier Ward, and Foundry Charter cover all five tiers. You can buy all of them from an Ancient Nexus.
 
 When a large GUI scale or a small window leaves less room, the tree shows one upgrade at a time. Use the arrows beside **Branch** when the branch has more upgrades to browse.
 

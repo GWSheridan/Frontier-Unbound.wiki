@@ -2,7 +2,7 @@
 
 In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unbound** compass tab. The parchment map contains the ten world stages from Humble Beginnings to Frontier Unbound. Drag the map to follow branches beyond the visible area. Hover over an icon for its requirement.
 
-![The Frontier Unbound tab shows the Building branch and its personal goals](images/advancements-frontier-tab.png)
+![The Frontier Unbound tab shows the shared World Upgrades milestones](images/advancements-frontier-tab.png)
 
 ## Territory and dimensions
 
@@ -22,23 +22,32 @@ In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unb
 
 ### Personal dimension travel
 
-Enable **Dimension Progression** and earn enough Overworld FXP to open the gates. These goals track each player’s travel in Survival or Adventure. The expansion goals above follow the world’s saved territory.
+Enable **Dimension Progression** and earn enough Overworld FXP to open the gates. These personal goals track travel and survival actions in managed dimensions. The expansion goals above follow the world’s saved territory.
 
 | Goal | How to complete it |
 | --- | --- |
 | Ember Crossing | Safely enter a Frontier-managed Nether in Survival or Adventure. |
 | The Far Shore | Safely enter a Frontier-managed End in Survival or Adventure. |
 | Nether Field Notes | Visit a Crimson Forest, a Warped Forest, and a Soul Sand Valley inside unlocked Nether territory. |
+| Embers in the Rock | Mine naturally generated Nether quartz ore and ancient debris with tools that qualify for drops and Frontier XP. |
+| Lava Ferryman | Ride a strider in lava within unlocked territory in a managed Nether. |
 | End Cartographer | Reach an unlocked End position at least 64 horizontal blocks from the world’s first managed End arrival. |
+| Shellbreaker | Defeat a shulker that qualifies for Frontier XP inside unlocked territory in a managed End. |
 | Safe Passage | Use **Return to Overworld** in the Dimensions screen or `/frontier return` once from each managed dimension. |
 
 ![Ember Crossing is completed after arriving in the managed Nether](images/advancements-ember-crossing.png)
 
 ![Nether Field Notes shows two of the three biome visits recorded](images/advancements-nether-field-notes.png)
 
+![Embers in the Rock shows one of two Nether ores recorded](images/advancements-embers-in-the-rock.png)
+
+![Lava Ferryman is complete after riding a strider in a managed Nether lava pool](images/advancements-lava-ferryman.png)
+
 ![End Cartographer is complete after reaching the required horizontal distance in the managed End](images/advancements-end-cartographer.png)
 
-Frontier checks your position about once per second. Stay inside each qualifying biome or at the required distance until the game records your visit.
+![Shellbreaker is complete after a player defeats a shulker in the managed End](images/advancements-shellbreaker.png)
+
+Frontier checks travel about once per second. Stay inside each qualifying biome, at the required distance, or aboard your strider until the game records the goal.
 
 ![Safe Passage shows one of two successful returns recorded](images/advancements-safe-passage-partial.png)
 
@@ -56,10 +65,13 @@ Minecraft saves the two return criteria separately. Each player can return from 
 | Amethyst Attunement | Craft an Enchanted Frontier Nexus. |
 | Timeworn Heart | Craft an Ancient Frontier Nexus. |
 | Nexus Network | Open the menu of a placed Basic, Reinforced, Advanced, Enchanted, and Ancient Nexus inside unlocked Overworld territory. |
+| Outpost Nexus | Place any Nexus inside unlocked Overworld territory at least 64 horizontal blocks from the starting column. |
 | Foundations of Power | Buy the world's first shared upgrade. |
 | A Place for Every Tool | Own a shared upgrade in each of three different branches. For example, buy Prospector’s Ledger in Mining, Harvest Records in Agriculture, and Vanguard Discipline in Combat. |
 | Branch Builder | Own an upgrade that requires another upgrade. Deep Survey qualifies after Prospector’s Ledger. |
 | Ancient Investment | Own an upgrade that requires an Ancient Nexus. Prospector’s Luck and Foundry Charter both qualify. |
+| The Whole Branch | Own every configured upgrade in a single branch that has at least two upgrades. |
+| Upgrade Ladder | Own at least one world upgrade that requires each of the five Nexus tiers. |
 
 The five crafting goals require each player to take the appropriate Nexus from a crafting table’s result slot.
 
@@ -69,9 +81,13 @@ Nexus Network records each tier when you open its menu in Survival or Adventure.
 
 ![Nexus Network shows menus opened at all five tiers](images/advancements-nexus-network.png)
 
+![Outpost Nexus is complete after placing a Nexus 64 horizontal blocks from the starting column](images/advancements-outpost-nexus.png)
+
 One player can make purchases for everyone. Each player earns the shared goals when the world meets the requirement or when they join a world that already has. [Frontier Nexus recipes and World Upgrades](Frontier-Nexus)
 
 ![Ancient Investment is complete after the world acquires an Ancient-tier upgrade](images/advancements-ancient-investment.png)
+
+![Upgrade Ladder is complete after the world buys an upgrade from each tier](images/advancements-upgrade-ladder.png)
 
 ## Survival advancements
 
