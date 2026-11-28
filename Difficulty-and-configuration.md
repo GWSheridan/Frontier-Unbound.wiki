@@ -36,6 +36,28 @@ Set `dimensions.enabled` to `true` before activating a world to enable dimension
 
 Reward rules are read in order. Use an exact registry ID, a `#namespace:tag` for a tagged registry, `namespace:*` for every eligible entry in one mod, or `*` to match all eligible entries. Set `dimension` when a rule applies only in a specific dimension. The first matching rule supplies the reward, including a reward of zero.
 
+## Advancement rewards
+
+Set `advancementRewards` in a world preset before activation. Use the full namespaced ID of each advancement. This example keeps the bundled Compass in Stone payout and adds a shared payout for Stone Age.
+
+```json
+"advancementRewards": {
+  "frontierunbound:nexus/compass_in_stone": { "xp": 20, "scope": "PLAYER" },
+  "minecraft:story/mine_stone": { "xp": 9, "scope": "WORLD" }
+}
+```
+
+| Setting | Meaning |
+| --- | --- |
+| `xp` | Whole amount from 0 through 1,000,000 FXP. Zero suppresses a matching regular advancement reward. |
+| `scope` | `PLAYER` pays once per player per world and credits their contribution. `WORLD` pays once for the shared world ledger. |
+
+Up to 512 exact IDs are supported. An explicit map replaces the bundled exact rules. Use an empty object to remove the exact rules, or omit the field to use the bundled **20 FXP PLAYER** rule for Compass in Stone. Exact rules take priority over the legacy `ADVANCEMENT` rules in `rewards`, including each dimension’s overrides. Remaining eligible advancements follow the existing dimension-aware reward rules.
+
+Eligible advancements have a visible display. In the `frontierunbound` namespace, only Compass in Stone accepts a rule. Frontier automatically grants the shared milestones, so keeping them outside the FXP rules prevents rewards from feeding back into world stages.
+
+Configured payouts save the claim and the Overworld FXP together. A previous per-player claim for the same advancement also prevents a new WORLD payout. [Earning and viewing advancement FXP](Advancements#frontier-xp-rewards)
+
 ## World upgrade tree
 
 Set `upgrades` to a list of node definitions in a world preset. The list replaces the bundled catalogue. An empty list disables world upgrades. Leave the field absent to use the twelve bundled upgrades in 0.1.0-alpha.13. Export an active default world with `/frontier admin export` for a full example.

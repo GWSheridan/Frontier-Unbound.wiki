@@ -10,7 +10,7 @@ The optional Dimension Progression setting gives the Nether and the End their ow
 
 Craft a Frontier Nexus to open the World Dashboard, Territory Map, and World Upgrade Tree. The Ancient tier opens the first Fortune and Automation upgrades. [Frontier Nexus and World Upgrades](Frontier-Nexus)
 
-The Frontier Unbound compass tab in Minecraft’s Advancements screen tracks world milestones, personal crafting goals, and mastery of all seven named Frontier difficulty presets. [Frontier advancements](Advancements)
+The Frontier Unbound compass tab in Minecraft’s Advancements screen tracks world milestones, personal crafting goals, and mastery of all seven named Frontier difficulty presets. Crafting your first Basic Nexus through Compass in Stone grants 20 FXP with the bundled rewards. [Frontier advancements](Advancements)
 
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.
 

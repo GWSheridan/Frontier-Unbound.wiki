@@ -55,6 +55,20 @@ A permanent lock in a pre-alpha.15 save verifies its preset from activation. Old
 
 [Difficulty presets and locks](Difficulty-and-configuration)
 
-## Existing worlds and FXP
+## Frontier XP rewards
 
-As of **0.1.0-alpha.14**, joining an existing world fills in the shared goals that its saved progress already meets. Craft a new Basic Nexus to earn Compass in Stone on that save. Frontier’s own advancements share the Advancements screen with vanilla goals and grant recognition in the tree. Eligible vanilla advancement completions can still award FXP according to the world's reward rules.
+In **0.1.0-alpha.16**, **Compass in Stone** awards **20 Frontier XP once per player** when they earn it. Use a crafting table and take the Basic Frontier Nexus from the result slot. The reward goes to the shared Overworld balance and credits the crafter’s contribution.
+
+![A crafting table shows the completed Basic Frontier Nexus recipe in Minecraft](images/advancement-reward-nexus-crafting.png)
+
+The payout appears in the Frontier overlay. Move, scale, or hide it under **Options → Frontier Notifications**. [Notification settings](Notifications)
+
+![The top-left Frontier overlay confirms a 20 FXP reward for Compass in Stone](images/advancement-reward-compass-overlay.png)
+
+A preset can configure exact rewards for eligible vanilla or modded advancements. Use **PLAYER** for a separate claim per player or **WORLD** for one claim across the whole world. Both add to the shared Overworld balance. A WORLD reward leaves individual contribution totals unchanged. [Configure advancement FXP](Difficulty-and-configuration#advancement-rewards)
+
+Configured rewards apply to new completions by survival or adventure players. Existing completion records stay visible in the tab. Saved claims prevent a repeat payout after revocation, re-granting, or restarting the server. Frontier stage, territory, upgrade, and mastery goals award recognition in the tab and stay outside the FXP rule set. Eligible vanilla completions without an exact rule still use the world’s regular advancement reward rules.
+
+## Existing worlds
+
+Joining an existing world fills in shared goals that its saved progress already meets. Craft and take a Basic Nexus to earn Compass in Stone if that personal advancement is still incomplete.
