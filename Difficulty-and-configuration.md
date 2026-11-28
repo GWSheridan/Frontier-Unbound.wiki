@@ -38,6 +38,8 @@ Set `dimensions.enabled` to `true` before activating a world to enable dimension
 
 Reward rules are read in order. Use an exact registry ID, a `#namespace:tag` for a tagged registry, `namespace:*` for every eligible entry in one mod, or `*` to match all eligible entries. Set `dimension` when a rule applies only in a specific dimension. The first matching rule supplies the reward, including a reward of zero.
 
+Use `worldChallenges` to set shared challenge targets and one-time FXP rewards before activating a world. [Challenge IDs and preset example](World-Challenges#configure-a-world-preset)
+
 ## Advancement rewards
 
 Use **Advancement Rewards…** in Modpack Developer setup to edit this section in-game, or set `advancementRewards` in a world preset before activation. [Editor walkthrough](Advancements#edit-advancement-rewards-in-game) Use the full namespaced ID of each advancement. This example keeps the bundled Compass in Stone payout and adds a shared payout for Stone Age.

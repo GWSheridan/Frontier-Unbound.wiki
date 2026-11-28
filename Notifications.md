@@ -1,6 +1,6 @@
 # Frontier notifications
 
-Territory expansions and newly reached stages appear in the top-left corner for five seconds. These are automatic notices. Run `/frontier stats` whenever you want the full progression details in chat.
+Territory expansions, newly reached stages, and completed world challenges appear in the top-left corner for five seconds by default. Run `/frontier stats` whenever you want the full progression details in chat. [World challenges](World-Challenges)
 
 The optional progress HUD has separate settings for an always-visible readout during play. [Dashboard and HUD](Dashboard)
 

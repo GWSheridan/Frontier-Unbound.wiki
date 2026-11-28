@@ -12,6 +12,8 @@ Craft a Frontier Nexus to open the World Dashboard, Territory Map, and World Upg
 
 The Frontier Unbound compass tab in Minecraft’s Advancements screen tracks world milestones, personal crafting goals, and mastery of all seven named Frontier difficulty presets. Crafting your first Basic Nexus through Compass in Stone grants 20 FXP with the bundled rewards. Modpack creators can edit these rewards in-game during world setup. The survival branches track personal goals for mining, farming, combat, building, and exploration. The Nexus and Dimensions branches track personal crafting, safe arrivals, and Frontier Return trips. [Survival advancements](Advancements#survival-advancements) [Frontier advancements](Advancements)
 
+Open **World Challenges** from the Frontier Dashboard to see the five shared Overworld goals for mining, crop harvests, breeding, hostile defeats, and biome visits. [World challenges](World-Challenges)
+
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.
 
 [Installation](Installation) · [World setup](World-setup) · [Getting started with in-game screenshots](Getting-started) · [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks) · [Dashboard and HUD](Dashboard) · [Frontier notifications](Notifications) · [Server configuration](Difficulty-and-configuration)
