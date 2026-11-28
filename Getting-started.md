@@ -16,6 +16,8 @@ After the survey, this Normal world has **2 FXP** and a **3 × 3** border. The n
 
 Expansions and stage milestones show a brief on-screen notification. You can move, resize, or hide it in Options. [Notification settings](Notifications)
 
-Open **Pause Menu → Advancements** and select the Frontier Unbound compass tab. The native tree tracks the ten named stages from Origins to Unbound and has goals for territory, Nexus upgrades, and difficulty mastery. [Frontier advancements guide](Advancements)
+Open **Pause Menu → Advancements** and select the Frontier Unbound compass tab. The native tree tracks the ten named stages from Origins to Unbound and has goals for territory, Nexus upgrades, difficulty mastery, and personal survival actions. [Frontier advancements guide](Advancements)
 
-![The native Frontier Unbound advancement tab shows stage, territory, and Nexus milestones](images/advancements-frontier-tab.png)
+![The native Frontier Unbound advancement tab shows territory, Nexus crafting, and survival branches](images/advancements-frontier-tab.png)
+
+Try **First Vein** by mining eligible natural ore, **First Harvest** by harvesting a mature crop, or **Hold the Line** by defeating an eligible hostile mob. [Survival advancement requirements](Advancements#survival-advancements)

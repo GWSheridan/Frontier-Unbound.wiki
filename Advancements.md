@@ -2,7 +2,7 @@
 
 In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unbound** compass tab. The parchment map contains the ten world stages from Humble Beginnings to Frontier Unbound. Drag the map to follow branches beyond the visible area. Hover over an icon for its requirement.
 
-![The Frontier Unbound advancements tab with territory and Nexus goals branching from the compass](images/advancements-frontier-tab.png)
+![The Frontier Unbound advancements tab shows territory, Nexus crafting, and survival branches](images/advancements-frontier-tab.png)
 
 ## Territory and dimensions
 
@@ -26,6 +26,48 @@ In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unb
 | A Place for Every Tool | Own a shared upgrade in each of three different branches. For example, buy Prospector’s Ledger in Mining, Harvest Records in Agriculture, and Vanguard Discipline in Combat. |
 
 One player can make purchases for everyone. Each player earns the shared goals when the world meets the requirement or when they join a world that already has. [Frontier Nexus recipes and World Upgrades](Frontier-Nexus)
+
+## Survival advancements
+
+The nine survival goals introduced in **0.1.0-alpha.18** are personal to each player. Complete them through actions that qualify for Frontier XP in unlocked Overworld territory. New completions appear in the Frontier notification overlay. Each player’s criteria, including partial progress, save with Minecraft’s advancement records.
+
+### Mining
+
+Use the correct tool on naturally generated ore. Ore placed by a player in an active Frontier world stays ineligible when moved by a piston. Both stone and deepslate ore variants count.
+
+| Goal | How to complete it |
+| --- | --- |
+| First Vein | Mine an ore that qualifies for mining FXP. |
+| Base Metals | Mine one eligible copper ore, iron ore, and gold ore. |
+| Rare Finds | Mine one eligible diamond ore and emerald ore. |
+
+![Rare Finds is completed in the native Frontier tab after mining diamond and emerald ore](images/survival-advancement-mining.png)
+
+### Farming
+
+Harvest fully grown crops by breaking them. Replanting and harvesting the same crop again counts toward A Full Basket once it matures.
+
+| Goal | How to complete it |
+| --- | --- |
+| First Harvest | Break a mature crop that qualifies for harvest FXP. |
+| Root and Grain | Harvest mature wheat, carrots, potatoes, and beetroot. |
+| A Full Basket | Harvest 16 eligible mature crops. The advancement tooltip shows your progress. |
+
+![A Full Basket shows 15 of 16 eligible harvests completed](images/survival-advancement-farming.png)
+
+### Combat
+
+Earn credit for the defeat of a hostile mob that qualifies for combat FXP. Friendly mobs and environmental deaths leave these goals unchanged.
+
+| Goal | How to complete it |
+| --- | --- |
+| Hold the Line | Defeat one eligible hostile mob. |
+| Three Threats | Defeat one eligible zombie, skeleton, and creeper. |
+| Countershot | Defeat an eligible skeleton with an arrow you fired. |
+
+![Countershot is completed in the native Frontier tab after defeating a skeleton with a player-fired arrow](images/survival-advancement-combat.png)
+
+A modpack creator can add one-time FXP to any of these nine goals through the Advancement Rewards editor. The bundled setup still pays the usual FXP for eligible survival actions. [Edit advancement rewards](#edit-advancement-rewards-in-game)
 
 ## Difficulty mastery
 

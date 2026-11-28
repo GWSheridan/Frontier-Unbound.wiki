@@ -54,7 +54,7 @@ Use **Advancement Rewards…** in Modpack Developer setup to edit this section i
 
 Up to 512 exact IDs are supported. An explicit map replaces the bundled exact rules. Use an empty object to remove the exact rules, or omit the field to use the bundled **20 FXP PLAYER** rule for Compass in Stone. Exact rules take priority over the legacy `ADVANCEMENT` rules in `rewards`, including each dimension’s overrides. Remaining eligible advancements follow the existing dimension-aware reward rules.
 
-Eligible advancements have a visible display. In the `frontierunbound` namespace, only Compass in Stone accepts a rule. Frontier automatically grants the shared milestones, so keeping them outside the FXP rules prevents rewards from feeding back into world stages.
+Eligible advancements have a visible display. In the `frontierunbound` namespace, Compass in Stone and the nine personal mining, farming, and combat goals accept exact rules. [Survival advancements](Advancements#survival-advancements) Frontier automatically grants the shared milestones, so keeping them outside the FXP rules prevents rewards from feeding back into world stages.
 
 Configured payouts save the claim and the Overworld FXP together. A previous per-player claim for the same advancement also prevents a new WORLD payout. [Earning and viewing advancement FXP](Advancements#frontier-xp-rewards)
 
