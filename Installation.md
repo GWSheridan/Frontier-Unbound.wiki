@@ -1,8 +1,8 @@
 # Installation
 
-Frontier Unbound 0.1.0-alpha.32 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
+Frontier Unbound 0.1.0-alpha.33 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
 
-Download the JAR for your loader from the 0.1.0-alpha.32 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.32](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.32)
+Download the JAR for your loader from the 0.1.0-alpha.33 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.33](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.33)
 
 | Loader | Install |
 | --- | --- |
@@ -12,4 +12,4 @@ Download the JAR for your loader from the 0.1.0-alpha.32 prerelease. The release
 
 After loading Minecraft, [set up a new singleplayer world](World-setup) or follow the [dedicated server instructions](Dedicated-servers).
 
-Keep a world backup when upgrading from an earlier alpha. Alpha.32 adds six Nexus and Dimensions goals, including shared goals that recognise saved world progress. [Nexus goals](Advancements#nexus-and-world-upgrades) · [Dimension goals](Advancements#territory-and-dimensions)
+Keep a world backup when upgrading from an earlier alpha. Alpha.33 adds six personal Mining, Farming, and Combat goals for new and existing worlds. [Survival advancements](Advancements#survival-advancements)

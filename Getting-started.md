@@ -43,3 +43,5 @@ For **Gourd Harvest**, leave room beside your melon and pumpkin stems, then brea
 Try **Bridgewright** by spanning a water channel with five wooden slabs in a straight line. As you explore, look for a Cherry Grove and a Pale Garden to earn **Petals and Pale Oaks**. [Building goals](Advancements#building) · [Exploration goals](Advancements#exploration)
 
 With **Foundry Charter** purchased, finish an approved smelt in a regular furnace for the shared **Foundry Output** goal. In worlds with **Dimension Progression**, bind a compass to a lodestone in the managed Nether and End for **A Fixed Point**. [Nexus goals](Advancements#nexus-and-world-upgrades) · [Dimension goals](Advancements#personal-dimension-travel)
+
+Feed wheat to a pair of cows and carrots to a pair of pigs. The calf and piglet each give you one step toward **Barnyard Generations**. [Farming goals](Advancements#farming)
