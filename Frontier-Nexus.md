@@ -4,7 +4,9 @@ The Frontier Nexus is a craftable block that opens the World Dashboard, Territor
 
 ![The Ancient Nexus with its amber face sits beside an Enchanted Nexus in the Overworld](images/nexus-ancient-block.png)
 
-Crafting each available Nexus tier earns a personal advancement. Take the crafted Nexus from the result slot to record it in your Frontier tab. [Nexus crafting goals](Advancements#nexus-and-world-upgrades)
+Crafting each available Nexus tier earns a personal advancement. Take the crafted Nexus from the result slot to record it in your Frontier tab. Open the menus of all five placed tiers in Survival or Adventure to earn **Nexus Network**. A Nexus placed by another player counts when you open it. [Nexus advancement requirements](Advancements#nexus-and-world-upgrades)
+
+![Nexus Network shows five of five Nexus tiers opened](images/advancements-nexus-network.png)
 
 ## Craft and use the Basic Nexus
 
@@ -78,6 +80,8 @@ The recipe appears in the recipe book when you obtain an Enchanted Nexus. Place 
 4. For an upgrade above Basic, open the tree from a Nexus of the required tier or higher and stay within use range until the purchase completes.
 
 ![The Advanced Nexus can preview Frontier Ward and shows the Enchanted tier required for purchase](images/nexus-ward-tier-lock.png)
+
+Any upgrade with a prerequisite counts toward **Branch Builder**. For example, buy **Deep Survey** after **Prospector’s Ledger**. Buying **Prospector’s Luck** or **Foundry Charter** unlocks **Ancient Investment**. These are shared milestones. Players joining later receive them from the world’s saved purchases. [World upgrade advancements](Advancements#nexus-and-world-upgrades)
 
 When a large GUI scale or a small window leaves less room, the tree shows one upgrade at a time. Use the arrows beside **Branch** when the branch has more upgrades to browse.
 

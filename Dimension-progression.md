@@ -36,6 +36,16 @@ Use **Return to Overworld** from the Dimensions screen or `/frontier return` to 
 
 The personal **Ember Crossing** and **The Far Shore** advancements track safe arrivals in the managed Nether and End. Use **Return to Overworld** from both destinations to complete **Safe Passage**. [Travel advancement requirements](Advancements#personal-dimension-travel)
 
+## Nether and End milestones
+
+- **Nether Field Notes** records a visit to a Crimson Forest, a Warped Forest, and a Soul Sand Valley inside unlocked Nether territory. Stay in each biome until Frontier records the visit.
+- **End Cartographer** uses the world’s first managed End arrival as its starting point. Reach an unlocked position at least 64 blocks away horizontally in Survival or Adventure.
+- **The End Unfolds** is shared by the world. With the default independent rules on Normal, the first expansion grows the End from **256 × 256** to **512 × 512** at **5,000 End FXP**. Custom world presets use their configured first expansion.
+
+![The End Unfolds shows the shared End expansion goal completed](images/advancements-the-end-unfolds.png)
+
+[Frontier advancements](Advancements#territory-and-dimensions)
+
 ## Configure dimensions
 
 Each registered dimension appears in the view when dimension progression is enabled. Provide an entry under `dimensions.rules` for each managed dimension. Use `"*"` for other registered dimensions with no specific rule. Nether and End each use an explicit rule.

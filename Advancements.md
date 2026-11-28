@@ -2,7 +2,7 @@
 
 In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unbound** compass tab. The parchment map contains the ten world stages from Humble Beginnings to Frontier Unbound. Drag the map to follow branches beyond the visible area. Hover over an icon for its requirement.
 
-![The Frontier Unbound compass tab shows Building goals branching from the main tree](images/advancements-frontier-tab.png)
+![The Frontier Unbound tab shows the World Upgrades branch and its milestones](images/advancements-frontier-tab.png)
 
 ## Territory and dimensions
 
@@ -12,22 +12,33 @@ In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unb
 | Take a Bearing | Confirm an expansion from **Plan Expansion** in a Directional world. |
 | Plot by Plot | Purchase a neighbouring chunk after unlocking the starting chunk. |
 | Charted Depths | Unlock the first territory expansion in a Nether managed by **Dimension Progression**. |
+| The End Unfolds | Unlock the first territory expansion in a managed End. |
 
 ![The Charted Depths tooltip shows the first managed Nether expansion requirement](images/advancements-charted-depths.png)
+
+![The End Unfolds is complete after the first managed End expansion](images/advancements-the-end-unfolds.png)
 
 [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks) · [Dimension progression](Dimension-progression)
 
 ### Personal dimension travel
 
-Enable **Dimension Progression** and earn enough Overworld FXP to open the gates. These goals track each player’s own arrivals and returns. Charted Depths above tracks the world’s shared Nether expansion.
+Enable **Dimension Progression** and earn enough Overworld FXP to open the gates. These goals track each player’s travel in Survival or Adventure. The expansion goals above follow the world’s saved territory.
 
 | Goal | How to complete it |
 | --- | --- |
 | Ember Crossing | Safely enter a Frontier-managed Nether in Survival or Adventure. |
 | The Far Shore | Safely enter a Frontier-managed End in Survival or Adventure. |
+| Nether Field Notes | Visit a Crimson Forest, a Warped Forest, and a Soul Sand Valley inside unlocked Nether territory. |
+| End Cartographer | Reach an unlocked End position at least 64 horizontal blocks from the world’s first managed End arrival. |
 | Safe Passage | Use **Return to Overworld** in the Dimensions screen or `/frontier return` once from each managed dimension. |
 
 ![Ember Crossing is completed after arriving in the managed Nether](images/advancements-ember-crossing.png)
+
+![Nether Field Notes shows two of the three biome visits recorded](images/advancements-nether-field-notes.png)
+
+![End Cartographer is complete after reaching the required horizontal distance in the managed End](images/advancements-end-cartographer.png)
+
+Frontier checks your position about once per second. Stay inside each qualifying biome or at the required distance until the game records your visit.
 
 ![Safe Passage shows one of two successful returns recorded](images/advancements-safe-passage-partial.png)
 
@@ -44,14 +55,23 @@ Minecraft saves the two return criteria separately. Each player can return from 
 | The Surveyor’s Lens | Craft an Advanced Frontier Nexus. |
 | Amethyst Attunement | Craft an Enchanted Frontier Nexus. |
 | Timeworn Heart | Craft an Ancient Frontier Nexus. |
+| Nexus Network | Open the menu of a placed Basic, Reinforced, Advanced, Enchanted, and Ancient Nexus inside unlocked Overworld territory. |
 | Foundations of Power | Buy the world's first shared upgrade. |
 | A Place for Every Tool | Own a shared upgrade in each of three different branches. For example, buy Prospector’s Ledger in Mining, Harvest Records in Agriculture, and Vanguard Discipline in Combat. |
+| Branch Builder | Own an upgrade that requires another upgrade. Deep Survey qualifies after Prospector’s Ledger. |
+| Ancient Investment | Own an upgrade that requires an Ancient Nexus. Prospector’s Luck and Foundry Charter both qualify. |
 
 The five crafting goals require each player to take the appropriate Nexus from a crafting table’s result slot.
 
 ![Timeworn Heart is completed in the Frontier tab after crafting an Ancient Nexus](images/advancements-timeworn-heart.png)
 
+Nexus Network records each tier when you open its menu in Survival or Adventure. You can use Nexus blocks placed by any player.
+
+![Nexus Network shows menus opened at all five tiers](images/advancements-nexus-network.png)
+
 One player can make purchases for everyone. Each player earns the shared goals when the world meets the requirement or when they join a world that already has. [Frontier Nexus recipes and World Upgrades](Frontier-Nexus)
+
+![Ancient Investment is complete after the world acquires an Ancient-tier upgrade](images/advancements-ancient-investment.png)
 
 ## Survival advancements
 

@@ -1,8 +1,8 @@
 # Installation
 
-Frontier Unbound 0.1.0-alpha.22 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
+Frontier Unbound 0.1.0-alpha.23 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
 
-Download the JAR for your loader from the 0.1.0-alpha.22 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.22](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.22)
+Download the JAR for your loader from the 0.1.0-alpha.23 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.23](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.23)
 
 | Loader | Install |
 | --- | --- |
@@ -12,4 +12,4 @@ Download the JAR for your loader from the 0.1.0-alpha.22 prerelease. The release
 
 After loading Minecraft, [set up a new singleplayer world](World-setup) or follow the [dedicated server instructions](Dedicated-servers).
 
-Keep a world backup when upgrading from an earlier alpha. Alpha.22 adds six personal goals for Building and Exploration. Existing worlds keep their saved progression and reward presets. [Survival advancements](Advancements#survival-advancements)
+Keep a world backup when upgrading from an earlier alpha. Alpha.23 adds six Nexus and Dimensions goals. Existing worlds award the new shared goals when players join a world whose saved purchases or End territory meet the requirements. [Frontier advancements](Advancements)
