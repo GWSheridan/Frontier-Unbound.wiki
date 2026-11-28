@@ -2,7 +2,7 @@
 
 In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unbound** compass tab. The parchment map contains the ten world stages from Humble Beginnings to Frontier Unbound. Drag the map to follow branches beyond the visible area. Hover over an icon for its requirement.
 
-![The Frontier Unbound compass tab shows Mining and Farming goals branching from the main tree](images/advancements-frontier-tab.png)
+![The Frontier Unbound compass tab shows Building goals branching from the main tree](images/advancements-frontier-tab.png)
 
 ## Territory and dimensions
 
@@ -113,15 +113,24 @@ Night Watch uses the target’s sky visibility and the Overworld clock from 13,0
 
 ### Building
 
-Place each listed block yourself in Survival or Adventure mode. Your placements can be at different sites in the same world.
+Place each listed block yourself in unlocked Overworld territory while in Survival or Adventure. For goals with several items, you can place them at different sites in the same world.
 
 | Goal | How to complete it |
 | --- | --- |
 | A Place to Work | Place a crafting table, regular furnace, and chest. |
 | Framed and Glazed | Place a wooden door, wooden stairs, and a glass pane. Clear and stained panes both count. |
 | Lights Along the Way | Place a torch, lantern, and campfire. Regular and soul variants both count. |
+| Specialist’s Workshop | Place a blast furnace, smoker, and stonecutter. |
+| Signal Works | Place a repeater, comparator, and redstone lamp. |
+| From the Ground Up | Place a scaffolding block with five uninterrupted scaffolding blocks directly beneath it. |
 
 ![Framed and Glazed shows all three building materials completed](images/advancements-building-framed.png)
+
+![Signal Works shows all three redstone components placed](images/advancements-signal-works.png)
+
+Hold scaffolding and use it on the side of an existing scaffolding block to extend the column upward.
+
+![From the Ground Up is complete after placing the sixth block of a straight scaffolding column](images/advancements-ground-up.png)
 
 ### Exploration
 
@@ -132,10 +141,21 @@ Frontier checks the biome and position of each Survival or Adventure player abou
 | First Trail | Reach unlocked land at least 64 horizontal blocks from the Frontier starting column. |
 | Water’s Edge | Visit a river biome and an ocean biome within unlocked territory. Each visit is saved separately. |
 | Above the Tree Line | Reach Y 120 or higher while in an unlocked mountain biome. |
+| Forest Circuit | Visit a forest, taiga, and jungle inside unlocked territory. |
+| Below the Surface | Reach Y −40 or lower inside unlocked territory where the sky is blocked. |
+| Bluewater Voyage | Ride a boat in an unlocked deep ocean biome. |
 
 ![Water’s Edge shows one of two biome visits recorded](images/advancements-exploration-water.png)
 
 ![Above the Tree Line is completed in the native Frontier tab at Y 120 in a mountain biome](images/advancements-exploration-mountain.png)
+
+Forest Circuit records one visit for each category. Birch forest, old growth pine taiga, and bamboo jungle are examples that count.
+
+![Forest Circuit shows two of the three woodland visits recorded](images/advancements-forest-circuit.png)
+
+Deep ocean, deep cold ocean, deep lukewarm ocean, and deep frozen ocean biomes qualify for Bluewater Voyage. Stay aboard until Frontier records the visit.
+
+![Bluewater Voyage shows the completed deep-ocean boating requirement](images/advancements-bluewater-voyage.png)
 
 A modpack creator can add one-time FXP to any of these personal goals through the Advancement Rewards editor. With the bundled rules, eligible survival actions still pay their usual FXP. [Edit advancement rewards](#edit-advancement-rewards-in-game)
 

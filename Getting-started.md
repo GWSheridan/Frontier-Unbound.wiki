@@ -25,3 +25,5 @@ Try **First Vein** by mining eligible natural ore, **First Harvest** by harvesti
 Later goals reward specific techniques such as **Silk Touch**, fully hydrated farmland, and sword combat at close range.
 
 Place a crafting table, regular furnace, and chest to earn **A Place to Work**. As your territory expands, reach a point 64 blocks from the starting column to earn **First Trail**. [Building](Advancements#building) · [Exploration](Advancements#exploration)
+
+Build a straight column of six scaffolding blocks for **From the Ground Up**, or take a boat into an unlocked deep ocean biome for **Bluewater Voyage**. [More Building and Exploration goals](Advancements#building)
