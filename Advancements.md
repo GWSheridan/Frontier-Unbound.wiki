@@ -2,7 +2,7 @@
 
 In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unbound** compass tab. The parchment map contains the ten world stages from Humble Beginnings to Frontier Unbound. Drag the map to follow branches beyond the visible area. Hover over an icon for its requirement.
 
-![The Frontier Unbound tab shows the personal Combat goals](images/advancements-frontier-tab.png)
+![The Frontier Unbound tab shows the personal Building goals](images/advancements-frontier-tab.png)
 
 ## Territory and dimensions
 
@@ -183,7 +183,7 @@ Long Shot measures the straight-line distance from the player to the mob when th
 
 ### Building
 
-These goals track your own placements in unlocked Overworld territory while in Survival or Adventure.
+These goals track your own placements and block interactions in unlocked Overworld territory while in Survival or Adventure.
 
 | Goal | How to complete it |
 | --- | --- |
@@ -196,6 +196,9 @@ These goals track your own placements in unlocked Overworld territory while in S
 | Working Entrance | Place an iron door and a stone pressure plate directly beside each other on the same floor. |
 | Smoke Signal | Place a lit campfire directly on a hay bale, or add the hay beneath an already lit campfire. Regular and soul campfires both count. |
 | Town Square | Place a bell, a decorated pot, and any banner. Standing and wall banners both count. |
+| Copper Care | Scrape an exposed copper block with an axe, and apply honeycomb to an oxidized copper block. |
+| Hall of Books | Place a lectern, a bookshelf, and a chiseled bookshelf. |
+| Beacon Base | Complete a 3 × 3 layer of valid beacon base blocks directly below a beacon. |
 
 ![Framed and Glazed shows all three building materials completed](images/advancements-building-framed.png)
 
@@ -215,6 +218,14 @@ Smoke Signal records the placement that completes the stack. Keep the campfire l
 
 For Town Square, the bell, pot, and banner can be placed at separate sites.
 
+For Copper Care, the axe must take the block from exposed copper back to fresh copper. Apply honeycomb to a green oxidized copper block to record the waxing step.
+
+![Copper Care shows both copper treatments recorded](images/advancements-copper-care.png)
+
+For Beacon Base, mix any valid beacon materials across the nine blocks. Place the beacon over the centre of the layer. Either the beacon or the last base block can complete the goal.
+
+![Beacon Base is complete after placing a beacon over a full 3 × 3 foundation](images/advancements-beacon-base.png)
+
 ### Exploration
 
 Frontier checks your position, biome, and means of travel about once per second in Survival or Adventure. Stay in a qualifying location or keep travelling until the game records the goal.
@@ -230,6 +241,9 @@ Frontier checks your position, biome, and means of travel about once per second 
 | Drylands Route | Visit a desert, a savanna, and badlands inside unlocked territory. Each visit is saved separately. |
 | Trail Rider | Ride a tamed horse in unlocked territory at least 64 horizontal blocks from the starting column. |
 | High Flight | Glide at Y 128 or higher in unlocked Overworld territory. |
+| Canopy Walk | Stand on leaf blocks in an unlocked jungle biome. |
+| Reef Diver | Swim underwater in an unlocked warm ocean biome. |
+| Cave Survey | Visit lush caves and dripstone caves inside unlocked Overworld territory. |
 
 ![Water’s Edge shows one of two biome visits recorded](images/advancements-exploration-water.png)
 
@@ -250,6 +264,12 @@ Windswept savanna and eroded badlands qualify for Drylands Route.
 Start your elytra glide well above Y 128 to give Frontier time to record High Flight before you descend past the threshold.
 
 ![High Flight is complete after gliding above the required altitude](images/advancements-high-flight.png)
+
+For Reef Diver, sprint while moving underwater until Frontier records your swim.
+
+![Reef Diver is complete after swimming underwater in a warm ocean](images/advancements-reef-diver.png)
+
+![Cave Survey shows one of the two cave biomes visited](images/advancements-cave-survey.png)
 
 A modpack creator can add one-time FXP to any of these personal goals through the Advancement Rewards editor. With the bundled rules, eligible survival actions still pay their usual FXP. [Edit advancement rewards](#edit-advancement-rewards-in-game)
 
