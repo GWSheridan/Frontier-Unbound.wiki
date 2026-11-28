@@ -57,3 +57,5 @@ Crouch and place a hopper against a barrel for **Stockroom Chute**. Look for bot
 In a Chunk Unlocks world, buy **Survey Lines** and confirm a discounted neighbouring unlock for **Surveyed Claim**. In a managed Nether, visit Basalt Deltas and Nether Wastes for **Basalt Circuit**. [Nexus goals](Advancements#nexus-and-world-upgrades) · [Dimension goals](Advancements#personal-dimension-travel)
 
 Use a pickaxe to mine natural stone and deepslate for **Across the Strata**. Bring an empty bucket to an adult cow and an adult goat for **Milk Run**. [Mining goals](Advancements#mining) · [Farming goals](Advancements#farming)
+
+Wire a comparator to read a chiseled bookshelf, then add a book for **Library Signal**. As your territory grows into the mountains, visit Snowy Slopes and Frozen Peaks for **Frostline Circuit**. [Building goals](Advancements#building) · [Exploration goals](Advancements#exploration)

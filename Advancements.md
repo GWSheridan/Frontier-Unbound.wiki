@@ -344,6 +344,9 @@ These goals track your own placements and block interactions in unlocked Overwor
 | Hanging Light | Hang a lantern or soul lantern directly below a vertical iron chain. |
 | Stockroom Chute | Place a hopper with its outlet pointing into a barrel. Placing the barrel at an existing hopper outlet also counts. |
 | Windowsill Garden | Use an empty flower pot to plant a fern and use an empty pot to plant a small flower such as a poppy. |
+| Dry Dock | Place a dry sponge close enough to water for the sponge to absorb it and turn wet. |
+| Library Signal | Insert a book into a chiseled bookshelf with an adjacent comparator aimed to read from the shelf. |
+| Hatchway | Open a trapdoor directly above a ladder on the same wall, or place the ladder under an already open and aligned hatch. |
 
 ![Framed and Glazed shows all three building materials completed](images/advancements-building-framed.png)
 
@@ -389,6 +392,12 @@ For **Stockroom Chute**, crouch and place the hopper against the side or top of 
 
 For **Hanging Light**, attach the iron chain vertically and aim at its underside with the lantern.
 
+For **Library Signal**, put the comparator’s input against the chiseled bookshelf. Leave the front of the shelf accessible, then insert a book into an empty slot. You can connect a redstone lamp to the comparator’s output to see the signal.
+
+![A book in a chiseled bookshelf sends a signal through the adjacent comparator to a lit redstone lamp](images/library-signal-example.png)
+
+For **Hatchway**, mount a wooden trapdoor on the same wall one block above the ladder, then open it so it sits flush with the ladder.
+
 ### Exploration
 
 Frontier checks most Exploration goals about once per second in Survival or Adventure. Bubble columns and powered rail travel are checked every tick, so even a short ride can count.
@@ -416,6 +425,9 @@ Frontier checks most Exploration goals about once per second in Survival or Adve
 | Marsh Circuit | Visit a Swamp and a Mangrove Swamp inside unlocked Overworld territory. |
 | Ride the Current | Enter an upward bubble column over soul sand and a downward bubble column over magma. |
 | Powered Passage | Ride a moving minecart over a powered rail that is receiving redstone power. |
+| Frostline Circuit | Visit Snowy Slopes and Frozen Peaks inside unlocked Overworld territory. |
+| Echoes Below | Stand on a sculk block below Y 0 in a Deep Dark biome. |
+| Overland Freight | Ride a saddled donkey or mule carrying an item in its chest at least 64 horizontal blocks from the Frontier starting column. |
 
 ![Water’s Edge shows one of two biome visits recorded](images/advancements-exploration-water.png)
 
@@ -456,6 +468,12 @@ For **Layers of History**, brush suspicious sand at a desert pyramid and suspici
 ![Marsh Circuit shows one of the two swamp visits recorded in the Frontier advancement tab](images/advancements-marsh-circuit.png)
 
 For **Ride the Current**, use water source blocks throughout each column. Soul sand pushes you up and magma pulls you down. For **Powered Passage**, power the rail with a redstone source and roll over it while seated in the minecart.
+
+**Frostline Circuit** records the two mountain biomes separately. Stay in each biome until Frontier records it.
+
+![Frostline Circuit shows one of two snowy mountain biomes visited in the Frontier advancement tab](images/advancements-frostline-circuit.png)
+
+For **Overland Freight**, tame and saddle a donkey or mule, attach a chest, and load at least one item into it before riding.
 
 A modpack creator can add one-time FXP to any of these personal goals through the Advancement Rewards editor. With the bundled rules, eligible survival actions still pay their usual FXP. [Edit advancement rewards](#edit-advancement-rewards-in-game)
 
