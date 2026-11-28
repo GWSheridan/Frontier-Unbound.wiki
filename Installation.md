@@ -1,8 +1,8 @@
 # Installation
 
-Frontier Unbound 0.1.0-alpha.42 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
+Frontier Unbound 0.1.0-alpha.43 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
 
-Download the JAR for your loader from the 0.1.0-alpha.42 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.42](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.42)
+Download the JAR for your loader from the 0.1.0-alpha.43 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.43](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.43)
 
 | Loader | Install |
 | --- | --- |
@@ -12,4 +12,4 @@ Download the JAR for your loader from the 0.1.0-alpha.42 prerelease. The release
 
 After loading Minecraft, [set up a new singleplayer world](World-setup) or follow the [dedicated server instructions](Dedicated-servers).
 
-Keep a world backup when upgrading from an earlier alpha. Alpha.42 adds six personal Mining, Farming, and Combat goals in unlocked Overworld territory. [Mining goals](Advancements#mining) · [Farming goals](Advancements#farming) · [Combat goals](Advancements#combat)
+Keep a world backup when upgrading from an earlier alpha. Alpha.43 reaches 200 Frontier gameplay advancements with 19 new personal goals and the shared locked-Custom mastery goal. [Frontier advancements](Advancements)

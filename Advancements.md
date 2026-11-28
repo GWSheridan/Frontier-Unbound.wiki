@@ -2,6 +2,8 @@
 
 In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unbound** compass tab. The parchment map contains the ten world stages from Humble Beginnings to Frontier Unbound. Drag the map to follow branches beyond the visible area. Hover over an icon for its requirement.
 
+Alpha.43 contains **200 Frontier gameplay advancements**, including the personal goals and shared milestones described in this guide.
+
 ![The Frontier Unbound tab shows the personal Building goals](images/advancements-frontier-tab.png)
 
 ## Territory and dimensions
@@ -206,6 +208,12 @@ Use the correct tool on naturally generated ore. Ore placed by a player in an ac
 | Silent Recovery | Use Silk Touch to harvest a sculk shrieker that can summon a Warden. |
 | Live Wire | Mine eligible natural redstone ore and deepslate redstone ore while each is glowing. |
 | Clay Split | Collect clay balls without Silk Touch and an intact clay block with Silk Touch. |
+| Geode Shell | Mine calcite and smooth basalt with a pickaxe that can harvest them. |
+| Flint Finder | Mine gravel with a shovel enchanted with Fortune III or higher. |
+| Ice Quarry | Harvest packed ice and blue ice with a Silk Touch pickaxe. Each ice type is recorded separately. |
+| Lantern Diver | Harvest a sea lantern with Silk Touch while your eyes are underwater. |
+| Haste at the Face | Mine eligible natural ore while Haste II or stronger is active. |
+| Cave Sample | Mine eligible natural copper ore below Y 0 in a Dripstone Caves biome. |
 
 ![Rare Finds is completed in the native Frontier tab after mining diamond and emerald ore](images/survival-advancement-mining.png)
 
@@ -228,6 +236,10 @@ For **The Last Chip**, use a pickaxe with one point of durability left that can 
 For **Across the Strata**, mine each rock where it generates. For **Silent Recovery**, bring a Silk Touch hoe to the Deep Dark and harvest a shrieker in place. A shrieker placed by a player loses its ability to summon a Warden.
 
 For **Live Wire**, tap the ore to make it glow, then finish mining it while it is lit. For **Clay Split**, use a normal shovel for clay balls and a Silk Touch shovel for the intact block. Either order works.
+
+Look for smooth basalt and calcite around an amethyst geode for **Geode Shell**. Use a Silk Touch pickaxe for both parts of **Ice Quarry**. You can record the ice types in either order.
+
+![Ice Quarry shows one of two ice types harvested after the player collects packed ice with Silk Touch](images/advancements-ice-quarry.png)
 
 ### Farming
 
@@ -254,6 +266,9 @@ Break fully grown field crops for the crop harvest goals. Replanting and harvest
 | Specialty Harvest | Break a fully grown cocoa pod and fully grown nether wart. |
 | Orchard Pair | Use bone meal to grow an oak and a birch from saplings. |
 | Under Glass | Harvest an eligible mature crop with clear glass two to four blocks directly above it. Leave air between the crop and the glass. |
+| Coral Nursery | Plant a sea pickle underwater directly on top of a living coral block. |
+| Hive on the Move | Use Silk Touch to harvest a bee nest or beehive while a bee is inside. |
+| Nursery Rounds | Feed wheat to a calf and seeds to a chick to speed their growth. |
 
 ![A Full Basket shows 15 of 16 eligible harvests completed](images/survival-advancement-farming.png)
 
@@ -314,6 +329,12 @@ For goals that require a defeat, earn credit for a hostile mob that qualifies fo
 | Piercing Shot | Defeat an eligible hostile mob with an arrow fired from a crossbow enchanted with Piercing. |
 | Blast Survivor | Survive a creeper explosion that removes health or absorption. |
 | Web Breaker | Defeat a spider that qualifies for combat FXP with a melee weapon enchanted with Bane of Arthropods. |
+| Flame Fletcher | Defeat an eligible hostile mob with a burning arrow shot from a bow enchanted with Flame. |
+| Last Guard | Block a hostile mob’s melee hit that breaks your shield. |
+| Falling Strike | Defeat an eligible hostile mob with a melee critical hit. |
+| Daybreak Duel | Defeat an eligible burning zombie under open sky during the day. |
+| Milk Antidote | Drink milk while poisoned so it clears the Poison effect. |
+| Full Kit | Defeat an eligible hostile mob with a melee blow while wearing a helmet, chestplate, leggings, and boots. |
 
 ![Countershot is completed in the native Frontier tab after defeating a skeleton with a player-fired arrow](images/survival-advancement-combat.png)
 
@@ -347,6 +368,8 @@ For **Pack Defender**, stand your wolf up and let it finish a qualifying hostile
 
 For **Blast Survivor**, the explosion must deal some damage and leave you alive. For **Web Breaker**, land the killing melee blow with the enchanted weapon.
 
+For **Last Guard**, raise a nearly broken shield before the melee hit lands. For **Falling Strike**, let your weapon recharge and strike while falling. For **Milk Antidote**, drink the milk while Poison is still active.
+
 ![Blast Survivor is complete after the player survives a damaging creeper explosion](images/advancements-blast-survivor.png)
 
 ### Building
@@ -379,6 +402,8 @@ These goals track your own placements and block interactions in unlocked Overwor
 | Dry Dock | Place a dry sponge close enough to water for the sponge to absorb it and turn wet. |
 | Library Signal | Insert a book into a chiseled bookshelf with an adjacent comparator aimed to read from the shelf. |
 | Hatchway | Open a trapdoor directly above a ladder on the same wall, or place the ladder under an already open and aligned hatch. |
+| Double Storage | Place a regular chest that joins another regular chest to form a double chest. |
+| Kiln Loop | Complete a regular furnace with a hopper pointing down into it from above and another hopper directly below it. |
 
 ![Framed and Glazed shows all three building materials completed](images/advancements-building-framed.png)
 
@@ -430,6 +455,10 @@ For **Library Signal**, put the comparator’s input against the chiseled booksh
 
 For **Hatchway**, mount a wooden trapdoor on the same wall one block above the ladder, then open it so it sits flush with the ladder.
 
+For **Kiln Loop**, crouch when placing the input hopper on top of the furnace. Add fuel to the furnace and feed raw material through the upper hopper. The lower hopper collects the smelted result.
+
+![A lit furnace receives items from the hopper above it, with a second hopper directly underneath for output](images/kiln-loop-example.png)
+
 ### Exploration
 
 Frontier checks most Exploration goals about once per second in Survival or Adventure. Bubble columns and powered rail travel are checked every tick, so even a short ride can count.
@@ -460,6 +489,8 @@ Frontier checks most Exploration goals about once per second in Survival or Adve
 | Frostline Circuit | Visit Snowy Slopes and Frozen Peaks inside unlocked Overworld territory. |
 | Echoes Below | Stand on a sculk block below Y 0 in a Deep Dark biome. |
 | Overland Freight | Ride a saddled donkey or mule carrying an item in its chest at least 64 horizontal blocks from the Frontier starting column. |
+| Frostfoot Crossing | Stand on frosted ice while wearing boots enchanted with Frost Walker. |
+| Mycelium Trail | Visit a Mushroom Fields biome in unlocked Overworld territory. |
 
 ![Water’s Edge shows one of two biome visits recorded](images/advancements-exploration-water.png)
 
@@ -528,6 +559,8 @@ Reach the final configured Frontier stage using the same named Frontier difficul
 Every preset used before first completion is recorded in the world save. Changing Frontier difficulty before completion, including an administrator change or a later return to the starting preset, removes preset mastery eligibility. Difficulty changes after first completion preserve the earned result. Minecraft’s separate combat difficulty can be changed independently. Custom Frontier difficulty can earn the normal stage goals.
 
 **No Turning Back** requires a permanent lock as well as final stage completion. **Uncompromising** requires a permanently locked Legendary world. **Living Legend** can also be earned in an unlocked or soft-locked world that stayed on Legendary from activation through completion.
+
+**A World of Your Own** is shared. Select Custom difficulty with a Permanent lock during world setup, then finish the final stage at the configured multiplier. An existing permanently locked Custom world that has already finished the final stage can earn it when a player joins.
 
 ![World Setup review shows Frontier difficulty Legendary and a permanent lock before creation](images/advancements-legendary-world-setup.png)
 

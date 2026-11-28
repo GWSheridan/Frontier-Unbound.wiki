@@ -21,6 +21,8 @@ Start with the complete [bundled preset](https://github.com/GWSheridan/Frontier-
 
 Set `difficultyLock` to `UNLOCKED` for administrator changes, `SOFT` to require the command's `confirm` argument, or `PERMANENT` to prevent in-game difficulty changes. Review a permanent lock before activation. Preset-specific advancement mastery requires the same named Frontier difficulty from activation through first completion. Confirming a difficulty change before then removes mastery eligibility. Eligible permanent-lock saves from earlier versions can earn mastery through their saved lock. [Difficulty mastery](Advancements#difficulty-mastery)
 
+Choose **Custom** with a **Permanent** lock and reach the final Frontier stage at your configured multiplier to earn the shared **A World of Your Own** advancement.
+
 Set `expansionMode` to `CLASSIC`, `DIRECTIONAL`, or `CHUNK` before creating or activating a world. Older presets default to Classic. Classic uses `animationTicks` for automatic growth. Directional applies each confirmed extension immediately and uses `maximumWidth` to cap the total growth across both axes. Chunk Unlocks uses a one-column start and the settings below. Each active world's mode and rules are saved with its progression. [Directional expansion](Directional-expansion)
 
 | Setting in `chunkRules` | Default | Effect |

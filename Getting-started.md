@@ -63,3 +63,5 @@ Wire a comparator to read a chiseled bookshelf, then add a book for **Library Si
 Place a lodestone beside a Nexus and bind a compass to it for **Nexus Bearing**. In a managed Nether, grow a huge crimson fungus and a huge warped fungus for **Nether Canopy**. [Nexus goals](Advancements#nexus-and-world-upgrades) · [Dimension goals](Advancements#personal-dimension-travel)
 
 Mine ordinary and deepslate redstone ore while it glows for **Live Wire**. Grow an oak and a birch with bone meal for **Orchard Pair**. [Mining goals](Advancements#mining) · [Farming goals](Advancements#farming)
+
+Use a Silk Touch pickaxe to collect packed ice and blue ice for **Ice Quarry**. Connect hoppers above and below a regular furnace for **Kiln Loop**. [Mining goals](Advancements#mining) · [Building goals](Advancements#building)
