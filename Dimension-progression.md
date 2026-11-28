@@ -43,11 +43,19 @@ The personal **Ember Crossing** and **The Far Shore** advancements track safe ar
 - **The End Unfolds** is shared by the world. With the default independent rules on Normal, the first expansion grows the End from **256 × 256** to **512 × 512** at **5,000 End FXP**. Custom world presets use their configured first expansion.
 - **Embers in the Rock** tracks eligible naturally generated Nether quartz ore and ancient debris. Use a diamond or netherite pickaxe for ancient debris.
 - **Lava Ferryman** records a ride on a strider in lava inside unlocked Nether territory. Saddle a strider and use a warped fungus on a stick to steer it into lava.
+- **Anchor Point** records the fourth glowstone charge added to a respawn anchor in unlocked Nether territory. Use glowstone blocks to charge the anchor.
+- **Soul Runner** records a sprint across soul sand or soul soil in unlocked Nether territory while you wear boots with Soul Speed.
 - **Shellbreaker** records a qualifying player-attributed shulker defeat inside unlocked End territory. Expand towards the outer islands to reach an End city.
+- **Chorus Gardener** records planting a chorus flower directly on end stone in unlocked End territory.
+- **Outer Islands** records a visit to End Highlands and End Barrens in unlocked End territory. Expand toward the outer islands and stay in each biome until Frontier records the visit.
 
 ![The End Unfolds shows the shared End expansion goal completed](images/advancements-the-end-unfolds.png)
 
 ![Embers in the Rock shows one of the two eligible Nether resources recorded](images/advancements-embers-in-the-rock.png)
+
+![Anchor Point is complete after charging a Nether respawn anchor with four glowstone blocks](images/advancements-anchor-point.png)
+
+![Outer Islands shows one of two biome visits recorded in the Frontier tab](images/advancements-outer-islands.png)
 
 [Frontier advancements](Advancements#territory-and-dimensions)
 

@@ -35,3 +35,5 @@ Build a straight column of six scaffolding blocks for **From the Ground Up**, or
 Build an iron door with a stone pressure plate directly next to it for **Working Entrance**. Once your territory is wide enough, ride a tamed horse 64 horizontal blocks from your starting column for **Trail Rider**. [Building goals](Advancements#building) · [Exploration goals](Advancements#exploration)
 
 For **Copper Care**, use an axe on an exposed copper block and honeycomb on an oxidized copper block. [Copper and other Building goals](Advancements#building)
+
+Once you have an Advanced Nexus, put a crafting table and a smithing table directly beside it for **Nexus Workshop**. With **Dimension Progression** turned on, you can earn **Anchor Point** by fully charging a respawn anchor in the managed Nether. [Nexus guide](Frontier-Nexus#build-a-nexus-workshop) · [Dimension goals](Advancements#personal-dimension-travel)

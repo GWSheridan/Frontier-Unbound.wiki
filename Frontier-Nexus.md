@@ -12,6 +12,14 @@ Place any Nexus at least 64 horizontal blocks from your Frontier starting column
 
 ![Outpost Nexus is complete after a qualifying placement](images/advancements-outpost-nexus.png)
 
+## Build a Nexus workshop
+
+Put a crafting table and a smithing table directly beside an **Advanced**, **Enchanted**, or **Ancient** Nexus. Each table must share a side face with the Nexus at the same height. Place the three blocks in any order inside unlocked Overworld territory. The player who places the last block in Survival or Adventure earns **Nexus Workshop**.
+
+![A crafting table and smithing table stand on either side of an Advanced Nexus](images/nexus-workshop-layout.png)
+
+Use a suitable pickaxe to mine an Enchanted or Ancient Nexus in unlocked Overworld territory for **Nexus Salvager**. [Nexus advancement requirements](Advancements#nexus-and-world-upgrades)
+
 ## Craft and use the Basic Nexus
 
 Arrange **4 stone bricks**, **2 iron ingots**, **2 copper ingots**, and **1 emerald** in a crafting table.

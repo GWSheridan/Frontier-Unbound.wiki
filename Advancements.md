@@ -31,8 +31,12 @@ Enable **Dimension Progression** and earn enough Overworld FXP to open the gates
 | Nether Field Notes | Visit a Crimson Forest, a Warped Forest, and a Soul Sand Valley inside unlocked Nether territory. |
 | Embers in the Rock | Mine naturally generated Nether quartz ore and ancient debris with tools that qualify for drops and Frontier XP. |
 | Lava Ferryman | Ride a strider in lava within unlocked territory in a managed Nether. |
+| Anchor Point | Use glowstone to add the fourth charge to a respawn anchor in unlocked territory in a managed Nether. |
+| Soul Runner | Sprint across soul sand or soul soil while wearing Soul Speed boots in unlocked territory in a managed Nether. |
 | End Cartographer | Reach an unlocked End position at least 64 horizontal blocks from the world’s first managed End arrival. |
 | Shellbreaker | Defeat a shulker that qualifies for Frontier XP inside unlocked territory in a managed End. |
+| Chorus Gardener | Plant a chorus flower directly on end stone in unlocked territory in a managed End. |
+| Outer Islands | Visit End Highlands and End Barrens inside unlocked territory in a managed End. |
 | Safe Passage | Use **Return to Overworld** in the Dimensions screen or `/frontier return` once from each managed dimension. |
 
 ![Ember Crossing is completed after arriving in the managed Nether](images/advancements-ember-crossing.png)
@@ -43,11 +47,19 @@ Enable **Dimension Progression** and earn enough Overworld FXP to open the gates
 
 ![Lava Ferryman is complete after riding a strider in a managed Nether lava pool](images/advancements-lava-ferryman.png)
 
+![Anchor Point is complete after the fourth glowstone charge is added](images/advancements-anchor-point.png)
+
+![Soul Runner is complete after sprinting on soul soil in Soul Speed boots](images/advancements-soul-runner.png)
+
 ![End Cartographer is complete after reaching the required horizontal distance in the managed End](images/advancements-end-cartographer.png)
 
 ![Shellbreaker is complete after a player defeats a shulker in the managed End](images/advancements-shellbreaker.png)
 
-Frontier checks travel about once per second. Stay inside each qualifying biome, at the required distance, or aboard your strider until the game records the goal.
+![Chorus Gardener is complete after planting a chorus flower on end stone](images/advancements-chorus-gardener.png)
+
+![Outer Islands shows one of the two End biome visits recorded](images/advancements-outer-islands.png)
+
+Frontier checks travel about once per second. Keep sprinting on soul terrain, stay inside the qualifying biome, or stay aboard your strider until the game records the goal. Expand toward the outer End islands to find both biomes for **Outer Islands**.
 
 ![Safe Passage shows one of two successful returns recorded](images/advancements-safe-passage-partial.png)
 
@@ -66,6 +78,8 @@ Minecraft saves the two return criteria separately. Each player can return from 
 | Timeworn Heart | Craft an Ancient Frontier Nexus. |
 | Nexus Network | Open the menu of a placed Basic, Reinforced, Advanced, Enchanted, and Ancient Nexus inside unlocked Overworld territory. |
 | Outpost Nexus | Place any Nexus inside unlocked Overworld territory at least 64 horizontal blocks from the starting column. |
+| Nexus Workshop | Place an Advanced or higher Nexus with a crafting table and a smithing table each sharing a horizontal face with it. All three blocks must be in unlocked Overworld territory. |
+| Nexus Salvager | Mine an Enchanted or Ancient Nexus with a pickaxe that can harvest it in unlocked Overworld territory. |
 | Foundations of Power | Buy the world's first shared upgrade. |
 | A Place for Every Tool | Own a shared upgrade in each of three different branches. For example, buy Prospector’s Ledger in Mining, Harvest Records in Agriculture, and Vanguard Discipline in Combat. |
 | Branch Builder | Own an upgrade that requires another upgrade. Deep Survey qualifies after Prospector’s Ledger. |
@@ -82,6 +96,12 @@ Nexus Network records each tier when you open its menu in Survival or Adventure.
 ![Nexus Network shows menus opened at all five tiers](images/advancements-nexus-network.png)
 
 ![Outpost Nexus is complete after placing a Nexus 64 horizontal blocks from the starting column](images/advancements-outpost-nexus.png)
+
+For **Nexus Workshop**, place the Nexus or either table last. The player who places the final block earns the advancement in Survival or Adventure.
+
+![Nexus Workshop is complete after both tables are placed directly beside an Advanced Nexus](images/advancements-nexus-workshop.png)
+
+![Nexus Salvager is complete after mining an Ancient Nexus with a diamond pickaxe](images/advancements-nexus-salvager.png)
 
 One player can make purchases for everyone. Each player earns the shared goals when the world meets the requirement or when they join a world that already has. [Frontier Nexus recipes and World Upgrades](Frontier-Nexus)
 

@@ -1,8 +1,8 @@
 # Installation
 
-Frontier Unbound 0.1.0-alpha.28 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
+Frontier Unbound 0.1.0-alpha.29 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
 
-Download the JAR for your loader from the 0.1.0-alpha.28 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.28](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.28)
+Download the JAR for your loader from the 0.1.0-alpha.29 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.29](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.29)
 
 | Loader | Install |
 | --- | --- |
@@ -12,4 +12,4 @@ Download the JAR for your loader from the 0.1.0-alpha.28 prerelease. The release
 
 After loading Minecraft, [set up a new singleplayer world](World-setup) or follow the [dedicated server instructions](Dedicated-servers).
 
-Keep a world backup when upgrading from an earlier alpha. Alpha.28 adds six personal Building and Exploration goals that players can earn in new or existing worlds. [Survival advancements](Advancements#survival-advancements)
+Keep a world backup when upgrading from an earlier alpha. Alpha.29 adds six personal Nexus and Dimensions goals. The Dimensions goals require Dimension Progression to be enabled in the world. [Nexus goals](Advancements#nexus-and-world-upgrades) · [Dimension goals](Advancements#personal-dimension-travel)
