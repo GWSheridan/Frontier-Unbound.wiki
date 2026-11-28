@@ -204,6 +204,8 @@ Use the correct tool on naturally generated ore. Ore placed by a player in an ac
 | Obsidian Pair | Harvest ordinary obsidian and crying obsidian with a diamond or netherite pickaxe. |
 | Across the Strata | Mine natural stone and natural deepslate with a pickaxe. Both blocks must qualify for mining FXP. |
 | Silent Recovery | Use Silk Touch to harvest a sculk shrieker that can summon a Warden. |
+| Live Wire | Mine eligible natural redstone ore and deepslate redstone ore while each is glowing. |
+| Clay Split | Collect clay balls without Silk Touch and an intact clay block with Silk Touch. |
 
 ![Rare Finds is completed in the native Frontier tab after mining diamond and emerald ore](images/survival-advancement-mining.png)
 
@@ -224,6 +226,8 @@ For **The Last Chip**, use a pickaxe with one point of durability left that can 
 **Dark Seam** checks the light where you stand. Move away from torches and other light sources and mine beneath a roof. For **Obsidian Pair**, each variant counts once. Player-placed obsidian also qualifies.
 
 For **Across the Strata**, mine each rock where it generates. For **Silent Recovery**, bring a Silk Touch hoe to the Deep Dark and harvest a shrieker in place. A shrieker placed by a player loses its ability to summon a Warden.
+
+For **Live Wire**, tap the ore to make it glow, then finish mining it while it is lit. For **Clay Split**, use a normal shovel for clay balls and a Silk Touch shovel for the intact block. Either order works.
 
 ### Farming
 
@@ -248,6 +252,8 @@ Break fully grown field crops for the crop harvest goals. Replanting and harvest
 | Compost Cycle | Interact with a ready composter to collect its bone meal. |
 | Milk Run | Use an empty bucket to milk an adult cow and an adult goat. |
 | Specialty Harvest | Break a fully grown cocoa pod and fully grown nether wart. |
+| Orchard Pair | Use bone meal to grow an oak and a birch from saplings. |
+| Under Glass | Harvest an eligible mature crop with clear glass two to four blocks directly above it. Leave air between the crop and the glass. |
 
 ![A Full Basket shows 15 of 16 eligible harvests completed](images/survival-advancement-farming.png)
 
@@ -279,6 +285,10 @@ Carry empty buckets to a cow and a goat for **Milk Run**. For **Specialty Harves
 
 ![Milk Run shows one of two milking criteria complete after collecting milk from a cow](images/advancements-milk-run.png)
 
+Give both saplings room to grow for **Orchard Pair** and apply bone meal until each becomes a tree. For **Under Glass**, place the roof above the crop itself so the crop has a clear column of air up to the glass.
+
+![Orchard Pair shows one of two trees grown after bone meal grows an oak](images/advancements-orchard-pair.png)
+
 ### Combat
 
 For goals that require a defeat, earn credit for a hostile mob that qualifies for combat FXP.
@@ -302,6 +312,8 @@ For goals that require a defeat, earn credit for a hostile mob that qualifies fo
 | Arrow Guard | Raise a shield and use it to block damage from a skeleton’s arrow. |
 | Pack Defender | Have your own tamed wolf land the killing bite on a hostile mob that qualifies for combat FXP. |
 | Piercing Shot | Defeat an eligible hostile mob with an arrow fired from a crossbow enchanted with Piercing. |
+| Blast Survivor | Survive a creeper explosion that removes health or absorption. |
+| Web Breaker | Defeat a spider that qualifies for combat FXP with a melee weapon enchanted with Bane of Arthropods. |
 
 ![Countershot is completed in the native Frontier tab after defeating a skeleton with a player-fired arrow](images/survival-advancement-combat.png)
 
@@ -332,6 +344,10 @@ For **Arrow Guard**, face the incoming arrow and hold your use control until the
 For **Pack Defender**, stand your wolf up and let it finish a qualifying hostile mob such as a zombie. For **Piercing Shot**, load a Piercing crossbow with an arrow. One qualifying target is enough.
 
 ![Piercing Shot is complete after a Piercing crossbow arrow defeats a skeleton](images/advancements-piercing-shot.png)
+
+For **Blast Survivor**, the explosion must deal some damage and leave you alive. For **Web Breaker**, land the killing melee blow with the enchanted weapon.
+
+![Blast Survivor is complete after the player survives a damaging creeper explosion](images/advancements-blast-survivor.png)
 
 ### Building
 
