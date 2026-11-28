@@ -58,8 +58,6 @@ For **Apiary Rounds**, light a campfire below the hive, leave a path for the smo
 
 ## Fifth batch
 
-![Page 5 shows Lamp Network complete and the other four new challenges in progress](images/world-challenges.png)
-
 | Challenge | Default goal | World bonus |
 | --- | --- | ---: |
 | Compost Crew | Collect bone meal by hand from a ready Overworld composter 16 times. | 60 FXP |
@@ -70,9 +68,23 @@ For **Apiary Rounds**, light a campfire below the hive, leave a path for the smo
 
 For **Lamp Network**, start with an unlit lamp and attach a lever to one of its faces. Flip the lever by hand and repeat in another chunk. The lamp's chunk determines the credit. Press **F3 + G** to view chunk borders. **Anchor Stations** and **Breath Reserve** work with both vanilla travel and Frontier's optional Dimension Progression. [Dimension progression](Dimension-progression)
 
-![The top-left Frontier notification shows 105 FXP after a lever attached to the sixth redstone lamp lights it](images/lamp-network-completion.png)
+## Sixth batch
 
-Counts and completion survive restarting the game or server. Updating to alpha.48 keeps your existing challenge rules and progress and adds the new goals with their bundled targets.
+![Page 6 shows Bridge Crew complete and shared progress on the other four new challenges](images/world-challenges.png)
+
+| Challenge | Default goal | World bonus |
+| --- | --- | ---: |
+| Berry Baskets | Pick fully ripe sweet berries or glow berries by hand 24 times in the Overworld. Each harvest counts once. | 75 FXP |
+| Bridge Crew | Place a wooden slab that completes a straight run of at least five single slabs over water. Make a qualifying placement in each of four different Overworld chunks. | 120 FXP |
+| Last Chance | Survive three lethal hits in the Overworld through actual Totem of Undying activations. | 145 FXP |
+| Ghast Rebound | Defeat four ghasts in the Nether by returning their fireballs. | 160 FXP |
+| End Cargo | Craft six undyed shulker boxes in the End and take them from the crafting output. | 155 FXP |
+
+For **Bridge Crew**, build the span from wooden slabs in one straight line with water directly below every slab. The new slab's chunk determines the credit. Press **F3 + G** to check chunk borders. **Ghast Rebound** and **End Cargo** work with both vanilla travel and Frontier's optional Dimension Progression. [Dimension progression](Dimension-progression)
+
+![The top-left Frontier notification awards 120 FXP after the fourth wooden span is completed over water](images/bridge-crew-completion.png)
+
+Counts and completion survive restarting the game or server. Updating to alpha.49 keeps your existing challenge rules and progress and adds the new goals with their bundled targets.
 
 ## Configure a world preset
 
@@ -87,6 +99,13 @@ Use `worldChallenges` in a modpack preset or in `config/frontierunbound.json` be
 }
 ```
 
-Add the section to a complete preset. The first batch uses `miners_fortune`, `bountiful_harvest`, `growing_herd`, `frontier_defender`, and `overworld_scout`. The second batch uses `rivers_bounty`, `workshop_circuit`, `wool_stockpile`, `trailside_relics`, and `nether_delver`. The third batch uses `ironworks`, `shield_line`, `waystone_network`, `gilded_exchange`, and `end_city_sweep`. The fourth batch uses `apiary_rounds`, `track_layers`, `pearl_relay`, `nether_wart_harvest`, and `wither_watch`. The fifth batch uses `compost_crew`, `lamp_network`, `pack_patrol`, `anchor_stations`, and `breath_reserve`.
+Add the section to a complete preset.
+
+- Batch 1 uses `miners_fortune`, `bountiful_harvest`, `growing_herd`, `frontier_defender`, and `overworld_scout`.
+- Batch 2 uses `rivers_bounty`, `workshop_circuit`, `wool_stockpile`, `trailside_relics`, and `nether_delver`.
+- Batch 3 uses `ironworks`, `shield_line`, `waystone_network`, `gilded_exchange`, and `end_city_sweep`.
+- Batch 4 uses `apiary_rounds`, `track_layers`, `pearl_relay`, `nether_wart_harvest`, and `wither_watch`.
+- Batch 5 uses `compost_crew`, `lamp_network`, `pack_patrol`, `anchor_stations`, and `breath_reserve`.
+- Batch 6 uses `berry_baskets`, `bridge_crew`, `last_chance`, `ghast_rebound`, and `end_cargo`.
 
 Workshop Circuit accepts a target of at most six. A lower target can be met with any combination of that many distinct qualifying workstations. Rules are saved at activation. The goals have no timer and retain their preset targets when the world's Frontier difficulty changes. [Server configuration and preset validation](Difficulty-and-configuration)
