@@ -186,6 +186,8 @@ Use the correct tool on naturally generated ore. Ore placed by a player in an ac
 | Crystal Keeper | Use a pickaxe to harvest a mature amethyst cluster attached directly to budding amethyst. Leave the budding block intact. |
 | Dark Seam | Mine eligible natural ore while standing under cover with zero block light. |
 | Obsidian Pair | Harvest ordinary obsidian and crying obsidian with a diamond or netherite pickaxe. |
+| Across the Strata | Mine natural stone and natural deepslate with a pickaxe. Both blocks must qualify for mining FXP. |
+| Silent Recovery | Use Silk Touch to harvest a sculk shrieker that can summon a Warden. |
 
 ![Rare Finds is completed in the native Frontier tab after mining diamond and emerald ore](images/survival-advancement-mining.png)
 
@@ -204,6 +206,8 @@ Mine from a stationary or moving cart for **Rail Miner**. Put the track within r
 For **The Last Chip**, use a pickaxe with one point of durability left that can harvest the ore. The pickaxe must break during the harvest. For **Crystal Keeper**, wait until the bud grows into a full cluster.
 
 **Dark Seam** checks the light where you stand. Move away from torches and other light sources and mine beneath a roof. For **Obsidian Pair**, each variant counts once. Player-placed obsidian also qualifies.
+
+For **Across the Strata**, mine each rock where it generates. For **Silent Recovery**, bring a Silk Touch hoe to the Deep Dark and harvest a shrieker in place. A shrieker placed by a player loses its ability to summon a Warden.
 
 ### Farming
 
@@ -226,6 +230,8 @@ Break fully grown field crops for the crop harvest goals. Replanting and harvest
 | Fungal Grower | Use bone meal to grow a huge red mushroom and a huge brown mushroom. |
 | Shepherd’s Tally | Use shears on a white sheep and a sheep of any other colour. |
 | Compost Cycle | Interact with a ready composter to collect its bone meal. |
+| Milk Run | Use an empty bucket to milk an adult cow and an adult goat. |
+| Specialty Harvest | Break a fully grown cocoa pod and fully grown nether wart. |
 
 ![A Full Basket shows 15 of 16 eligible harvests completed](images/survival-advancement-farming.png)
 
@@ -253,6 +259,10 @@ For **Shepherd’s Tally**, the second sheep can be naturally coloured or dyed. 
 
 ![Shepherd’s Tally shows one of two shearing criteria complete in the Frontier advancement tab](images/advancements-shepherds-tally.png)
 
+Carry empty buckets to a cow and a goat for **Milk Run**. For **Specialty Harvest**, grow cocoa on a jungle log and nether wart on soul sand in the Overworld. Harvest each when fully grown.
+
+![Milk Run shows one of two milking criteria complete after collecting milk from a cow](images/advancements-milk-run.png)
+
 ### Combat
 
 For goals that require a defeat, earn credit for a hostile mob that qualifies for combat FXP.
@@ -274,6 +284,8 @@ For goals that require a defeat, earn credit for a hostile mob that qualifies fo
 | Rocket Finale | Defeat an eligible hostile mob with a firework rocket fired from your crossbow. |
 | Totem’s Promise | Survive lethal damage by activating a Totem of Undying held in either hand. |
 | Arrow Guard | Raise a shield and use it to block damage from a skeleton’s arrow. |
+| Pack Defender | Have your own tamed wolf land the killing bite on a hostile mob that qualifies for combat FXP. |
+| Piercing Shot | Defeat an eligible hostile mob with an arrow fired from a crossbow enchanted with Piercing. |
 
 ![Countershot is completed in the native Frontier tab after defeating a skeleton with a player-fired arrow](images/survival-advancement-combat.png)
 
@@ -300,6 +312,10 @@ For **Rocket Finale**, load your crossbow with a rocket made with a firework sta
 For **Arrow Guard**, face the incoming arrow and hold your use control until the shield is raised.
 
 ![Arrow Guard is complete after a shield blocks an arrow fired by a skeleton](images/advancements-arrow-guard.png)
+
+For **Pack Defender**, stand your wolf up and let it finish a qualifying hostile mob such as a zombie. For **Piercing Shot**, load a Piercing crossbow with an arrow. One qualifying target is enough.
+
+![Piercing Shot is complete after a Piercing crossbow arrow defeats a skeleton](images/advancements-piercing-shot.png)
 
 ### Building
 

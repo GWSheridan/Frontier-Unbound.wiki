@@ -55,3 +55,5 @@ Shear a white sheep and a sheep of any other colour for **Shepherd’s Tally**. 
 Crouch and place a hopper against a barrel for **Stockroom Chute**. Look for both a Swamp and a Mangrove Swamp as your territory grows for **Marsh Circuit**. [Building goals](Advancements#building) · [Exploration goals](Advancements#exploration)
 
 In a Chunk Unlocks world, buy **Survey Lines** and confirm a discounted neighbouring unlock for **Surveyed Claim**. In a managed Nether, visit Basalt Deltas and Nether Wastes for **Basalt Circuit**. [Nexus goals](Advancements#nexus-and-world-upgrades) · [Dimension goals](Advancements#personal-dimension-travel)
+
+Use a pickaxe to mine natural stone and deepslate for **Across the Strata**. Bring an empty bucket to an adult cow and an adult goat for **Milk Run**. [Mining goals](Advancements#mining) · [Farming goals](Advancements#farming)
