@@ -49,3 +49,5 @@ Feed wheat to a pair of cows and carrots to a pair of pigs. The calf and piglet 
 Try **Railhead** by building a straight section with a powered rail between two regular rails. Take a brush when you explore ruins to work toward **Layers of History**. [Building goals](Advancements#building) · [Exploration goals](Advancements#exploration)
 
 Once your world owns upgrades for mining, crop harvesting, and combat, earn one boosted FXP reward from each activity for **Three Trades**. In a managed Nether, hand an adult piglin a gold ingot for **Golden Offering**. [Nexus goals](Advancements#nexus-and-world-upgrades) · [Dimension goals](Advancements#personal-dimension-travel)
+
+Shear a white sheep and a sheep of any other colour for **Shepherd’s Tally**. Face a skeleton and raise your shield in time to block its arrow for **Arrow Guard**. [Farming goals](Advancements#farming) · [Combat goals](Advancements#combat)

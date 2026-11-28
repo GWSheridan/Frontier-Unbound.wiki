@@ -145,7 +145,7 @@ For **Ward at Work**, buy **Frontier Ward** and survive a reduced hit that remov
 
 ## Survival advancements
 
-Survival goals are personal to each player and count actions in unlocked Overworld territory. Ore mining, field-crop harvest, and combat goals use actions that qualify for Frontier XP. Other goals track crystal harvesting, fruit and stalk harvesting, crop care, beekeeping, berry picking, planting, animal breeding, mushroom growth, building, and exploring. New completions appear in the Frontier notification overlay. Each player’s criteria, including partial progress, save with Minecraft’s advancement records.
+Survival goals are personal to each player and count actions in unlocked Overworld territory. The goals that ask you to mine eligible ore, harvest eligible field crops, or defeat eligible mobs use Frontier XP rules to qualify those actions. New completions appear in the Frontier notification overlay. Each player’s criteria, including partial progress, save with Minecraft’s advancement records.
 
 ### Mining
 
@@ -166,6 +166,8 @@ Use the correct tool on naturally generated ore. Ore placed by a player in an ac
 | Rail Miner | Mine eligible natural iron ore and gold ore while riding a minecart. Stone and deepslate variants both count. |
 | The Last Chip | Break a pickaxe on its final use while mining eligible natural ore. |
 | Crystal Keeper | Use a pickaxe to harvest a mature amethyst cluster attached directly to budding amethyst. Leave the budding block intact. |
+| Dark Seam | Mine eligible natural ore while standing under cover with zero block light. |
+| Obsidian Pair | Harvest ordinary obsidian and crying obsidian with a diamond or netherite pickaxe. |
 
 ![Rare Finds is completed in the native Frontier tab after mining diamond and emerald ore](images/survival-advancement-mining.png)
 
@@ -182,6 +184,8 @@ A Coal Seam counts one step per qualifying block you break.
 Mine from a stationary or moving cart for **Rail Miner**. Put the track within reach of natural ore and ride the cart for both breaks.
 
 For **The Last Chip**, use a pickaxe with one point of durability left that can harvest the ore. The pickaxe must break during the harvest. For **Crystal Keeper**, wait until the bud grows into a full cluster.
+
+**Dark Seam** checks the light where you stand. Move away from torches and other light sources and mine beneath a roof. For **Obsidian Pair**, each variant counts once. Player-placed obsidian also qualifies.
 
 ### Farming
 
@@ -202,6 +206,8 @@ Break fully grown field crops for the crop harvest goals. Replanting and harvest
 | Cut and Come Again | Cut sugar cane and bamboo above their bases, leaving a block of the same stalk below each cut. |
 | Barnyard Generations | Breed a pair of cows and a pair of pigs. Minecraft records the player credited for each birth. |
 | Fungal Grower | Use bone meal to grow a huge red mushroom and a huge brown mushroom. |
+| Shepherd’s Tally | Use shears on a white sheep and a sheep of any other colour. |
+| Compost Cycle | Interact with a ready composter to collect its bone meal. |
 
 ![A Full Basket shows 15 of 16 eligible harvests completed](images/survival-advancement-farming.png)
 
@@ -225,9 +231,13 @@ Feed both cows wheat and both pigs carrots for **Barnyard Generations**. For **F
 
 ![Barnyard Generations shows one of two animal species bred after the calf is born](images/advancements-barnyard-generations.png)
 
+For **Shepherd’s Tally**, the second sheep can be naturally coloured or dyed. For **Compost Cycle**, wait for the compost to develop a white top, then use your normal interaction control to collect the bone meal.
+
+![Shepherd’s Tally shows one of two shearing criteria complete in the Frontier advancement tab](images/advancements-shepherds-tally.png)
+
 ### Combat
 
-Earn credit for the defeat of a hostile mob that qualifies for combat FXP. Friendly mobs and environmental deaths leave these goals unchanged.
+For goals that require a defeat, earn credit for a hostile mob that qualifies for combat FXP.
 
 | Goal | How to complete it |
 | --- | --- |
@@ -244,6 +254,8 @@ Earn credit for the defeat of a hostile mob that qualifies for combat FXP. Frien
 | Breathless Duel | Land the killing melee blow on an eligible hostile mob while your eyes are underwater. |
 | Saddle Lance | Land the killing spear hit on an eligible hostile mob while riding a tamed horse. |
 | Rocket Finale | Defeat an eligible hostile mob with a firework rocket fired from your crossbow. |
+| Totem’s Promise | Survive lethal damage by activating a Totem of Undying held in either hand. |
+| Arrow Guard | Raise a shield and use it to block damage from a skeleton’s arrow. |
 
 ![Countershot is completed in the native Frontier tab after defeating a skeleton with a player-fired arrow](images/survival-advancement-combat.png)
 
@@ -266,6 +278,10 @@ For **Blast Control**, light the TNT yourself with flint and steel so Minecraft 
 For **Rocket Finale**, load your crossbow with a rocket made with a firework star so the rocket can deal damage.
 
 ![Rocket Finale is complete after a crossbow-fired firework defeats a zombie](images/advancements-rocket-finale.png)
+
+For **Arrow Guard**, face the incoming arrow and hold your use control until the shield is raised.
+
+![Arrow Guard is complete after a shield blocks an arrow fired by a skeleton](images/advancements-arrow-guard.png)
 
 ### Building
 
