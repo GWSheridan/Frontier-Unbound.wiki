@@ -18,13 +18,15 @@ Expansions and stage milestones show a brief on-screen notification. You can mov
 
 Open **Pause Menu → Advancements** and select the Frontier Unbound compass tab. The native tree tracks the ten named stages from Origins to Unbound and has goals for territory, Nexus upgrades, difficulty mastery, and personal survival actions. [Frontier advancements guide](Advancements)
 
-![The native Frontier Unbound tab shows the shared World Upgrades milestones](images/advancements-frontier-tab.png)
+![The native Frontier Unbound tab shows the personal Combat goals](images/advancements-frontier-tab.png)
 
 Try **First Vein** by mining eligible natural ore, **First Harvest** by harvesting a mature crop, or **Hold the Line** by defeating an eligible hostile mob. [Survival advancement requirements](Advancements#survival-advancements)
 
 Later goals reward specific techniques such as **Silk Touch**, fully hydrated farmland, and sword combat at close range.
 
 Use a hoe twice on coarse dirt to prepare a plot and earn **Soil to Seedbed**. For **Berry Forager**, use your interaction control to pick berries from a fully grown sweet berry bush and a cave vine with glow berries. [Farming goals](Advancements#farming)
+
+For **Calm Harvest**, let smoke from a lit campfire reach a full bee nest or hive. Use shears for honeycomb and a glass bottle for honey. [Beekeeping and other Farming goals](Advancements#farming)
 
 Place a crafting table, regular furnace, and chest to earn **A Place to Work**. As your territory expands, reach a point 64 blocks from the starting column to earn **First Trail**. [Building](Advancements#building) · [Exploration](Advancements#exploration)
 

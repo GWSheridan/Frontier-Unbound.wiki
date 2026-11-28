@@ -2,7 +2,7 @@
 
 In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unbound** compass tab. The parchment map contains the ten world stages from Humble Beginnings to Frontier Unbound. Drag the map to follow branches beyond the visible area. Hover over an icon for its requirement.
 
-![The Frontier Unbound tab shows the shared World Upgrades milestones](images/advancements-frontier-tab.png)
+![The Frontier Unbound tab shows the personal Combat goals](images/advancements-frontier-tab.png)
 
 ## Territory and dimensions
 
@@ -91,7 +91,7 @@ One player can make purchases for everyone. Each player earns the shared goals w
 
 ## Survival advancements
 
-Survival goals are personal to each player and count actions in unlocked Overworld territory. Mining, mature crop-breaking, and combat goals use actions that qualify for Frontier XP. Other goals track picking berries, using a hoe, planting, building, and exploring. New completions appear in the Frontier notification overlay. Each player’s criteria, including partial progress, save with Minecraft’s advancement records.
+Survival goals are personal to each player and count actions in unlocked Overworld territory. Mining, mature crop-breaking, and combat goals use actions that qualify for Frontier XP. Other goals track crop care, beekeeping, berry picking, planting, building, and exploring. New completions appear in the Frontier notification overlay. Each player’s criteria, including partial progress, save with Minecraft’s advancement records.
 
 ### Mining
 
@@ -106,6 +106,8 @@ Use the correct tool on naturally generated ore. Ore placed by a player in an ac
 | Handle with Care | Mine eligible natural diamond ore with a Silk Touch tool. |
 | Lucky Strike | Mine eligible natural diamond or emerald ore with a tool enchanted with Fortune III or higher. |
 | Highland Vein | Mine eligible natural emerald ore at Y 96 or higher. |
+| A Coal Seam | Mine eight eligible natural coal ore blocks. Both regular and deepslate coal ore count. |
+| Under Pressure | Mine eligible natural deepslate diamond ore at Y −48 or lower. |
 
 ![Rare Finds is completed in the native Frontier tab after mining diamond and emerald ore](images/survival-advancement-mining.png)
 
@@ -114,6 +116,10 @@ Frontier records the tool’s enchantments when the break starts. A successful b
 ![Handle with Care is complete after mining natural diamond ore with Silk Touch](images/advancements-handle-with-care.png)
 
 ![Lucky Strike is complete after mining natural diamond ore with Fortune III](images/advancements-lucky-strike.png)
+
+A Coal Seam counts one step per qualifying block you break.
+
+![A Coal Seam shows seven of eight eligible coal ore blocks mined](images/advancements-a-coal-seam.png)
 
 ### Farming
 
@@ -128,6 +134,8 @@ Break fully grown field crops for the crop harvest goals. Replanting and harvest
 | Heirloom Plot | Plant torchflower seeds and a pitcher pod inside unlocked Overworld territory. |
 | Berry Forager | Use your normal interaction control to pick sweet berries from a fully grown bush and glow berries from a berry-bearing cave vine. |
 | Soil to Seedbed | Use a hoe to turn coarse dirt into dirt, then use a hoe to turn dirt into farmland. Both steps can be done on the same block. |
+| Calm Harvest | Use shears to collect honeycomb and a glass bottle to collect honey from full bee nests or hives reached by lit campfire smoke. |
+| A Little Encouragement | Use bone meal to bring a field crop such as wheat to full maturity. |
 
 ![A Full Basket shows 15 of 16 eligible harvests completed](images/survival-advancement-farming.png)
 
@@ -138,6 +146,10 @@ Heirloom Plot records each planting when you use the seed or pod on farmland. Wa
 ![Berry Forager shows one of the two berry harvests recorded](images/advancements-berry-forager.png)
 
 ![Soil to Seedbed shows both hoeing steps complete](images/advancements-soil-to-seedbed.png)
+
+Keep a lit campfire beneath a full nest or hive so its smoke can reach it. For Calm Harvest, collect honeycomb and bottled honey from separate full sources or revisit the same one after it fills again.
+
+![Calm Harvest shows one of the two smoked harvests recorded](images/advancements-calm-harvest.png)
 
 ### Combat
 
@@ -152,6 +164,8 @@ Earn credit for the defeat of a hostile mob that qualifies for combat FXP. Frien
 | Close Quarters | Land the killing melee blow on an eligible creeper with a sword from at most three blocks away. |
 | Long Shot | Defeat an eligible hostile mob with an arrow you fired while at least 32 blocks away from it. |
 | Spearhead | Defeat an eligible hostile mob with a thrown trident. |
+| Hammerfall | Land the killing blow on an eligible hostile mob with a falling mace smash. |
+| Thin Margin | Defeat an eligible hostile mob while alive with two hearts or less. Frontier adds any absorption hearts to your current health when it checks the goal. |
 
 ![Countershot is completed in the native Frontier tab after defeating a skeleton with a player-fired arrow](images/survival-advancement-combat.png)
 
@@ -162,6 +176,10 @@ Night Watch uses the target’s sky visibility and the Overworld clock from 13,0
 Long Shot measures the straight-line distance from the player to the mob when the killing arrow hits. Bow and crossbow arrows qualify.
 
 ![Long Shot is complete after a qualifying arrow hit at 32 blocks](images/advancements-long-shot.png)
+
+![Hammerfall is complete after a killing mace smash](images/advancements-hammerfall.png)
+
+![Thin Margin is complete after a hostile defeat at two hearts of total health](images/advancements-thin-margin.png)
 
 ### Building
 
