@@ -12,7 +12,7 @@ In a Chunk Unlocks world, the Dashboard and optional HUD show your territory as 
 
 When dimension progression is enabled, select **Dimensions** to check each dimension's entry requirement, territory, FXP, and next expansion. The Dimensions screen opens on your current dimension when travelling beyond the Overworld. [Dimension progression](Dimension-progression)
 
-Select **World Challenges** to see shared Overworld counters and bonuses. Completion automatically adds the bonus to the world's FXP and displays a Frontier notification. [World challenges](World-Challenges)
+Select **World Challenges** to see shared counters and bonuses, then use **Next** or **Previous** to switch pages. Completion automatically adds the bonus to the world's FXP and displays a Frontier notification. [World challenges](World-Challenges)
 
 The dashboard uses progression sent by the world you're playing in. On a dedicated server, both the client and server need a compatible Frontier Unbound build. An existing world needs to activate Frontier progression before the dashboard shows stats.
 
