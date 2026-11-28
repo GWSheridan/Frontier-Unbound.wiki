@@ -38,6 +38,8 @@ Enable **Dimension Progression** and earn enough Overworld FXP to open the gates
 | Soul Runner | Sprint across soul sand or soul soil while wearing Soul Speed boots in unlocked territory in a managed Nether. |
 | Golden Offering | Use your interact control to hand a gold ingot to an adult piglin in unlocked territory in a managed Nether. |
 | Borrowed Fire | Defeat a ghast with a returned ghast fireball in unlocked territory in a managed Nether. |
+| Basalt Circuit | Visit Basalt Deltas and Nether Wastes inside unlocked territory in a managed Nether. |
+| Fireproof Dive | Submerge your eyes in lava while you have Fire Resistance in unlocked territory in a managed Nether. |
 | End Cartographer | Reach an unlocked End position at least 64 horizontal blocks from the world’s first managed End arrival. |
 | Shellbreaker | Defeat a shulker that qualifies for Frontier XP inside unlocked territory in a managed End. |
 | Chorus Gardener | Plant a chorus flower directly on end stone in unlocked territory in a managed End. |
@@ -45,6 +47,7 @@ Enable **Dimension Progression** and earn enough Overworld FXP to open the gates
 | A Fixed Point | Bind a compass to a lodestone inside unlocked territory in each of the two managed dimensions. Either order works. |
 | Void Glide | Glide with elytra above an empty column in unlocked managed End territory. |
 | Dragon’s Draught | Collect dragon’s breath with a glass bottle inside unlocked territory in a managed End. |
+| End Lift | Be airborne with Levitation in unlocked territory in a managed End. |
 | Safe Passage | Use **Return to Overworld** in the Dimensions screen or `/frontier return` once from each managed dimension. |
 
 ![Ember Crossing is completed after arriving in the managed Nether](images/advancements-ember-crossing.png)
@@ -74,6 +77,10 @@ Place a lodestone at a useful landmark and use a compass on it to record progres
 For **Dragon’s Draught**, bring glass bottles to the dragon fight and use one within reach of a lingering breath cloud.
 
 ![Dragon’s Draught is complete after a glass bottle collects dragon’s breath in the managed End](images/advancements-dragons-draught.png)
+
+**Basalt Circuit** records the two biomes separately. For **Fireproof Dive**, apply Fire Resistance before diving and stay submerged until Frontier records it. A shulker projectile can lift you off the ground for **End Lift**.
+
+![Basalt Circuit shows one of two Nether biome visits recorded](images/advancements-basalt-circuit.png)
 
 Frontier checks travel about once per second. Keep sprinting on soul terrain, stay inside the qualifying biome, or stay aboard your strider until the game records the goal. Expand toward the outer End islands to find both biomes for **Outer Islands**.
 
@@ -108,6 +115,9 @@ Minecraft saves the two return criteria separately. Each player can return from 
 | Three Trades | Personally earn upgraded mining, crop harvest, and combat FXP in unlocked Overworld territory. |
 | Ward at Work | Survive a hostile hit that a world Protection upgrade reduces in unlocked Overworld territory. |
 | Hastened Access | Open an Ancient Nexus with Haste II or stronger active in unlocked Overworld territory. |
+| Survey Dividend | Be the player who earns a boosted first Overworld biome discovery reward using a World Upgrade. |
+| Surveyed Claim | Confirm a neighbouring chunk purchase that costs less because of a World Upgrade in a Chunk Unlocks world. |
+| Foundry Shift | Fill the shared regular-furnace FXP allowance within one reward period. |
 
 The five crafting goals require each player to take the appropriate Nexus from a crafting table’s result slot.
 
@@ -142,6 +152,14 @@ With the bundled catalog, **Prospector’s Ledger**, **Harvest Records**, and **
 ![Three Trades shows two of three upgraded FXP rewards recorded](images/advancements-three-trades.png)
 
 For **Ward at Work**, buy **Frontier Ward** and survive a reduced hit that removes health or absorption. For **Hastened Access**, set a four-tier beacon to Haste II and use your Ancient Nexus while the effect is active.
+
+With the bundled catalog, **Cartographer’s Log** makes a first rewarded biome visit worth **115 FXP**. Visit a biome the world has yet to receive discovery FXP for to earn **Survey Dividend**.
+
+For **Surveyed Claim**, buy **Survey Lines** after opening the starting chunk, then confirm an adjacent unlock at the discounted price. The player who confirms the purchase earns the goal.
+
+![Surveyed Claim is complete in the Frontier advancement tab after a discounted neighbouring chunk purchase](images/advancements-surveyed-claim.png)
+
+With the bundled **Foundry Charter**, 60 approved smelts in one 24,000-tick reward period fill the 120 FXP allowance for **Foundry Shift**. Smelts can be split across regular furnaces in unlocked Overworld territory. The goal is shared and stays earned when the allowance refreshes. [Furnace and upgrade guide](Frontier-Nexus#fortune-and-automation)
 
 ## Survival advancements
 

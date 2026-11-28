@@ -109,6 +109,8 @@ Open the full starting chunk in a **Chunk Unlocks** world and choose **Expansion
 
 **Chartered Routes** needs Survey Lines and a Reinforced Nexus. It costs **35 FXP** and lowers the default price from **5 to 4 FXP**. Both discounts round down to a whole FXP saving and leave the starting chunk price unchanged.
 
+Confirm a neighbouring unlock at the reduced price to earn **Surveyed Claim**. [Nexus advancements](Advancements#nexus-and-world-upgrades)
+
 ![The Reinforced Nexus lets the player confirm buying Chartered Routes for 35 FXP](images/nexus-chartered-purchase.png)
 
 ## Mining and Agriculture
@@ -136,6 +138,8 @@ Both upgrades require an **Advanced Nexus**.
 | Exploration | Cartographer's Log | 55 FXP | +15 world FXP for each first Overworld biome discovery that earns FXP |
 
 With the bundled rules, a rewarded zombie kill grants **7 FXP** with Vanguard Discipline. A first rewarded biome discovery grants **115 FXP** with Cartographer’s Log. Each biome can pay discovery FXP once per world in the Overworld.
+
+A first biome discovery that actually receives the upgrade bonus earns **Survey Dividend** for the discovering player.
 
 ![The Combat branch shows the 65 FXP confirmation for Vanguard Discipline at an Advanced Nexus](images/nexus-vanguard-review.png)
 
@@ -178,6 +182,8 @@ Both upgrades require an **Ancient Nexus** and use the shared spendable balance.
 **Foundry Charter** pays when a regular furnace inside unlocked Overworld territory finishes smelting **raw iron, raw copper, or raw gold**. Hoppers can feed or empty the furnace. FXP goes to the world as soon as each recipe finishes, so players can collect the result later. The allowance is shared across all furnaces, survives server restarts, and refreshes every 24,000 elapsed Overworld game ticks. Smelting continues normally after the allowance runs out.
 
 Triggering the mining bonus earns the personal **Fortune in Action** advancement. The first paid furnace smelt earns the shared **Foundry Output** advancement. An existing world's saved furnace earnings count. [Nexus advancement examples](Advancements#nexus-and-world-upgrades)
+
+Filling the shared furnace allowance in one reward period earns **Foundry Shift**. With the bundled rules, 60 approved smelts pay the full 120 FXP. You can split them across furnaces.
 
 For **Three Trades**, use the separate world bonuses for mining, crop harvesting, and combat. For **Hastened Access**, open a placed Ancient Nexus with Haste II or stronger active. [Personal Nexus goals](Advancements#nexus-and-world-upgrades)
 
