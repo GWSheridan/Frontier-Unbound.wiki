@@ -272,6 +272,9 @@ These goals track your own placements and block interactions in unlocked Overwor
 | Bridgewright | Place the wooden slab that completes a straight span of at least five single wooden slabs over water at the same block height. |
 | Waterline Works | Place a wooden stair and a wooden fence into water so each block is waterlogged on placement. |
 | Light on Demand | Flip a lever mounted directly on an unlit redstone lamp so the lamp switches on. |
+| Railhead | Complete a level, straight run with one powered rail between two ordinary rails. |
+| Cast in Colour | Place concrete powder so it hardens into concrete immediately on contact with water. |
+| Listening Room | Start playing a music disc in a jukebox directly beside a note block on the same level. |
 
 ![Framed and Glazed shows all three building materials completed](images/advancements-building-framed.png)
 
@@ -305,6 +308,12 @@ Start from one bank and extend the **Bridgewright** span from the side of each s
 
 For **Waterline Works**, aim at a support block beside or beneath a water source and place the stair or fence into the water. For **Light on Demand**, mount the lever on the lamp itself and start with the lamp off.
 
+For **Railhead**, align the rails on the same floor with a regular rail directly beyond each end of the powered rail. Any of the three placements can finish the goal. Add a redstone source to power the middle rail for minecart travel.
+
+![A straight rail line shows a powered rail between regular rails on a level surface](images/railhead-layout.png)
+
+For **Cast in Colour**, place concrete powder directly into a water source by aiming at a support block beneath it. For **Listening Room**, place your note block first, then insert a disc into the adjacent jukebox.
+
 ### Exploration
 
 Frontier checks your position, biome, and means of travel about once per second in Survival or Adventure. Stay in a qualifying location or keep travelling until the game records the goal.
@@ -326,6 +335,9 @@ Frontier checks your position, biome, and means of travel about once per second 
 | Ice Lane | Ride a boat while it rests on packed ice or blue ice. |
 | Powder Trek | Stand on top of powder snow while wearing leather boots. |
 | Petals and Pale Oaks | Visit a Cherry Grove and a Pale Garden inside unlocked Overworld territory. |
+| Village Visitor | Step into a generated village structure in unlocked territory. |
+| Layers of History | Finish brushing suspicious sand and suspicious gravel inside unlocked Overworld territory. |
+| Pearl Traverse | Teleport at least 24 blocks horizontally with an ender pearl. Both the position you leave and the landing point must be inside unlocked Overworld territory. |
 
 ![Water’s Edge shows one of two biome visits recorded](images/advancements-exploration-water.png)
 
@@ -356,6 +368,12 @@ For Reef Diver, sprint while moving underwater until Frontier records your swim.
 For **Petals and Pale Oaks**, stay in each biome until Frontier records the visit. The two criteria can be completed in either order.
 
 ![Petals and Pale Oaks shows one of the two biome visits recorded](images/advancements-petals-and-pale-oaks.png)
+
+For **Layers of History**, brush suspicious sand at a desert pyramid and suspicious gravel at trail ruins. Keep brushing until each block finishes changing to ordinary sand or gravel.
+
+![Layers of History shows one of two excavations recorded after brushing suspicious sand](images/advancements-layers-of-history.png)
+
+**Pearl Traverse** measures the horizontal distance between where you are when the pearl lands and where it teleports you.
 
 A modpack creator can add one-time FXP to any of these personal goals through the Advancement Rewards editor. With the bundled rules, eligible survival actions still pay their usual FXP. [Edit advancement rewards](#edit-advancement-rewards-in-game)
 
