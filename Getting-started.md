@@ -22,4 +22,6 @@ Open **Pause Menu → Advancements** and select the Frontier Unbound compass tab
 
 Try **First Vein** by mining eligible natural ore, **First Harvest** by harvesting a mature crop, or **Hold the Line** by defeating an eligible hostile mob. [Survival advancement requirements](Advancements#survival-advancements)
 
+Later goals reward specific techniques such as **Silk Touch**, fully hydrated farmland, and sword combat at close range.
+
 Place a crafting table, regular furnace, and chest to earn **A Place to Work**. As your territory expands, reach a point 64 blocks from the starting column to earn **First Trail**. [Building](Advancements#building) · [Exploration](Advancements#exploration)

@@ -2,7 +2,7 @@
 
 In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unbound** compass tab. The parchment map contains the ten world stages from Humble Beginnings to Frontier Unbound. Drag the map to follow branches beyond the visible area. Hover over an icon for its requirement.
 
-![The Frontier Unbound tab places personal survival goals alongside shared world upgrades](images/advancements-frontier-tab.png)
+![The Frontier Unbound compass tab shows Mining and Farming goals branching from the main tree](images/advancements-frontier-tab.png)
 
 ## Territory and dimensions
 
@@ -55,19 +55,25 @@ One player can make purchases for everyone. Each player earns the shared goals w
 
 ## Survival advancements
 
-Survival goals are personal to each player and count actions in unlocked Overworld territory. Mining, farming, and combat goals use actions that qualify for Frontier XP. Building and Exploration goals use block placement, biome visits, distance, and elevation. New completions appear in the Frontier notification overlay. Each player’s criteria, including partial progress, save with Minecraft’s advancement records.
+Survival goals are personal to each player and count actions in unlocked Overworld territory. Mining, harvest, and combat goals use actions that qualify for Frontier XP. Other goals track planting, block placement, biome visits, distance, or elevation. New completions appear in the Frontier notification overlay. Each player’s criteria, including partial progress, save with Minecraft’s advancement records.
 
 ### Mining
 
-Use the correct tool on naturally generated ore. Ore placed by a player in an active Frontier world stays ineligible when moved by a piston. Both stone and deepslate ore variants count.
+Use the correct tool on naturally generated ore. Ore placed by a player in an active Frontier world stays ineligible when moved by a piston. Goals accept both stone and deepslate variants unless the requirement names a specific variant.
 
 | Goal | How to complete it |
 | --- | --- |
 | First Vein | Mine an ore that qualifies for mining FXP. |
 | Base Metals | Mine one eligible copper ore, iron ore, and gold ore. |
 | Rare Finds | Mine one eligible diamond ore and emerald ore. |
+| Deep Spectrum | Mine eligible deepslate redstone and deepslate lapis ore. |
+| Handle with Care | Mine eligible natural diamond ore with a Silk Touch tool. |
 
 ![Rare Finds is completed in the native Frontier tab after mining diamond and emerald ore](images/survival-advancement-mining.png)
+
+Frontier records the Silk Touch tool held when the break starts. A successful break still counts if the tool uses its last durability.
+
+![Handle with Care is complete after mining natural diamond ore with Silk Touch](images/advancements-handle-with-care.png)
 
 ### Farming
 
@@ -78,8 +84,14 @@ Harvest fully grown crops by breaking them. Replanting and harvesting the same c
 | First Harvest | Break a mature crop that qualifies for harvest FXP. |
 | Root and Grain | Harvest mature wheat, carrots, potatoes, and beetroot. |
 | A Full Basket | Harvest 16 eligible mature crops. The advancement tooltip shows your progress. |
+| Water at the Roots | Harvest an eligible mature crop from fully hydrated farmland. |
+| Heirloom Plot | Plant torchflower seeds and a pitcher pod inside unlocked Overworld territory. |
 
 ![A Full Basket shows 15 of 16 eligible harvests completed](images/survival-advancement-farming.png)
+
+Heirloom Plot records each planting when you use the seed or pod on farmland. Water at the Roots checks the farmland below the crop at harvest.
+
+![Heirloom Plot shows both sniffer plantings recorded](images/advancements-heirloom-plot.png)
 
 ### Combat
 
@@ -90,8 +102,14 @@ Earn credit for the defeat of a hostile mob that qualifies for combat FXP. Frien
 | Hold the Line | Defeat one eligible hostile mob. |
 | Three Threats | Defeat one eligible zombie, skeleton, and creeper. |
 | Countershot | Defeat an eligible skeleton with an arrow you fired. |
+| Night Watch | Defeat an eligible hostile mob where the sky is visible during the Overworld night. |
+| Close Quarters | Land the killing melee blow on an eligible creeper with a sword from at most three blocks away. |
 
 ![Countershot is completed in the native Frontier tab after defeating a skeleton with a player-fired arrow](images/survival-advancement-combat.png)
+
+Night Watch uses the target’s sky visibility and the Overworld clock from 13,000 through 22,999 daylight ticks. Close Quarters measures the distance to the creeper at the killing blow.
+
+![Night Watch is complete after defeating a hostile mob outdoors at night](images/advancements-night-watch.png)
 
 ### Building
 
