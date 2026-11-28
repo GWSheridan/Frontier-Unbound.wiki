@@ -156,6 +156,8 @@ Frontier Ward reduces incoming damage before Minecraft applies armour and effect
 
 Turn on **Dimension progression** at world setup to use Nether Wayfinding with the bundled Nether rules. At Normal difficulty, it lowers the first expansion from **500 to 400 earned Nether FXP**. A visited Nether already above the new threshold expands immediately. [Nether milestones and portal entry](Dimension-progression#nether-wayfinding)
 
+**Wayfinder’s Charter** unlocks for the world once it owns the Nether expansion discount and has unlocked an expansion in the managed Nether. Either condition can be met first. [Nexus advancement requirements](Advancements#nexus-and-world-upgrades)
+
 ![The Dimensions branch shows Nether Wayfinding and the 90 FXP purchase confirmation](images/nexus-nether-wayfinding.png)
 
 ## Fortune and Automation
@@ -172,6 +174,8 @@ Both upgrades require an **Ancient Nexus** and use the shared spendable balance.
 ![The Fortune branch shows the 100 FXP confirmation for Prospector's Luck](images/nexus-prospectors-luck.png)
 
 **Foundry Charter** pays when a regular furnace inside unlocked Overworld territory finishes smelting **raw iron, raw copper, or raw gold**. Hoppers can feed or empty the furnace. FXP goes to the world as soon as each recipe finishes, so players can collect the result later. The allowance is shared across all furnaces, survives server restarts, and refreshes every 24,000 elapsed Overworld game ticks. Smelting continues normally after the allowance runs out.
+
+Triggering the mining bonus earns the personal **Fortune in Action** advancement. The first paid furnace smelt earns the shared **Foundry Output** advancement. An existing world's saved furnace earnings count. [Nexus advancement examples](Advancements#nexus-and-world-upgrades)
 
 ![A hopper feeds raw copper into a lit regular furnace inside unlocked territory](images/nexus-foundry-hopper.png)
 

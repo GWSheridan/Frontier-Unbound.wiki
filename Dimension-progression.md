@@ -28,6 +28,8 @@ With Nether Wayfinding, the first expansion requires **400 Nether FXP**. At 450 
 
 The entry gate still uses the configured `entryXp` value, normally 120 earned Overworld FXP. In Linked mode the `overworldXp` requirement on each step applies separately. [Frontier Nexus recipe and upgrades](Frontier-Nexus#protection-and-dimensions)
 
+Owning the discount and unlocking at least one managed Nether expansion completes the shared **Wayfinder’s Charter** advancement.
+
 ## Safe portals and return
 
 Nether portals use Minecraft's usual coordinate scaling and exit search. Frontier checks entry before the search and verifies that the landing has solid support, clearance, and room inside the unlocked border. It checks nearby positions when the proposed exit is unsafe. A return portal with no valid landing can route to safe ground near the Overworld starting column.
@@ -48,6 +50,9 @@ The personal **Ember Crossing** and **The Far Shore** advancements track safe ar
 - **Shellbreaker** records a qualifying player-attributed shulker defeat inside unlocked End territory. Expand towards the outer islands to reach an End city.
 - **Chorus Gardener** records planting a chorus flower directly on end stone in unlocked End territory.
 - **Outer Islands** records a visit to End Highlands and End Barrens in unlocked End territory. Expand toward the outer islands and stay in each biome until Frontier records the visit.
+- **A Fixed Point** records a lodestone compass bound inside unlocked territory in each managed dimension. Use a compass on a lodestone in the Nether and the End in either order.
+- **Void Glide** records elytra flight over an empty column within the unlocked End border. Fly over a gap between islands until Frontier records the glide.
+- **Boundless Horizons** is shared by the world. Reach the final configured expansion in both dimensions. With the bundled Normal rules, the final widths are **1,024** blocks in the Nether and **8,192** blocks in the End.
 
 ![The End Unfolds shows the shared End expansion goal completed](images/advancements-the-end-unfolds.png)
 

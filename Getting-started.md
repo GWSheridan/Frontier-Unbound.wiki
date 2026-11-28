@@ -41,3 +41,5 @@ Once you have an Advanced Nexus, put a crafting table and a smithing table direc
 For **Gourd Harvest**, leave room beside your melon and pumpkin stems, then break each fruit while it is still attached. To earn **Rail Miner**, ride a minecart while mining eligible natural iron and gold ore. [Farming goals](Advancements#farming) · [Mining goals](Advancements#mining)
 
 Try **Bridgewright** by spanning a water channel with five wooden slabs in a straight line. As you explore, look for a Cherry Grove and a Pale Garden to earn **Petals and Pale Oaks**. [Building goals](Advancements#building) · [Exploration goals](Advancements#exploration)
+
+With **Foundry Charter** purchased, finish an approved smelt in a regular furnace for the shared **Foundry Output** goal. In worlds with **Dimension Progression**, bind a compass to a lodestone in the managed Nether and End for **A Fixed Point**. [Nexus goals](Advancements#nexus-and-world-upgrades) · [Dimension goals](Advancements#personal-dimension-travel)

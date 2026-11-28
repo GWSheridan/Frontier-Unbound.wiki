@@ -13,10 +13,13 @@ In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unb
 | Plot by Plot | Purchase a neighbouring chunk after unlocking the starting chunk. |
 | Charted Depths | Unlock the first territory expansion in a Nether managed by **Dimension Progression**. |
 | The End Unfolds | Unlock the first territory expansion in a managed End. |
+| Boundless Horizons | Reach the final configured territory expansion in both the managed Nether and the managed End. |
 
 ![The Charted Depths tooltip shows the first managed Nether expansion requirement](images/advancements-charted-depths.png)
 
 ![The End Unfolds is complete after the first managed End expansion](images/advancements-the-end-unfolds.png)
+
+**Boundless Horizons** follows the world's saved territory. Each dimension needs at least one expansion beyond its starting size.
 
 [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks) · [Dimension progression](Dimension-progression)
 
@@ -37,6 +40,8 @@ Enable **Dimension Progression** and earn enough Overworld FXP to open the gates
 | Shellbreaker | Defeat a shulker that qualifies for Frontier XP inside unlocked territory in a managed End. |
 | Chorus Gardener | Plant a chorus flower directly on end stone in unlocked territory in a managed End. |
 | Outer Islands | Visit End Highlands and End Barrens inside unlocked territory in a managed End. |
+| A Fixed Point | Bind a compass to a lodestone inside unlocked territory in each of the two managed dimensions. Either order works. |
+| Void Glide | Glide with elytra above an empty column in unlocked managed End territory. |
 | Safe Passage | Use **Return to Overworld** in the Dimensions screen or `/frontier return` once from each managed dimension. |
 
 ![Ember Crossing is completed after arriving in the managed Nether](images/advancements-ember-crossing.png)
@@ -58,6 +63,10 @@ Enable **Dimension Progression** and earn enough Overworld FXP to open the gates
 ![Chorus Gardener is complete after planting a chorus flower on end stone](images/advancements-chorus-gardener.png)
 
 ![Outer Islands shows one of the two End biome visits recorded](images/advancements-outer-islands.png)
+
+![A Fixed Point shows one of the two lodestone compass bindings recorded](images/advancements-a-fixed-point.png)
+
+Place a lodestone at a useful landmark and use a compass on it to record progress toward **A Fixed Point**. For **Void Glide**, stay within the unlocked border while gliding over a gap with no terrain or blocks in the column.
 
 Frontier checks travel about once per second. Keep sprinting on soul terrain, stay inside the qualifying biome, or stay aboard your strider until the game records the goal. Expand toward the outer End islands to find both biomes for **Outer Islands**.
 
@@ -86,6 +95,9 @@ Minecraft saves the two return criteria separately. Each player can return from 
 | Ancient Investment | Own an upgrade that requires an Ancient Nexus. Prospector’s Luck and Foundry Charter both qualify. |
 | The Whole Branch | Own every configured upgrade in a single branch that has at least two upgrades. |
 | Upgrade Ladder | Own at least one world upgrade that requires each of the five Nexus tiers. |
+| Fortune in Action | Trigger the Nexus FXP bonus while mining eligible natural diamond or emerald ore in unlocked Overworld territory. |
+| Foundry Output | Earn the world's first FXP payout from an approved recipe in a regular furnace in unlocked Overworld territory. |
+| Wayfinder’s Charter | Own an upgrade that discounts Nether expansion and unlock at least one managed Nether expansion. |
 
 The five crafting goals require each player to take the appropriate Nexus from a crafting table’s result slot.
 
@@ -108,6 +120,12 @@ One player can make purchases for everyone. Each player earns the shared goals w
 ![Ancient Investment is complete after the world acquires an Ancient-tier upgrade](images/advancements-ancient-investment.png)
 
 ![Upgrade Ladder is complete after the world buys an upgrade from each tier](images/advancements-upgrade-ladder.png)
+
+**Fortune in Action** is personal. With the bundled catalog, buy **Prospector’s Luck** and mine qualifying ore until the 10 FXP bonus triggers. A pickaxe that can harvest the ore qualifies.
+
+**Foundry Output** and **Wayfinder’s Charter** are shared. With the bundled catalog, buy **Foundry Charter** and let a furnace finish smelting raw iron, copper, or gold for its first payout. For **Wayfinder’s Charter**, the world can buy **Nether Wayfinding** before or after its first managed Nether expansion.
+
+![Foundry Output is complete after an eligible regular furnace credits its first shared FXP payout](images/advancements-foundry-output.png)
 
 ## Survival advancements
 
