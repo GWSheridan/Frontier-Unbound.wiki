@@ -28,4 +28,4 @@ Personal FXP and milestones are stored by player UUID in the world progression f
 
 Run `/frontier individual disable` to resume Cooperative mode. Turning on Teams switches to the team ledger, and enabling Individual again resumes the saved personal ledger. Both histories are preserved between modes. [Frontier Teams](Frontier-Teams)
 
-In the alpha.59 source build, switching to a race pauses Individual Progression and preserves personal FXP. [Competitive Progression](Competitive-Progression)
+Starting in alpha.59, switching to a race pauses Individual Progression and preserves personal FXP. [Competitive Progression](Competitive-Progression)

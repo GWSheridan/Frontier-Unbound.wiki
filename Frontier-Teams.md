@@ -14,7 +14,7 @@ Players without a team use the public starting area. A player outside their allo
 
 Starting in alpha.58, enabling Individual Progression pauses Teams and keeps its saved rosters and FXP. [Individual Progression](Individual-Progression)
 
-In the alpha.59 source build, team races use these same rosters and track race FXP separately. [Competitive Progression](Competitive-Progression#join-a-team-race)
+Starting in alpha.59, team races use these same rosters and track race FXP separately. [Competitive Progression](Competitive-Progression#join-a-team-race)
 
 ## Create or join a team
 

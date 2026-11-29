@@ -1,6 +1,6 @@
 # Competitive Progression
 
-Available in the [0.1.0-alpha.59 source build](https://github.com/GWSheridan/Frontier-Unbound/tree/558b2e963eb16fbe60eddc4d9adc41dcf51a858e). Use matching Frontier Unbound builds on the server and its clients.
+Competitive Progression is available in 0.1.0-alpha.59. Use matching Frontier Unbound builds on the server and its clients. [Download 0.1.0-alpha.59](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.59)
 
 ## Start a territory race
 
