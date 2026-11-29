@@ -13,3 +13,5 @@ Download the JAR for your loader from the 0.1.0-alpha.51 prerelease. The release
 After loading Minecraft, [set up a new singleplayer world](World-setup) or follow the [dedicated server instructions](Dedicated-servers).
 
 Keep a world backup when upgrading from an earlier alpha. Alpha.51 brings the total to 40 shared world challenges and preserves previous progress. On dedicated servers, update the server and clients to alpha.51 so the Dashboard receives challenge progress and registered Nexus upgrades. [World challenges](World-Challenges) · [Developer API](Developer-API)
+
+The alpha.52 preview shows 45 shared world challenges. [Preview the ninth batch](World-Challenges#ninth-batch)

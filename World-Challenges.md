@@ -94,8 +94,6 @@ For **Nether Canopies**, plant each fungus on its matching nylium and leave room
 
 ## Eighth batch
 
-![Page 8 shows Copper Seal complete and the other four new challenges in progress](images/world-challenges.png)
-
 | Challenge | Default goal | World bonus |
 | --- | --- | ---: |
 | Cocoa Stores | Break 24 fully grown cocoa pods in the Overworld. | 80 FXP |
@@ -106,9 +104,25 @@ For **Nether Canopies**, plant each fungus on its matching nylium and leave room
 
 Press **F3 + G** to check chunk borders for Copper Seal and Rail Excursions. For Chorus Crossing, choose a broad platform with room to land. Glowstone Reserve and Chorus Crossing work with vanilla travel and Frontier's optional Dimension Progression. Alpha.51 tracks all new Nether glowstone placements and uses the saved placement history on older worlds. [Dimension progression](Dimension-progression)
 
-![The top-left Frontier notification awards 120 FXP after the player waxes an oxidized copper block in the sixth qualifying chunk](images/copper-seal-completion.png)
+## Ninth batch
 
-Counts and completion survive restarting the game or server. Updating to alpha.51 keeps your existing challenge rules and progress and adds the new goals with their bundled targets.
+These five goals are available in the alpha.52 preview build. Together they bring the catalog to 45 shared world challenges.
+
+![Page 9 shows Dry Docks complete and the other four challenges in progress](images/world-challenges.png)
+
+| Challenge | Default goal | World bonus |
+| --- | --- | ---: |
+| Clay Stockpile | Mine 24 natural clay blocks with a shovel in the Overworld. | 100 FXP |
+| Dry Docks | Place a dry sponge that absorbs water in each of four different Overworld chunks. | 120 FXP |
+| Antidote Run | Drink milk while you have Poison and clear it eight times in the Overworld. | 95 FXP |
+| Lava Crossings | Ride a moving strider across lava in six different Nether chunks. | 145 FXP |
+| Shell Guard | Block eight shulker-fired bullets with a shield in the End. | 160 FXP |
+
+Use **F3 + G** to see chunk borders for Dry Docks and Lava Crossings. For Dry Docks, place a dry sponge next to water and check that it turns into a wet sponge. You can dry it out and use it again in another chunk. For Lava Crossings, steer a saddled strider with a warped fungus on a stick and keep moving across the lava. The ride is checked once per second. Lava Crossings and Shell Guard work with vanilla travel and Frontier's optional Dimension Progression. [Dimension progression](Dimension-progression)
+
+![The top-left Frontier notification awards 120 FXP after a sponge drains the fourth qualifying chunk](images/dry-docks-completion.png)
+
+Counts and completion survive restarting the game or server. Updating to alpha.52 keeps your existing challenge rules and progress and adds the new goals with their bundled targets. Clay Stockpile tracks new clay placements and uses any placement history saved by earlier builds.
 
 ## Configure a world preset
 
@@ -133,5 +147,6 @@ Add the section to a complete preset.
 - Batch 6 uses `berry_baskets`, `bridge_crew`, `last_chance`, `ghast_rebound`, and `end_cargo`.
 - Batch 7 uses `dairy_rounds`, `nursery_crew`, `critical_line`, `nether_canopies`, and `end_trail_lights`.
 - Batch 8 uses `cocoa_stores`, `copper_seal`, `rail_excursions`, `glowstone_reserve`, and `chorus_crossing`.
+- Batch 9 uses `clay_stockpile`, `dry_docks`, `antidote_run`, `lava_crossings`, and `shell_guard`.
 
 Workshop Circuit accepts a target of at most six. A lower target can be met with any combination of that many distinct qualifying workstations. Rules are saved at activation. The goals have no timer and retain their preset targets when the world's Frontier difficulty changes. [Server configuration and preset validation](Difficulty-and-configuration)
