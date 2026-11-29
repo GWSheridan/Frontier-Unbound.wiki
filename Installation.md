@@ -1,8 +1,8 @@
 # Installation
 
-Frontier Unbound 0.1.0-alpha.55 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
+Frontier Unbound 0.1.0-alpha.56 uses Minecraft Java Edition **26.3** and **Java 25**. Use a disposable world to try the development alpha. Start Minecraft with the profile for your installed loader.
 
-Download the JAR for your loader from the 0.1.0-alpha.55 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.55](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.55)
+Download the JAR for your loader from the 0.1.0-alpha.56 prerelease. The release includes SHA-256 checksums for all three JARs. [Download 0.1.0-alpha.56](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.56)
 
 | Loader | Install |
 | --- | --- |
@@ -12,4 +12,4 @@ Download the JAR for your loader from the 0.1.0-alpha.55 prerelease. The release
 
 After loading Minecraft, [set up a new singleplayer world](World-setup) or follow the [dedicated server instructions](Dedicated-servers).
 
-Keep a world backup when upgrading from an earlier alpha. Alpha.55 adds the Frontier Guardian and preserves progress on all 50 shared world challenges. Use matching alpha.55 clients and servers for the new entity. [Guardian guide](Frontier-Guardian) · [World challenges](World-Challenges#tenth-batch) · [Developer API](Developer-API)
+Keep a world backup when upgrading from an earlier alpha. Alpha.56 updates the Frontier Guardian model and textures. Progress on all 50 shared world challenges carries over. Use matching alpha.56 clients and servers. [Guardian guide](Frontier-Guardian) · [World challenges](World-Challenges#tenth-batch) · [Developer API](Developer-API)

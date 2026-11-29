@@ -1,8 +1,8 @@
 # The Frontier Guardian
 
-Alpha.55 adds the Frontier Guardian, a custom Overworld boss with a basalt-and-brass body and a turquoise compass core. The first victory grants **750 shared FXP**. [Download 0.1.0-alpha.55](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.55)
+The Frontier Guardian is a custom Overworld boss with a basalt-and-brass body and a turquoise compass core. The first victory grants **750 shared FXP**.
 
-The screenshots use the alpha.56 source build, which refits the armor and adds articulated forearms. [Alpha.56 source on GitHub](https://github.com/GWSheridan/Frontier-Unbound/tree/690a0a0d8bc10ae75a5e8dcd5ad0b8f03f163eef)
+Alpha.56 refits the armor and adds articulated forearms. Both screenshots show the updated model. [Download 0.1.0-alpha.56](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.56)
 
 ## Awaken the Guardian
 

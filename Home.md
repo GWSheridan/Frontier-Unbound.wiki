@@ -16,7 +16,7 @@ Open **World Challenges** from the Frontier Dashboard to see all 50 shared goals
 
 **The Frontier Siege** is an opt-in wave defense event with a shared FXP reward and base damage off by default. [Siege guide](Frontier-Siege)
 
-Alpha.55 adds **The Frontier Guardian**, an opt-in boss with two combat phases and a 750 FXP first-victory reward for the world. [Guardian guide](Frontier-Guardian) · [Download 0.1.0-alpha.55](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.55)
+**The Frontier Guardian** is an opt-in boss with two combat phases and a 750 FXP first-victory reward for the world. Alpha.56 refits its armor and adds articulated forearms. [Guardian guide](Frontier-Guardian) · [Download 0.1.0-alpha.56](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.56)
 
 Companion mods can register equipment bindings, Nexus upgrades, abilities, and surface behaviours through Developer API v1. [Developer API](Developer-API)
 
