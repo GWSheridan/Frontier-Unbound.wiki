@@ -106,7 +106,7 @@ Press **F3 + G** to check chunk borders for Copper Seal and Rail Excursions. For
 
 ## Ninth batch
 
-These five goals are available in the alpha.52 preview build. Together they bring the catalog to 45 shared world challenges.
+Alpha.52 adds five goals, bringing the catalog to 45 shared world challenges. [Download 0.1.0-alpha.52](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.52)
 
 ![Page 9 shows Dry Docks complete and the other four challenges in progress](images/world-challenges.png)
 
