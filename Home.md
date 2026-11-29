@@ -22,6 +22,8 @@ Open **World Challenges** from the Frontier Dashboard to see all 50 shared goals
 
 **Individual Progression** is an opt-in mode introduced in alpha.58. Players earn their own Overworld reach and track it in the Personal Dashboard. [Individual Progression guide](Individual-Progression) · [Download 0.1.0-alpha.58](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.58)
 
+**Competitive Progression** is available in the alpha.59 source build. Players or teams race to unlock the most Overworld territory. [Competitive Progression guide](Competitive-Progression)
+
 Companion mods can register equipment bindings, Nexus upgrades, abilities, and surface behaviours through Developer API v1. [Developer API](Developer-API)
 
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.

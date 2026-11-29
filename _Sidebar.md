@@ -10,6 +10,7 @@
 - [The Frontier Guardian](Frontier-Guardian)
 - [Frontier Teams](Frontier-Teams)
 - [Individual Progression](Individual-Progression)
+- [Competitive Progression](Competitive-Progression)
 - [Developer API](Developer-API)
 - [Directional expansion](Directional-expansion)
 - [Chunk Unlocks](Chunk-Unlocks)

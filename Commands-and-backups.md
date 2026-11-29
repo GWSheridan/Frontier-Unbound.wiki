@@ -15,6 +15,8 @@
 | `/frontier team enable confirm` or `disable` | Lets the world owner or administrator turn Teams on or off. [Enable Teams](Frontier-Teams#enable-teams) |
 | `/frontier individual status` | Shows your personal FXP, reach, and next expansion when Individual Progression is enabled. [Individual Progression](Individual-Progression) |
 | `/frontier individual enable confirm` or `disable` | Lets the world owner or administrator enable Individual Progression or return to Cooperative mode. [Enable Individual Progression](Individual-Progression#enable-individual-progression) |
+| `/frontier competitive status` or `leaderboard` | Shows your race progress or the top ten by unlocked territory in the alpha.59 source build. [Competitive Progression](Competitive-Progression) |
+| `/frontier competitive enable <players\|teams> confirm` or `disable` | Lets the world owner or administrator select a race format or return to Cooperative mode. [Start a territory race](Competitive-Progression#start-a-territory-race) |
 | `/frontier admin activate` | Explains activation for an existing world. |
 | `/frontier admin activate confirm` | Activates Frontier after checking the starting column and online player positions. |
 | `/frontier admin validate` | Validates the settings file for future activations. |

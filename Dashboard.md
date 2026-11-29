@@ -18,6 +18,8 @@ Enabling Teams adds a **Teams** button to the Dashboard. Use it to see your team
 
 Enabling Individual Progression adds a **Personal** button to the Dashboard. Use it to view your stage, personal FXP, Overworld reach, and next unlock. [Individual Progression](Individual-Progression)
 
+In the alpha.59 source build, enabling Competitive Progression adds a **Race** button. It shows your rank, unlocked Overworld area, race FXP, and standings for the active format. [Competitive Progression](Competitive-Progression)
+
 The dashboard uses progression sent by the world you're playing in. On a dedicated server, both the client and server need a compatible Frontier Unbound build. An existing world needs to activate Frontier progression before the dashboard shows stats.
 
 ## Optional progress HUD

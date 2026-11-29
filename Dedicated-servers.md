@@ -14,4 +14,6 @@ Alpha.57 adds opt-in Teams for active Frontier worlds. Use matching client and s
 
 Alpha.58 adds opt-in Individual Progression. The server saves each player's FXP and reach in the world progression file. Switching between Teams and Individual preserves both histories. [Individual Progression](Individual-Progression)
 
+The alpha.59 source build adds player and team races. Use matching client and server builds. The world progression file retains each race format's scores across mode switches and restarts. [Competitive Progression](Competitive-Progression)
+
 Set `dimensions.enabled` to `true` in the activation preset to manage configured dimensions. Players need matching client and server builds for those worlds. [Dimension progression](Dimension-progression)
