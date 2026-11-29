@@ -2,6 +2,8 @@
 
 Alpha.55 adds the Frontier Guardian, a custom Overworld boss with a basalt-and-brass body and a turquoise compass core. The first victory grants **750 shared FXP**. [Download 0.1.0-alpha.55](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.55)
 
+The screenshots use the alpha.56 source build, which refits the armor and adds articulated forearms. [Alpha.56 source on GitHub](https://github.com/GWSheridan/Frontier-Unbound/tree/690a0a0d8bc10ae75a5e8dcd5ad0b8f03f163eef)
+
 ## Awaken the Guardian
 
 1. Stand on open, solid ground in unlocked Overworld territory. Leave a clear three-by-three floor and four blocks of headroom for the boss. The Guardian looks for a spawn point 8–12 blocks from where you open signup.
