@@ -14,9 +14,9 @@ The Frontier Unbound compass tab in Minecraft’s Advancements screen tracks wor
 
 Open **World Challenges** from the Frontier Dashboard to see all 50 shared goals. Page ten includes attached-stem harvests, signal fires, skeleton arrow kills, piglin brute hunts, and elytra glides over the End void. [World challenges](World-Challenges#tenth-batch)
 
-Alpha.54 adds **The Frontier Siege**, an opt-in wave defense event with a shared FXP reward and base damage off by default. [Siege guide](Frontier-Siege) · [Download 0.1.0-alpha.54](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.54)
+**The Frontier Siege** is an opt-in wave defense event with a shared FXP reward and base damage off by default. [Siege guide](Frontier-Siege)
 
-The alpha.55 source build adds **The Frontier Guardian**, an opt-in boss with two combat phases and a 750 FXP first-victory reward for the world. [Guardian guide](Frontier-Guardian)
+Alpha.55 adds **The Frontier Guardian**, an opt-in boss with two combat phases and a 750 FXP first-victory reward for the world. [Guardian guide](Frontier-Guardian) · [Download 0.1.0-alpha.55](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.55)
 
 Companion mods can register equipment bindings, Nexus upgrades, abilities, and surface behaviours through Developer API v1. [Developer API](Developer-API)
 
