@@ -10,4 +10,6 @@ Frontier XP is cooperative. Everyone contributes to the same world milestone, an
 
 Players can browse World Upgrades through any Nexus tier. Administrators can buy each upgrade once for the shared world. The bundled Protection and Dimensions upgrades require an Enchanted Nexus in-game. Nether Wayfinding also requires a managed Nether. Fortune and Automation require an Ancient Nexus in-game. Foundry Charter credits the shared world ledger from eligible furnace completions, and all players and furnaces share the same allowance. Configure definitions, prices, and prerequisites in the preset before activation. [Frontier Nexus](Frontier-Nexus) · [Configure the upgrade tree](Difficulty-and-configuration#world-upgrade-tree)
 
+The alpha.57 source build adds opt-in Teams for active Frontier worlds. Use matching client and server builds and gather players at the Frontier origin before enabling it. Back up the main progression file with the world to preserve team rosters and FXP. [Frontier Teams](Frontier-Teams)
+
 Set `dimensions.enabled` to `true` in the activation preset to manage configured dimensions. Players need matching client and server builds for those worlds. [Dimension progression](Dimension-progression)

@@ -11,6 +11,8 @@
 | `/frontier guardian status` | Shows the Guardian arena signup or the active phase in alpha.55. |
 | `/frontier guardian join` or `leave` | Signs you up for the open Guardian fight or withdraws you from it. |
 | `/frontier guardian open`, `start`, or `stop` | Lets the world owner or a server administrator host or cancel the Guardian fight. [Guardian guide](Frontier-Guardian) |
+| `/frontier team status` or `leaderboard` | Shows your roster and team reach or the world team standings in the alpha.57 source build. [Team roster commands](Frontier-Teams#create-or-join-a-team) |
+| `/frontier team enable confirm` or `disable` | Lets the world owner or administrator turn Teams on or off. [Enable Teams](Frontier-Teams#enable-teams) |
 | `/frontier admin activate` | Explains activation for an existing world. |
 | `/frontier admin activate confirm` | Activates Frontier after checking the starting column and online player positions. |
 | `/frontier admin validate` | Validates the settings file for future activations. |

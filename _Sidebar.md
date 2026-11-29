@@ -8,6 +8,7 @@
 - [World challenges](World-Challenges)
 - [The Frontier Siege](Frontier-Siege)
 - [The Frontier Guardian](Frontier-Guardian)
+- [Frontier Teams](Frontier-Teams)
 - [Developer API](Developer-API)
 - [Directional expansion](Directional-expansion)
 - [Chunk Unlocks](Chunk-Unlocks)
