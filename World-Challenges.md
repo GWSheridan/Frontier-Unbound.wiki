@@ -108,8 +108,6 @@ Press **F3 + G** to check chunk borders for Copper Seal and Rail Excursions. For
 
 Alpha.52 adds five goals, bringing the catalog to 45 shared world challenges. [Download 0.1.0-alpha.52](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.52)
 
-![Page 9 shows Dry Docks complete and the other four challenges in progress](images/world-challenges.png)
-
 | Challenge | Default goal | World bonus |
 | --- | --- | ---: |
 | Clay Stockpile | Mine 24 natural clay blocks with a shovel in the Overworld. | 100 FXP |
@@ -120,9 +118,25 @@ Alpha.52 adds five goals, bringing the catalog to 45 shared world challenges. [D
 
 Use **F3 + G** to see chunk borders for Dry Docks and Lava Crossings. For Dry Docks, place a dry sponge next to water and check that it turns into a wet sponge. You can dry it out and use it again in another chunk. For Lava Crossings, steer a saddled strider with a warped fungus on a stick and keep moving across the lava. The ride is checked once per second. Lava Crossings and Shell Guard work with vanilla travel and Frontier's optional Dimension Progression. [Dimension progression](Dimension-progression)
 
-![The top-left Frontier notification awards 120 FXP after a sponge drains the fourth qualifying chunk](images/dry-docks-completion.png)
-
 Counts and completion survive restarting the game or server. Updating to alpha.52 keeps your existing challenge rules and progress and adds the new goals with their bundled targets. Clay Stockpile tracks new clay placements and uses any placement history saved by earlier builds.
+
+## Tenth batch
+
+The alpha.53 preview adds five goals, bringing the catalog to 50 shared world challenges. Existing targets, counters, and qualifying chunks carry over.
+
+![Page 10 shows Signal Fires complete and the other four new challenges in progress](images/world-challenges.png)
+
+| Challenge | Default goal | World bonus |
+| --- | --- | ---: |
+| Gourd Baskets | Harvest 24 pumpkins or melons while they are attached to their stems in the Overworld. | 85 FXP |
+| Signal Fires | Build a lit campfire over a hay bale in each of four different Overworld chunks. | 125 FXP |
+| Countershot Crew | Defeat 12 skeletons with player-fired arrows in the Overworld. | 115 FXP |
+| Bastion Breakers | Defeat eight piglin brutes in the Nether. | 155 FXP |
+| Void Survey | Glide with elytra over the void in six different End chunks. | 175 FXP |
+
+For Signal Fires, place a lit campfire on hay or place hay beneath a lit campfire. Regular and soul campfires both qualify. Use **F3 + G** to see chunk borders. For Void Survey, stay over open void and keep gliding so the once-per-second check can record your route. Bastion Breakers and Void Survey work with vanilla travel and Frontier's optional Dimension Progression. [Dimension progression](Dimension-progression)
+
+![The top-left Frontier notification awards 125 FXP after construction of a lit signal fire in the fourth qualifying chunk](images/signal-fires-completion.png)
 
 ## Configure a world preset
 
@@ -148,5 +162,6 @@ Add the section to a complete preset.
 - Batch 7 uses `dairy_rounds`, `nursery_crew`, `critical_line`, `nether_canopies`, and `end_trail_lights`.
 - Batch 8 uses `cocoa_stores`, `copper_seal`, `rail_excursions`, `glowstone_reserve`, and `chorus_crossing`.
 - Batch 9 uses `clay_stockpile`, `dry_docks`, `antidote_run`, `lava_crossings`, and `shell_guard`.
+- Batch 10 uses `gourd_baskets`, `signal_fires`, `countershot_crew`, `bastion_breakers`, and `void_survey`.
 
 Workshop Circuit accepts a target of at most six. A lower target can be met with any combination of that many distinct qualifying workstations. Rules are saved at activation. The goals have no timer and retain their preset targets when the world's Frontier difficulty changes. [Server configuration and preset validation](Difficulty-and-configuration)

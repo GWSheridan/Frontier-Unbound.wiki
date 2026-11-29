@@ -14,6 +14,8 @@ The Frontier Unbound compass tab in Minecraft’s Advancements screen tracks wor
 
 Open **World Challenges** from the Frontier Dashboard to see all 45 shared goals in alpha.52. Page nine adds clay mining, sponge drainage, milk cures, strider rides across lava, and shield blocks against shulker bullets. [World challenges](World-Challenges#ninth-batch) · [Download 0.1.0-alpha.52](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.52)
 
+The alpha.53 preview brings the total to 50. Page ten adds attached-stem harvests, signal fires, skeleton arrow kills, piglin brute hunts, and elytra glides over the End void. [Alpha.53 challenge preview](World-Challenges#tenth-batch)
+
 Companion mods can register equipment bindings, Nexus upgrades, abilities, and surface behaviours through Developer API v1. [Developer API](Developer-API)
 
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.
