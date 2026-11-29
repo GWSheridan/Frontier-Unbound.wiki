@@ -70,8 +70,6 @@ For **Lamp Network**, start with an unlit lamp and attach a lever to one of its 
 
 ## Sixth batch
 
-![Page 6 shows Bridge Crew complete and shared progress on the other four new challenges](images/world-challenges.png)
-
 | Challenge | Default goal | World bonus |
 | --- | --- | ---: |
 | Berry Baskets | Pick fully ripe sweet berries or glow berries by hand 24 times in the Overworld. Each harvest counts once. | 75 FXP |
@@ -82,9 +80,23 @@ For **Lamp Network**, start with an unlit lamp and attach a lever to one of its 
 
 For **Bridge Crew**, build the span from wooden slabs in one straight line with water directly below every slab. The new slab's chunk determines the credit. Press **F3 + G** to check chunk borders. **Ghast Rebound** and **End Cargo** work with both vanilla travel and Frontier's optional Dimension Progression. [Dimension progression](Dimension-progression)
 
-![The top-left Frontier notification awards 120 FXP after the fourth wooden span is completed over water](images/bridge-crew-completion.png)
+## Seventh batch
 
-Counts and completion survive restarting the game or server. Updating to alpha.49 keeps your existing challenge rules and progress and adds the new goals with their bundled targets.
+![Page 7 shows Dairy Rounds complete and four other shared goals in progress](images/world-challenges.png)
+
+| Challenge | Default goal | World bonus |
+| --- | --- | ---: |
+| Dairy Rounds | Fill 16 buckets by milking adult cows or goats in the Overworld. | 65 FXP |
+| Nursery Crew | Feed calves or chicks their growth food 20 times in the Overworld. Use wheat for calves and seeds for chicks. | 85 FXP |
+| Critical Line | Deliver the critical hit that defeats 12 hostile mobs in the Overworld. | 110 FXP |
+| Nether Canopies | Use bone meal to grow six huge crimson or warped fungi in the Nether. | 145 FXP |
+| End Trail Lights | Place an end rod in each of four different End chunks. | 135 FXP |
+
+For **Nether Canopies**, plant each fungus on its matching nylium and leave room for a huge fungus to grow. Press **F3 + G** to check chunk borders for **End Trail Lights**. Both goals work with vanilla travel and Frontier's optional Dimension Progression. [Dimension progression](Dimension-progression)
+
+![The top-left Frontier notification awards 65 FXP after the last bucket of milk is collected](images/dairy-rounds-completion.png)
+
+Counts and completion survive restarting the game or server. Updating to alpha.50 keeps your existing challenge rules and progress and adds the new goals with their bundled targets.
 
 ## Configure a world preset
 
@@ -107,5 +119,6 @@ Add the section to a complete preset.
 - Batch 4 uses `apiary_rounds`, `track_layers`, `pearl_relay`, `nether_wart_harvest`, and `wither_watch`.
 - Batch 5 uses `compost_crew`, `lamp_network`, `pack_patrol`, `anchor_stations`, and `breath_reserve`.
 - Batch 6 uses `berry_baskets`, `bridge_crew`, `last_chance`, `ghast_rebound`, and `end_cargo`.
+- Batch 7 uses `dairy_rounds`, `nursery_crew`, `critical_line`, `nether_canopies`, and `end_trail_lights`.
 
 Workshop Circuit accepts a target of at most six. A lower target can be met with any combination of that many distinct qualifying workstations. Rules are saved at activation. The goals have no timer and retain their preset targets when the world's Frontier difficulty changes. [Server configuration and preset validation](Difficulty-and-configuration)

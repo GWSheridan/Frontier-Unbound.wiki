@@ -6,6 +6,7 @@
 - [Getting started](Getting-started)
 - [Frontier advancements](Advancements)
 - [World challenges](World-Challenges)
+- [Developer API](Developer-API)
 - [Directional expansion](Directional-expansion)
 - [Chunk Unlocks](Chunk-Unlocks)
 - [Dimension progression](Dimension-progression)
