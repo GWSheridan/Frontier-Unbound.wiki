@@ -12,6 +12,6 @@ Players can browse World Upgrades through any Nexus tier. Administrators can buy
 
 Alpha.57 adds opt-in Teams for active Frontier worlds. Use matching client and server builds and gather players at the Frontier origin before enabling it. Back up the main progression file with the world to preserve team rosters and FXP. [Frontier Teams](Frontier-Teams)
 
-The alpha.58 source build adds opt-in Individual Progression. The server saves each player's FXP and reach in the world progression file. Switching between Teams and Individual preserves both histories. [Individual Progression](Individual-Progression)
+Alpha.58 adds opt-in Individual Progression. The server saves each player's FXP and reach in the world progression file. Switching between Teams and Individual preserves both histories. [Individual Progression](Individual-Progression)
 
 Set `dimensions.enabled` to `true` in the activation preset to manage configured dimensions. Players need matching client and server builds for those worlds. [Dimension progression](Dimension-progression)

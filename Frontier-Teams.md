@@ -12,7 +12,7 @@ Frontier progression must already be active. On a dedicated server, have an admi
 
 Players without a team use the public starting area. A player outside their allowed reach when the mode starts or their team changes is returned to a safe spot in their reach. Creative and spectator players retain the active world's usual restrictions. Run `/frontier team disable` to resume regular cooperative progression. Team rosters, invitations, FXP, and milestones are saved for the next time you enable the mode.
 
-In the alpha.58 source build, enabling Individual Progression pauses Teams and keeps its saved rosters and FXP. [Individual Progression](Individual-Progression)
+Starting in alpha.58, enabling Individual Progression pauses Teams and keeps its saved rosters and FXP. [Individual Progression](Individual-Progression)
 
 ## Create or join a team
 

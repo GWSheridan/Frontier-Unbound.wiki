@@ -1,6 +1,6 @@
 # Individual Progression
 
-Available in the [0.1.0-alpha.58 source build](https://github.com/GWSheridan/Frontier-Unbound/tree/244f15f2a2fd251f375f4049d216eb38f77eb4c8). Use matching Frontier Unbound builds on the server and its clients.
+Individual Progression is available in 0.1.0-alpha.58. Use matching Frontier Unbound builds on the server and its clients. [Download 0.1.0-alpha.58](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.58)
 
 ## Enable Individual Progression
 

@@ -13,7 +13,7 @@
 | `/frontier guardian open`, `start`, or `stop` | Lets the world owner or a server administrator host or cancel the Guardian fight. [Guardian guide](Frontier-Guardian) |
 | `/frontier team status` or `leaderboard` | Shows your roster and team reach or the world team standings when Teams is enabled. [Team roster commands](Frontier-Teams#create-or-join-a-team) |
 | `/frontier team enable confirm` or `disable` | Lets the world owner or administrator turn Teams on or off. [Enable Teams](Frontier-Teams#enable-teams) |
-| `/frontier individual status` | Shows your personal FXP, reach, and next expansion in the alpha.58 source build. [Individual Progression](Individual-Progression) |
+| `/frontier individual status` | Shows your personal FXP, reach, and next expansion when Individual Progression is enabled. [Individual Progression](Individual-Progression) |
 | `/frontier individual enable confirm` or `disable` | Lets the world owner or administrator enable Individual Progression or return to Cooperative mode. [Enable Individual Progression](Individual-Progression#enable-individual-progression) |
 | `/frontier admin activate` | Explains activation for an existing world. |
 | `/frontier admin activate confirm` | Activates Frontier after checking the starting column and online player positions. |
