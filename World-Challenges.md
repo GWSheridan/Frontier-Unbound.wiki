@@ -122,7 +122,7 @@ Counts and completion survive restarting the game or server. Updating to alpha.5
 
 ## Tenth batch
 
-The alpha.53 preview adds five goals, bringing the catalog to 50 shared world challenges. Existing targets, counters, and qualifying chunks carry over.
+Alpha.53 adds five goals, bringing the catalog to 50 shared world challenges. Existing targets, counters, and qualifying chunks carry over. [Download 0.1.0-alpha.53](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.53)
 
 ![Page 10 shows Signal Fires complete and the other four new challenges in progress](images/world-challenges.png)
 

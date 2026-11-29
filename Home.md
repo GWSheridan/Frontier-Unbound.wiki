@@ -12,9 +12,7 @@ Craft a Frontier Nexus to open the World Dashboard, Territory Map, and World Upg
 
 The Frontier Unbound compass tab in Minecraft’s Advancements screen tracks world milestones, personal crafting goals, and mastery of all seven named Frontier difficulty presets. Crafting your first Basic Nexus through Compass in Stone grants 20 FXP with the bundled rewards. Modpack creators can edit these rewards in-game during world setup. The survival branches track personal goals for mining, farming, combat, building, and exploration. The Nexus and Dimensions branches track personal crafting, safe arrivals, and Frontier Return trips. [Survival advancements](Advancements#survival-advancements) [Frontier advancements](Advancements)
 
-Open **World Challenges** from the Frontier Dashboard to see all 45 shared goals in alpha.52. Page nine adds clay mining, sponge drainage, milk cures, strider rides across lava, and shield blocks against shulker bullets. [World challenges](World-Challenges#ninth-batch) · [Download 0.1.0-alpha.52](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.52)
-
-The alpha.53 preview brings the total to 50. Page ten adds attached-stem harvests, signal fires, skeleton arrow kills, piglin brute hunts, and elytra glides over the End void. [Alpha.53 challenge preview](World-Challenges#tenth-batch)
+Open **World Challenges** from the Frontier Dashboard to see all 50 shared goals in alpha.53. Page ten adds attached-stem harvests, signal fires, skeleton arrow kills, piglin brute hunts, and elytra glides over the End void. [World challenges](World-Challenges#tenth-batch) · [Download 0.1.0-alpha.53](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.53)
 
 Companion mods can register equipment bindings, Nexus upgrades, abilities, and surface behaviours through Developer API v1. [Developer API](Developer-API)
 
