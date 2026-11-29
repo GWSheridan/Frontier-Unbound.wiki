@@ -82,8 +82,6 @@ For **Bridge Crew**, build the span from wooden slabs in one straight line with 
 
 ## Seventh batch
 
-![Page 7 shows Dairy Rounds complete and four other shared goals in progress](images/world-challenges.png)
-
 | Challenge | Default goal | World bonus |
 | --- | --- | ---: |
 | Dairy Rounds | Fill 16 buckets by milking adult cows or goats in the Overworld. | 65 FXP |
@@ -94,9 +92,23 @@ For **Bridge Crew**, build the span from wooden slabs in one straight line with 
 
 For **Nether Canopies**, plant each fungus on its matching nylium and leave room for a huge fungus to grow. Press **F3 + G** to check chunk borders for **End Trail Lights**. Both goals work with vanilla travel and Frontier's optional Dimension Progression. [Dimension progression](Dimension-progression)
 
-![The top-left Frontier notification awards 65 FXP after the last bucket of milk is collected](images/dairy-rounds-completion.png)
+## Eighth batch
 
-Counts and completion survive restarting the game or server. Updating to alpha.50 keeps your existing challenge rules and progress and adds the new goals with their bundled targets.
+![Page 8 shows Copper Seal complete and the other four new challenges in progress](images/world-challenges.png)
+
+| Challenge | Default goal | World bonus |
+| --- | --- | ---: |
+| Cocoa Stores | Break 24 fully grown cocoa pods in the Overworld. | 80 FXP |
+| Copper Seal | Use honeycomb on a full, fully oxidized copper block in each of six different Overworld chunks. | 120 FXP |
+| Rail Excursions | Ride a moving minecart on rails through six different Overworld chunks. Frontier checks the ride once per second. | 115 FXP |
+| Glowstone Reserve | Mine 24 naturally generated glowstone blocks with Silk Touch in the Nether. | 145 FXP |
+| Chorus Crossing | Eat chorus fruit and successfully teleport six times in the End. Start and land within the applicable territory. | 155 FXP |
+
+Press **F3 + G** to check chunk borders for Copper Seal and Rail Excursions. For Chorus Crossing, choose a broad platform with room to land. Glowstone Reserve and Chorus Crossing work with vanilla travel and Frontier's optional Dimension Progression. Alpha.51 tracks all new Nether glowstone placements and uses the saved placement history on older worlds. [Dimension progression](Dimension-progression)
+
+![The top-left Frontier notification awards 120 FXP after the player waxes an oxidized copper block in the sixth qualifying chunk](images/copper-seal-completion.png)
+
+Counts and completion survive restarting the game or server. Updating to alpha.51 keeps your existing challenge rules and progress and adds the new goals with their bundled targets.
 
 ## Configure a world preset
 
@@ -120,5 +132,6 @@ Add the section to a complete preset.
 - Batch 5 uses `compost_crew`, `lamp_network`, `pack_patrol`, `anchor_stations`, and `breath_reserve`.
 - Batch 6 uses `berry_baskets`, `bridge_crew`, `last_chance`, `ghast_rebound`, and `end_cargo`.
 - Batch 7 uses `dairy_rounds`, `nursery_crew`, `critical_line`, `nether_canopies`, and `end_trail_lights`.
+- Batch 8 uses `cocoa_stores`, `copper_seal`, `rail_excursions`, `glowstone_reserve`, and `chorus_crossing`.
 
 Workshop Circuit accepts a target of at most six. A lower target can be met with any combination of that many distinct qualifying workstations. Rules are saved at activation. The goals have no timer and retain their preset targets when the world's Frontier difficulty changes. [Server configuration and preset validation](Difficulty-and-configuration)
