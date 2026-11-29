@@ -14,7 +14,7 @@ When dimension progression is enabled, select **Dimensions** to check each dimen
 
 Select **World Challenges** to see shared counters and bonuses, then use **Next** or **Previous** to switch pages. Completion automatically adds the bonus to the world's FXP and displays a Frontier notification. [World challenges](World-Challenges)
 
-In the alpha.57 source build, enabling Teams adds a **Teams** button to the Dashboard. Use it to see your team FXP, Overworld reach, and the team standings. [Frontier Teams](Frontier-Teams)
+Enabling Teams adds a **Teams** button to the Dashboard. Use it to see your team FXP, Overworld reach, and the team standings. [Frontier Teams](Frontier-Teams)
 
 The dashboard uses progression sent by the world you're playing in. On a dedicated server, both the client and server need a compatible Frontier Unbound build. An existing world needs to activate Frontier progression before the dashboard shows stats.
 

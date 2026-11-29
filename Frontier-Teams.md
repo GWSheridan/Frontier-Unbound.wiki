@@ -1,6 +1,6 @@
 # Frontier Teams
 
-Available in the [0.1.0-alpha.57 source build](https://github.com/GWSheridan/Frontier-Unbound/tree/6aa44a942974c90668f9166c36d49109cd10d3b0). The alpha.56 download predates Teams. Use matching Frontier Unbound builds on the server and its clients.
+Frontier Teams is available in 0.1.0-alpha.57. Install matching builds on the server and its clients. [Download 0.1.0-alpha.57](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.57)
 
 ## Enable Teams
 
