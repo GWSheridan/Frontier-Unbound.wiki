@@ -8,6 +8,9 @@
 | `/frontier siege join` | Opts you into the open Siege while you are near the arena. |
 | `/frontier siege leave` | Withdraws you from the Siege. |
 | `/frontier siege open`, `start`, or `stop` | Lets the world owner or a server administrator host or cancel a Siege. [Siege guide](Frontier-Siege) |
+| `/frontier guardian status` | Shows the Guardian arena signup or the active phase in alpha.55. |
+| `/frontier guardian join` or `leave` | Signs you up for the open Guardian fight or withdraws you from it. |
+| `/frontier guardian open`, `start`, or `stop` | Lets the world owner or a server administrator host or cancel the Guardian fight. [Guardian guide](Frontier-Guardian) |
 | `/frontier admin activate` | Explains activation for an existing world. |
 | `/frontier admin activate confirm` | Activates Frontier after checking the starting column and online player positions. |
 | `/frontier admin validate` | Validates the settings file for future activations. |

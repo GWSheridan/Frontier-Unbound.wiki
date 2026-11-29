@@ -13,3 +13,5 @@ Download the JAR for your loader from the 0.1.0-alpha.54 prerelease. The release
 After loading Minecraft, [set up a new singleplayer world](World-setup) or follow the [dedicated server instructions](Dedicated-servers).
 
 Keep a world backup when upgrading from an earlier alpha. Alpha.54 adds The Frontier Siege and preserves progress on all 50 shared world challenges. On dedicated servers, update the server and clients to alpha.54 for Siege notifications and wave labels. [Siege guide](Frontier-Siege) · [World challenges](World-Challenges#tenth-batch) · [Developer API](Developer-API)
+
+The alpha.55 source build adds the Frontier Guardian. Use matching alpha.55 clients and servers for the new entity. [Guardian guide](Frontier-Guardian)
