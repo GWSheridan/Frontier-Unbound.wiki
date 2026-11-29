@@ -20,6 +20,8 @@ Open **World Challenges** from the Frontier Dashboard to see all 50 shared goals
 
 **Frontier Teams** is an opt-in mode introduced in alpha.57. Teammates pool FXP to extend their Overworld reach around the shared origin. [Teams guide](Frontier-Teams) · [Download 0.1.0-alpha.57](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.57)
 
+**Individual Progression** is available in the alpha.58 source build. Players earn their own Overworld reach and track it in the Personal Dashboard. [Individual Progression guide](Individual-Progression)
+
 Companion mods can register equipment bindings, Nexus upgrades, abilities, and surface behaviours through Developer API v1. [Developer API](Developer-API)
 
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.

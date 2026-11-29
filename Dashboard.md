@@ -16,6 +16,8 @@ Select **World Challenges** to see shared counters and bonuses, then use **Next*
 
 Enabling Teams adds a **Teams** button to the Dashboard. Use it to see your team FXP, Overworld reach, and the team standings. [Frontier Teams](Frontier-Teams)
 
+In the alpha.58 source build, enabling Individual Progression adds a **Personal** button to the Dashboard. Use it to view your stage, personal FXP, Overworld reach, and next unlock. [Individual Progression](Individual-Progression)
+
 The dashboard uses progression sent by the world you're playing in. On a dedicated server, both the client and server need a compatible Frontier Unbound build. An existing world needs to activate Frontier progression before the dashboard shows stats.
 
 ## Optional progress HUD
