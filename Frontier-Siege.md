@@ -1,6 +1,6 @@
 # The Frontier Siege
 
-The alpha.54 source build adds an opt-in event for Survival and Adventure players. Defend an open area in unlocked Overworld territory against waves of Siege husks and earn a shared world bonus by clearing the final wave. [Alpha.54 source on GitHub](https://github.com/GWSheridan/Frontier-Unbound/tree/a160c5730b2ae729e4a66e6bfee749331de749ac)
+Alpha.54 adds an opt-in event for Survival and Adventure players. Defend an open area in unlocked Overworld territory against waves of Siege husks and earn a shared world bonus by clearing the final wave. [Download 0.1.0-alpha.54](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.54)
 
 ## Host and join
 
