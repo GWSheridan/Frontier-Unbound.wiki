@@ -4,6 +4,10 @@
 | --- | --- |
 | `/frontier stats` | Shows current stage, territory dimensions or chunk count, FXP, and the next threshold or unlock price. |
 | `/frontier leaderboard` | Lists up to ten player contributions. |
+| `/frontier siege status` | Shows signup, the current wave, or the cooldown in alpha.54. |
+| `/frontier siege join` | Opts you into the open Siege while you are near the arena. |
+| `/frontier siege leave` | Withdraws you from the Siege. |
+| `/frontier siege open`, `start`, or `stop` | Lets the world owner or a server administrator host or cancel a Siege. [Siege guide](Frontier-Siege) |
 | `/frontier admin activate` | Explains activation for an existing world. |
 | `/frontier admin activate confirm` | Activates Frontier after checking the starting column and online player positions. |
 | `/frontier admin validate` | Validates the settings file for future activations. |

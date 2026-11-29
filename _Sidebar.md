@@ -6,6 +6,7 @@
 - [Getting started](Getting-started)
 - [Frontier advancements](Advancements)
 - [World challenges](World-Challenges)
+- [The Frontier Siege](Frontier-Siege)
 - [Developer API](Developer-API)
 - [Directional expansion](Directional-expansion)
 - [Chunk Unlocks](Chunk-Unlocks)

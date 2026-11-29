@@ -2,6 +2,8 @@
 
 Territory expansions, newly reached stages, and completed world challenges appear in the top-left corner for five seconds by default. Run `/frontier stats` whenever you want the full progression details in chat. [World challenges](World-Challenges)
 
+In alpha.54, notifications reserve space beneath active boss bars. The Frontier Siege uses its own boss bar during combat and a notification for victory. [Siege guide](Frontier-Siege)
+
 The optional progress HUD has separate settings for an always-visible readout during play. [Dashboard and HUD](Dashboard)
 
 ![The default top-left overlay says Territory expanded and shows a 5 by 5 border](images/notification-overlay.png)

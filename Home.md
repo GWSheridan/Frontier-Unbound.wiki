@@ -14,6 +14,8 @@ The Frontier Unbound compass tab in Minecraft’s Advancements screen tracks wor
 
 Open **World Challenges** from the Frontier Dashboard to see all 50 shared goals in alpha.53. Page ten adds attached-stem harvests, signal fires, skeleton arrow kills, piglin brute hunts, and elytra glides over the End void. [World challenges](World-Challenges#tenth-batch) · [Download 0.1.0-alpha.53](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.53)
 
+The alpha.54 source build adds **The Frontier Siege**, an opt-in wave defense event with a shared FXP reward and base damage off by default. [Siege guide](Frontier-Siege)
+
 Companion mods can register equipment bindings, Nexus upgrades, abilities, and surface behaviours through Developer API v1. [Developer API](Developer-API)
 
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.

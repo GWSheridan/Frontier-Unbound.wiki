@@ -126,6 +126,10 @@ Set `furnaceRewards` in the world preset before activation. These are the bundle
 
 `dailyCap` is a shared allowance of 1–1,000,000 FXP per 24,000 elapsed Overworld game ticks. Sleeping, changing daylight time with commands, and restarting the server leave the current allowance intact. `recipes` accepts up to 256 unique namespaced recipe IDs. Use an empty list to disable furnace rewards and make the bundled Foundry Charter unavailable for purchase. Eligible recipes must complete in a regular furnace inside unlocked Overworld territory. [Foundry Charter](Frontier-Nexus#fortune-and-automation)
 
+## The Frontier Siege
+
+In alpha.54, use the optional `siege` section to set the world reward, cooldown, time limit, and whether Siege mobs may damage blocks. Base damage defaults to off. The event starts only when a host opens it and players opt in. [Siege settings and instructions](Frontier-Siege#configure-a-world-preset)
+
 ## Survey Lines
 
 To carry forward a legacy setting, keep `surveyUpgrade.price` and `surveyUpgrade.discountPercent` in the preset and leave `upgrades` absent. To customize the full tree, edit the `survey_lines` node in the catalogue. [Buy Survey Lines](Frontier-Nexus#buy-survey-lines)
