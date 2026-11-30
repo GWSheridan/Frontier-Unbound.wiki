@@ -24,6 +24,7 @@
 | `/frontier admin activate` | Explains activation for an existing world. |
 | `/frontier admin activate confirm` | Activates Frontier after checking the starting column and online player positions. |
 | `/frontier admin validate` | Validates the settings file for future activations. |
+| `/frontier admin rewards` | Shows the active datapack block reward count and details of a rejected reload in alpha.68. [Block reward datapacks](Block-reward-datapacks#check-a-reload) |
 | `/frontier admin export` | Exports the active settings snapshot into the world directory. |
 | `/frontier admin backup` | Creates a timestamped progression backup. |
 | `/frontier admin difficulty <preset> [confirm]` | Changes the preset when the world's difficulty lock permits it. Changes before first completion remove preset mastery eligibility. |

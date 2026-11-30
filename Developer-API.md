@@ -61,3 +61,5 @@ The Nexus tree uses its existing purchase permissions, prerequisites, tier check
 Callbacks run on the Minecraft server thread. Frontier samples passive abilities and surfaces every 20 server ticks. Keep callbacks short and use server APIs for world changes. Treat callback arguments as live game objects for the current call. A callback that throws a runtime exception is logged and disabled for that world session. Retry requires reopening the world after fixing the provider.
 
 These registration and activation methods are the Java integration points for a future KubeJS adapter. Alpha.50 ships the Java API. A future adapter can map startup scripts to registrations and server events to `tryActivateAbility`.
+
+The alpha.68 source build also lets pack authors assign mining FXP to registered block IDs through a datapack. [Block reward datapacks](Block-reward-datapacks)
