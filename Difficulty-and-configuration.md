@@ -19,7 +19,7 @@ When creating a singleplayer world, choose Casual Player to set difficulty in th
 
 Start with the complete [bundled preset](https://github.com/GWSheridan/Frontier-Unbound/blob/main/common/src/main/resources/data/frontierunbound/default-settings.json). Save it as `config/frontierunbound.json` and edit the fields for your next world. Use `/frontier admin validate` to check the proposed file. At activation, the server saves a copy with that world's progression.
 
-In the alpha.61 source build, `prestige.enabled` controls access to World Explorer and defaults to `true`. Set `prestige.worldExplorerXp` to the required personal FXP after the final stage, which defaults to `2500`. Prestige uses this threshold directly. [Frontier Prestige](Prestige#configure-a-world)
+In the alpha.62 source build, `prestige.enabled` controls access to Prestige and defaults to `true`. The cumulative personal FXP thresholds after the final stage are `prestige.worldExplorerXp` (default `2500`) and `prestige.territoryMasterXp` (default `7500`). [Frontier Prestige](Prestige#configure-a-world)
 
 Set `difficultyLock` to `UNLOCKED` for administrator changes, `SOFT` to require the command's `confirm` argument, or `PERMANENT` to prevent in-game difficulty changes. Review a permanent lock before activation. Preset-specific advancement mastery requires the same named Frontier difficulty from activation through first completion. Confirming a difficulty change before then removes mastery eligibility. Eligible permanent-lock saves from earlier versions can earn mastery through their saved lock. [Difficulty mastery](Advancements#difficulty-mastery)
 
