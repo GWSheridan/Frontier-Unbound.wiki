@@ -4,7 +4,7 @@ In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unb
 
 Alpha.43 contains **200 Frontier gameplay advancements**, including the personal goals and shared milestones described in this guide.
 
-The alpha.64 source build includes four Prestige advancements through **Realm Conqueror**. Each is granted when you claim its rank at a Frontier Nexus or with the Prestige command. [Frontier Prestige](Prestige)
+The alpha.65 source build includes five Prestige advancements through **World Architect**. Each is granted when you claim its rank at a Frontier Nexus or with the Prestige command. [Frontier Prestige](Prestige)
 
 ![The Frontier Unbound tab shows the personal Building goals](images/advancements-frontier-tab.png)
 
