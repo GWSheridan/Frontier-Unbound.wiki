@@ -8,6 +8,8 @@ From alpha.76, Jade shows the tier, world stage, and spendable FXP when you look
 
 From alpha.77, Roughly Enough Items shows crafting recipes and the same Nexus guides on Fabric and NeoForge. [REI integration](REI-integration)
 
+From alpha.78, EMI Port Forward shows Nexus crafting recipes and guide pages on Fabric, Forge, and NeoForge. [EMI Port Forward integration](EMI-Port-Forward-integration)
+
 Every Nexus tier has a **Prestige** panel. Use it to track and claim all seven personal ranks after completing the world's campaign, through Eternal Pioneer in the alpha.67 source build. [Frontier Prestige](Prestige)
 
 ![The Ancient Nexus with its amber face sits beside an Enchanted Nexus in the Overworld](images/nexus-ancient-block.png)
