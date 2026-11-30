@@ -18,6 +18,7 @@
 - [Campaign datapacks](Campaign-datapacks)
 - [Nexus upgrade datapacks](Nexus-upgrade-datapacks)
 - [World challenge datapacks](World-challenge-datapacks)
+- [Dimension rule datapacks](Dimension-rule-datapacks)
 - [Directional expansion](Directional-expansion)
 - [Chunk Unlocks](Chunk-Unlocks)
 - [Dimension progression](Dimension-progression)

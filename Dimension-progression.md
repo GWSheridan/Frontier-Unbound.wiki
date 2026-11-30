@@ -2,6 +2,8 @@
 
 Turn **Dimension progression** on during **Casual Player** setup or set `"dimensions": {"enabled": true}` in a preset before activation. Existing saves retain their activation settings. Choose **M → Dimensions** to inspect another dimension before travelling.
 
+From alpha.72, datapacks can supply individual dimension rules at activation. [Dimension rule datapacks](Dimension-rule-datapacks)
+
 ![The Dimensions screen shows the locked Nether and its 120 Overworld FXP requirement](images/dimensions-locked.png)
 
 ## Travel and expand
