@@ -17,15 +17,17 @@ Frontier difficulty controls FXP thresholds independently of Minecraft's combat 
 
 When creating a singleplayer world, choose Casual Player to set difficulty in the game or Modpack Developer to import and export presets. [World setup guide](World-setup)
 
+From alpha.74, enabled datapacks can add named difficulties to the selector. Frontier saves those definitions with the world at activation. [Difficulty preset datapacks](Difficulty-preset-datapacks)
+
 Start with the complete [bundled preset](https://github.com/GWSheridan/Frontier-Unbound/blob/main/common/src/main/resources/data/frontierunbound/default-settings.json). Save it as `config/frontierunbound.json` and edit the fields for your next world. Use `/frontier admin validate` to check the proposed file. At activation, the server saves a copy with that world's progression.
 
 The alpha.69 source build lets a datapack supply the milestone list saved at activation. The preset's difficulty, territory limits, expansion mode, and other settings still apply. [Campaign datapacks](Campaign-datapacks)
 
 In the alpha.67 source build, `prestige.enabled` controls access to Prestige and defaults to `true`. The new `prestige.eternalPioneerXp` setting defaults to `100000` cumulative personal FXP after the final stage. The Prestige guide lists the settings and defaults for all seven ranks. [Frontier Prestige](Prestige#configure-a-world)
 
-Set `difficultyLock` to `UNLOCKED` for administrator changes, `SOFT` to require the command's `confirm` argument, or `PERMANENT` to prevent in-game difficulty changes. Review a permanent lock before activation. Preset-specific advancement mastery requires the same named Frontier difficulty from activation through first completion. Confirming a difficulty change before then removes mastery eligibility. Eligible permanent-lock saves from earlier versions can earn mastery through their saved lock. [Difficulty mastery](Advancements#difficulty-mastery)
+Set `difficultyLock` to `UNLOCKED` for administrator changes, `SOFT` to require the command's `confirm` argument, or `PERMANENT` to prevent in-game difficulty changes. Review a permanent lock before activation. Preset-specific advancement mastery requires the same built-in Frontier difficulty from activation through first completion. Confirming a difficulty change before then removes mastery eligibility. Eligible permanent-lock saves from earlier versions can earn mastery through their saved lock. [Difficulty mastery](Advancements#difficulty-mastery)
 
-Choose **Custom** with a **Permanent** lock and reach the final Frontier stage at your configured multiplier to earn the shared **A World of Your Own** advancement.
+Choose **Custom** or a datapack difficulty with a **Permanent** lock and reach the final Frontier stage to earn the shared **A World of Your Own** advancement.
 
 Set `expansionMode` to `CLASSIC`, `DIRECTIONAL`, or `CHUNK` before creating or activating a world. Older presets default to Classic. Classic uses `animationTicks` for automatic growth. Directional applies each confirmed extension immediately and uses `maximumWidth` to cap the total growth across both axes. Chunk Unlocks uses a one-column start and the settings below. Each active world's mode and rules are saved with its progression. [Directional expansion](Directional-expansion)
 

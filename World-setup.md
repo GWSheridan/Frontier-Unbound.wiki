@@ -4,6 +4,8 @@ In singleplayer, choose **Create New World** and set the Minecraft options you w
 
 From alpha.69, enable a campaign under **More → Data Packs** before opening Frontier setup. The review shows the enabled datapack's final FXP milestone. [Campaign datapacks](Campaign-datapacks)
 
+From alpha.74, you can enable a difficulty pack in the same menu. Its named difficulties appear in the Casual Player selector. [Difficulty preset datapacks](Difficulty-preset-datapacks)
+
 ![The Frontier Unbound setup screen offers Casual Player and Modpack Developer](images/setup-chooser.png)
 
 ## Casual Player

@@ -20,6 +20,7 @@
 - [World challenge datapacks](World-challenge-datapacks)
 - [Dimension rule datapacks](Dimension-rule-datapacks)
 - [Advancement reward datapacks](Advancement-reward-datapacks)
+- [Difficulty preset datapacks](Difficulty-preset-datapacks)
 - [Directional expansion](Directional-expansion)
 - [Chunk Unlocks](Chunk-Unlocks)
 - [Dimension progression](Dimension-progression)
