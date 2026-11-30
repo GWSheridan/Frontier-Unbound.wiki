@@ -46,6 +46,8 @@ From alpha.68, datapacks can override base mining FXP for specific block IDs. Th
 
 Use `worldChallenges` to set shared challenge targets and one-time FXP rewards before activating a world. [Challenge IDs and preset example](World-Challenges#configure-a-world-preset)
 
+From alpha.71, datapacks can add shared goals alongside those preset rules for the bundled challenges. [World challenge datapacks](World-challenge-datapacks)
+
 ## Advancement rewards
 
 Use **Advancement Rewards…** in Modpack Developer setup to edit this section in-game, or set `advancementRewards` in a world preset before activation. [Editor walkthrough](Advancements#edit-advancement-rewards-in-game) Use the full namespaced ID of each advancement. This example keeps the bundled Compass in Stone payout and adds a shared payout for Stone Age.

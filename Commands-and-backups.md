@@ -23,7 +23,7 @@
 | `/frontier competitive enable <players\|teams> confirm` or `disable` | Lets the world owner or administrator select a race format or return to Cooperative mode. [Start a territory race](Competitive-Progression#start-a-territory-race) |
 | `/frontier admin activate` | Explains activation for an existing world. |
 | `/frontier admin activate confirm` | Activates Frontier after checking the starting column and online player positions. |
-| `/frontier admin validate` | Validates the settings file and enabled campaign and upgrade datapacks for future activations. [Campaign datapacks](Campaign-datapacks#activate-and-validate) [Nexus upgrade datapacks](Nexus-upgrade-datapacks#validate-and-save) |
+| `/frontier admin validate` | Validates the settings file and enabled campaign, upgrade, and challenge datapacks for future activations. [Campaign datapacks](Campaign-datapacks#activate-and-validate) [Nexus upgrade datapacks](Nexus-upgrade-datapacks#validate-and-save) [World challenge datapacks](World-challenge-datapacks#validate-and-save) |
 | `/frontier admin rewards` | Shows the active datapack block reward count and details of a rejected reload in alpha.68. [Block reward datapacks](Block-reward-datapacks#check-a-reload) |
 | `/frontier admin export` | Exports the active settings snapshot into the world directory. |
 | `/frontier admin backup` | Creates a timestamped progression backup. |

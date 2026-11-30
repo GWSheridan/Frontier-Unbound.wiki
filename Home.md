@@ -12,7 +12,7 @@ Craft a Frontier Nexus to open the World Dashboard, Territory Map, and World Upg
 
 The Frontier Unbound compass tab in Minecraft’s Advancements screen tracks world milestones, personal crafting goals, and mastery of all seven named Frontier difficulty presets. Crafting your first Basic Nexus through Compass in Stone grants 20 FXP with the bundled rewards. Modpack creators can edit these rewards in-game during world setup. The survival branches track personal goals for mining, farming, combat, building, and exploration. The Nexus and Dimensions branches track personal crafting, safe arrivals, and Frontier Return trips. [Survival advancements](Advancements#survival-advancements) [Frontier advancements](Advancements)
 
-Open **World Challenges** from the Frontier Dashboard to see all 50 shared goals. Page ten includes attached-stem harvests, signal fires, skeleton arrow kills, piglin brute hunts, and elytra glides over the End void. [World challenges](World-Challenges#tenth-batch)
+Open **World Challenges** from the Frontier Dashboard to see the 50 bundled goals. Page ten includes attached-stem harvests, signal fires, skeleton arrow kills, piglin brute hunts, and elytra glides over the End void. [World challenges](World-Challenges#tenth-batch)
 
 **The Frontier Siege** is an opt-in wave defense event with a shared FXP reward and base damage off by default. [Siege guide](Frontier-Siege)
 
@@ -35,6 +35,8 @@ The alpha.68 source build lets datapacks set mining FXP for vanilla and modded b
 The alpha.69 source build lets datapacks define the stages and expansion milestones for new Frontier campaigns. [Campaign datapacks](Campaign-datapacks)
 
 The alpha.70 source build lets datapacks add Nexus upgrades such as Quarry Charter. [Nexus upgrade datapacks](Nexus-upgrade-datapacks)
+
+The alpha.71 source build lets datapacks add shared mining and combat goals. [World challenge datapacks](World-challenge-datapacks)
 
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.
 

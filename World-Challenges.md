@@ -4,6 +4,8 @@ Press **M** to open the Frontier Dashboard, then choose **World Challenges**. Us
 
 Every Survival or Adventure player adds to the same counters. Each action must take place in the challenge's dimension and within its applicable Frontier territory. Each goal automatically adds its bonus to the world's earned and spendable Overworld FXP once. Ordinary activity FXP still counts toward the player's personal contribution.
 
+The alpha.71 source build lets datapacks add goals after the bundled challenges. [World challenge datapacks](World-challenge-datapacks)
+
 ## First batch
 
 | Challenge | Default goal | World bonus |
