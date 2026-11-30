@@ -2,6 +2,8 @@
 
 In singleplayer, choose **Create New World** and set the Minecraft options you want, such as the name and seed. Choose **Create New World** again to open Frontier Unbound setup. You can go back to change the Minecraft options before creating the world.
 
+From alpha.69, enable a campaign under **More → Data Packs** before opening Frontier setup. The review shows the enabled datapack's final FXP milestone. [Campaign datapacks](Campaign-datapacks)
+
 ![The Frontier Unbound setup screen offers Casual Player and Modpack Developer](images/setup-chooser.png)
 
 ## Casual Player

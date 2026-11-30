@@ -6,6 +6,8 @@ For a fresh world, put any [server settings](Difficulty-and-configuration) in `c
 
 An existing world stays inactive until an administrator confirms activation. Test activation on a copy, since a narrow starting border can block access to players' bases. Choose a suitable `startingWidth` for Classic or Directional. Chunk Unlocks begins in a single column. Have online players gather within the starting territory before running `/frontier admin activate confirm`.
 
+To use custom stages in alpha.69, enable a campaign datapack before activation. `/frontier admin validate` checks the selected campaign. Active worlds retain their saved stages after a reload. [Campaign datapacks](Campaign-datapacks#activate-and-validate)
+
 Frontier XP is cooperative. Everyone contributes to the same world milestone, and `/frontier leaderboard` shows individual contributions. Frontier territory applies in the Overworld. Directional and Chunk Unlocks require a compatible Frontier Unbound client on every connection. [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks)
 
 Players can browse World Upgrades through any Nexus tier. Administrators can buy each upgrade once for the shared world. The bundled Protection and Dimensions upgrades require an Enchanted Nexus in-game. Nether Wayfinding also requires a managed Nether. Fortune and Automation require an Ancient Nexus in-game. Foundry Charter credits the shared world ledger from eligible furnace completions, and all players and furnaces share the same allowance. Configure definitions, prices, and prerequisites in the preset before activation. [Frontier Nexus](Frontier-Nexus) · [Configure the upgrade tree](Difficulty-and-configuration#world-upgrade-tree)
