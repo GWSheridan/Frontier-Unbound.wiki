@@ -6,6 +6,8 @@ In alpha.54, notifications reserve space beneath active boss bars. The Frontier 
 
 In alpha.55, the Frontier Guardian changes its boss bar from blue to purple halfway through the fight. The first victory displays a shared FXP notice. [Guardian guide](Frontier-Guardian)
 
+In the alpha.60 source build, claiming a Hybrid perk shows its name in the Frontier notification overlay. [Hybrid rewards](Hybrid-Progression#earn-and-claim-personal-rewards)
+
 The optional progress HUD has separate settings for an always-visible readout during play. [Dashboard and HUD](Dashboard)
 
 ![The default top-left overlay says Territory expanded and shows a 5 by 5 border](images/notification-overlay.png)

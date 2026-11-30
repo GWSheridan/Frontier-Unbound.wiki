@@ -16,4 +16,6 @@ Alpha.58 adds opt-in Individual Progression. The server saves each player's FXP 
 
 Alpha.59 adds player and team races. Use matching client and server builds. The world progression file retains each race format's scores across mode switches and restarts. [Competitive Progression](Competitive-Progression)
 
+The alpha.60 source build adds opt-in Hybrid Progression. Back up the world progression file to preserve personal Hybrid FXP and claimed perks along with shared world progress. [Hybrid Progression](Hybrid-Progression)
+
 Set `dimensions.enabled` to `true` in the activation preset to manage configured dimensions. Players need matching client and server builds for those worlds. [Dimension progression](Dimension-progression)

@@ -16,6 +16,9 @@
 | `/frontier individual status` | Shows your personal FXP, reach, and next expansion when Individual Progression is enabled. [Individual Progression](Individual-Progression) |
 | `/frontier individual enable confirm` or `disable` | Lets the world owner or administrator enable Individual Progression or return to Cooperative mode. [Enable Individual Progression](Individual-Progression#enable-individual-progression) |
 | `/frontier competitive status` or `leaderboard` | Shows your race progress or the top ten by unlocked territory. [Competitive Progression](Competitive-Progression) |
+| `/frontier hybrid status` | Shows your contribution, Hybrid FXP, and reward status in the alpha.60 source build. [Hybrid Progression](Hybrid-Progression) |
+| `/frontier hybrid claim <reward>` | Claims a personal perk once your Hybrid FXP reaches its threshold. [Reward IDs](Hybrid-Progression#earn-and-claim-personal-rewards) |
+| `/frontier hybrid enable confirm` or `disable` | Lets the world owner or administrator switch between Hybrid and Cooperative progression. [Enable Hybrid Progression](Hybrid-Progression#enable-hybrid-progression) |
 | `/frontier competitive enable <players\|teams> confirm` or `disable` | Lets the world owner or administrator select a race format or return to Cooperative mode. [Start a territory race](Competitive-Progression#start-a-territory-race) |
 | `/frontier admin activate` | Explains activation for an existing world. |
 | `/frontier admin activate confirm` | Activates Frontier after checking the starting column and online player positions. |

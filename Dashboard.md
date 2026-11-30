@@ -20,6 +20,8 @@ Enabling Individual Progression adds a **Personal** button to the Dashboard. Use
 
 Enabling Competitive Progression adds a **Race** button. It shows your rank, unlocked Overworld area, race FXP, and standings for the active format. [Competitive Progression](Competitive-Progression)
 
+In the alpha.60 source build, enabling Hybrid adds a **Hybrid** button for shared world FXP, lifetime contributions, and personal perk claims. [Hybrid Progression](Hybrid-Progression)
+
 The dashboard uses progression sent by the world you're playing in. On a dedicated server, both the client and server need a compatible Frontier Unbound build. An existing world needs to activate Frontier progression before the dashboard shows stats.
 
 ## Optional progress HUD

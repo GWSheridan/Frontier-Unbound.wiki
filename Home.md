@@ -24,6 +24,8 @@ Open **World Challenges** from the Frontier Dashboard to see all 50 shared goals
 
 **Competitive Progression** is an opt-in mode introduced in alpha.59. Players or teams race to unlock the most Overworld territory. [Competitive Progression guide](Competitive-Progression) · [Download 0.1.0-alpha.59](https://github.com/GWSheridan/Frontier-Unbound/releases/tag/v0.1.0-alpha.59)
 
+**Hybrid Progression** is available in the alpha.60 source build. Players share one world border, track their contributions, and earn personal perks. [Hybrid Progression guide](Hybrid-Progression)
+
 Companion mods can register equipment bindings, Nexus upgrades, abilities, and surface behaviours through Developer API v1. [Developer API](Developer-API)
 
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.

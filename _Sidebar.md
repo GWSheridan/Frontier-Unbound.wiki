@@ -11,6 +11,7 @@
 - [Frontier Teams](Frontier-Teams)
 - [Individual Progression](Individual-Progression)
 - [Competitive Progression](Competitive-Progression)
+- [Hybrid Progression](Hybrid-Progression)
 - [Developer API](Developer-API)
 - [Directional expansion](Directional-expansion)
 - [Chunk Unlocks](Chunk-Unlocks)
