@@ -44,6 +44,8 @@ The alpha.73 source build lets datapacks award one-time FXP for native advanceme
 
 The alpha.74 source build adds named datapack difficulties, including the Trailblazer example. [Difficulty preset datapacks](Difficulty-preset-datapacks)
 
+The alpha.75 source build adds optional Just Enough Items guide pages for all five Nexus tiers on Fabric and NeoForge. [JEI integration](JEI-integration)
+
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.
 
 [Installation](Installation) · [World setup](World-setup) · [Getting started with in-game screenshots](Getting-started) · [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks) · [Dashboard and HUD](Dashboard) · [Frontier notifications](Notifications) · [Server configuration](Difficulty-and-configuration)

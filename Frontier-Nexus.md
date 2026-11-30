@@ -2,6 +2,8 @@
 
 The Frontier Nexus is a craftable block that opens the World Dashboard, Territory Map, and World Upgrade Tree. **0.1.0-alpha.13** adds the Ancient tier and the first Fortune and Automation upgrades. All tiers use the same world progression. The Territory Map is available in Directional and Chunk Unlocks worlds.
 
+From alpha.75, Just Enough Items can show each tier's recipe and Information page on Fabric and NeoForge. [JEI integration](JEI-integration)
+
 Every Nexus tier has a **Prestige** panel. Use it to track and claim all seven personal ranks after completing the world's campaign, through Eternal Pioneer in the alpha.67 source build. [Frontier Prestige](Prestige)
 
 ![The Ancient Nexus with its amber face sits beside an Enchanted Nexus in the Overworld](images/nexus-ancient-block.png)

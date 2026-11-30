@@ -25,6 +25,7 @@
 - [Chunk Unlocks](Chunk-Unlocks)
 - [Dimension progression](Dimension-progression)
 - [Frontier Nexus and World Upgrades](Frontier-Nexus)
+- [JEI integration](JEI-integration)
 - [Frontier Dashboard and HUD](Dashboard)
 - [Frontier notifications](Notifications)
 - [Dedicated servers](Dedicated-servers)
