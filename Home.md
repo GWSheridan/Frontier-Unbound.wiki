@@ -26,7 +26,7 @@ Open **World Challenges** from the Frontier Dashboard to see all 50 shared goals
 
 **Hybrid Progression** is available in the alpha.60 source build. Players share one world border, track their contributions, and earn personal perks. [Hybrid Progression guide](Hybrid-Progression)
 
-**Frontier Prestige** continues with Frontier Champion in the alpha.63 source build. Earn the third personal rank after reaching the world's final stage and claiming Territory Master. [Prestige guide](Prestige)
+**Frontier Prestige** continues with Realm Conqueror in the alpha.64 source build. Earn the fourth personal rank after reaching the world's final stage and claiming Frontier Champion. [Prestige guide](Prestige)
 
 Companion mods can register equipment bindings, Nexus upgrades, abilities, and surface behaviours through Developer API v1. [Developer API](Developer-API)
 

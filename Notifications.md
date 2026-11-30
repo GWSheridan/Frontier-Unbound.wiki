@@ -8,7 +8,7 @@ In alpha.55, the Frontier Guardian changes its boss bar from blue to purple half
 
 In the alpha.60 source build, claiming a Hybrid perk shows its name in the Frontier notification overlay. [Hybrid rewards](Hybrid-Progression#earn-and-claim-personal-rewards)
 
-In the alpha.63 source build, the overlay shows **Prestige rank earned** and the rank name after a World Explorer, Territory Master, or Frontier Champion claim. [Frontier Prestige](Prestige)
+The overlay shows **Prestige rank earned** and the name after every successful Prestige claim, including Realm Conqueror in the alpha.64 source build. [Frontier Prestige](Prestige)
 
 The optional progress HUD has separate settings for an always-visible readout during play. [Dashboard and HUD](Dashboard)
 
