@@ -12,6 +12,7 @@
 - [Individual Progression](Individual-Progression)
 - [Competitive Progression](Competitive-Progression)
 - [Hybrid Progression](Hybrid-Progression)
+- [Frontier Prestige](Prestige)
 - [Developer API](Developer-API)
 - [Directional expansion](Directional-expansion)
 - [Chunk Unlocks](Chunk-Unlocks)

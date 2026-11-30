@@ -2,6 +2,8 @@
 
 The Frontier Nexus is a craftable block that opens the World Dashboard, Territory Map, and World Upgrade Tree. **0.1.0-alpha.13** adds the Ancient tier and the first Fortune and Automation upgrades. All tiers use the same world progression. The Territory Map is available in Directional and Chunk Unlocks worlds.
 
+The alpha.61 source build adds **Prestige** to every Nexus tier. Use it to track and claim World Explorer after completing the world's campaign. [Frontier Prestige](Prestige)
+
 ![The Ancient Nexus with its amber face sits beside an Enchanted Nexus in the Overworld](images/nexus-ancient-block.png)
 
 Crafting each available Nexus tier earns a personal advancement. Take the crafted Nexus from the result slot to record it in your Frontier tab. Open the menus of all five placed tiers in Survival or Adventure to earn **Nexus Network**. A Nexus placed by another player counts when you open it. [Nexus advancement requirements](Advancements#nexus-and-world-upgrades)
@@ -70,7 +72,7 @@ Combine an **Advanced Frontier Nexus**, **3 crying obsidian**, **2 amethyst shar
 
 The recipe appears in the recipe book when you obtain an Advanced Nexus. All Nexus tiers are under **Functional Blocks** in Creative. Place a Nexus inside unlocked territory and press your normal **Use Item/Place Block** control to open it. Use a pickaxe to recover it when moving it.
 
-![The Enchanted Nexus menu shows the world stage, spendable FXP, and shortcuts to the dashboard, map, and upgrades](images/nexus-enchanted-menu.png)
+![The alpha.12 Enchanted Nexus menu shows the world stage, spendable FXP, and shortcuts to the dashboard, map, and upgrades](images/nexus-enchanted-menu.png)
 
 ## Craft and use the Ancient Nexus
 
@@ -84,7 +86,7 @@ Combine an **Enchanted Frontier Nexus**, **3 mossy stone bricks**, **2 copper in
 
 The recipe appears in the recipe book when you obtain an Enchanted Nexus. Place the Ancient Nexus inside unlocked territory and use it to open **World Upgrades**.
 
-![The Ancient Nexus menu shows the shared spendable balance and the World Upgrades button](images/nexus-ancient-menu.png)
+![The alpha.13 Ancient Nexus menu shows the shared spendable balance and the World Upgrades button](images/nexus-ancient-menu.png)
 
 ## Buy world upgrades
 

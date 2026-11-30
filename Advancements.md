@@ -4,6 +4,8 @@ In Minecraft, open **Pause Menu → Advancements** and select the **Frontier Unb
 
 Alpha.43 contains **200 Frontier gameplay advancements**, including the personal goals and shared milestones described in this guide.
 
+In the alpha.61 source build, claiming the first Prestige rank grants the **World Explorer** advancement. [Frontier Prestige](Prestige)
+
 ![The Frontier Unbound tab shows the personal Building goals](images/advancements-frontier-tab.png)
 
 ## Territory and dimensions

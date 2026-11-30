@@ -26,6 +26,8 @@ Open **World Challenges** from the Frontier Dashboard to see all 50 shared goals
 
 **Hybrid Progression** is available in the alpha.60 source build. Players share one world border, track their contributions, and earn personal perks. [Hybrid Progression guide](Hybrid-Progression)
 
+**Frontier Prestige** begins with World Explorer in the alpha.61 source build. Earn your first personal rank after the world's final stage. [Prestige guide](Prestige)
+
 Companion mods can register equipment bindings, Nexus upgrades, abilities, and surface behaviours through Developer API v1. [Developer API](Developer-API)
 
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.
