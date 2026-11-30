@@ -8,7 +8,7 @@ In alpha.55, the Frontier Guardian changes its boss bar from blue to purple half
 
 In the alpha.60 source build, claiming a Hybrid perk shows its name in the Frontier notification overlay. [Hybrid rewards](Hybrid-Progression#earn-and-claim-personal-rewards)
 
-The overlay shows **Prestige rank earned** and the name after every successful Prestige claim, including Ascendant in the alpha.66 source build. [Frontier Prestige](Prestige)
+The overlay shows **Prestige rank earned** and the name after every successful Prestige claim, including Eternal Pioneer in the alpha.67 source build. [Frontier Prestige](Prestige)
 
 The optional progress HUD has separate settings for an always-visible readout during play. [Dashboard and HUD](Dashboard)
 
