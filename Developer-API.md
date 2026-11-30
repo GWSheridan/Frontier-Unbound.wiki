@@ -63,3 +63,5 @@ Callbacks run on the Minecraft server thread. Frontier samples passive abilities
 These registration and activation methods are the Java integration points for a future KubeJS adapter. Alpha.50 ships the Java API. A future adapter can map startup scripts to registrations and server events to `tryActivateAbility`.
 
 The alpha.68 source build also lets pack authors assign mining FXP to registered block IDs through a datapack. [Block reward datapacks](Block-reward-datapacks)
+
+The alpha.70 source build lets datapacks add Nexus upgrades that use Frontier's built-in effects. Java ability registrations retain their own upgrade IDs. [Nexus upgrade datapacks](Nexus-upgrade-datapacks)

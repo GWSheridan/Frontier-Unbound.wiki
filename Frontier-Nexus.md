@@ -90,6 +90,8 @@ The recipe appears in the recipe book when you obtain an Enchanted Nexus. Place 
 
 ## Buy world upgrades
 
+The alpha.70 source build lets pack authors add upgrade definitions to the tree before activating Frontier. [Nexus upgrade datapacks](Nexus-upgrade-datapacks)
+
 1. Use a Nexus and choose **World Upgrades**.
 2. Select **Branch** to browse Expansion, Mining, Agriculture, Combat, Exploration, Protection, Dimensions, Fortune, and Automation. Choose an upgrade to see its effect, required tier, prerequisites, and price.
 3. Choose **Review purchase**, then **Confirm purchase**. The singleplayer world owner or a server administrator can confirm. Other players can browse.

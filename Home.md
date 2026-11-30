@@ -34,6 +34,8 @@ The alpha.68 source build lets datapacks set mining FXP for vanilla and modded b
 
 The alpha.69 source build lets datapacks define the stages and expansion milestones for new Frontier campaigns. [Campaign datapacks](Campaign-datapacks)
 
+The alpha.70 source build lets datapacks add Nexus upgrades such as Quarry Charter. [Nexus upgrade datapacks](Nexus-upgrade-datapacks)
+
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.
 
 [Installation](Installation) · [World setup](World-setup) · [Getting started with in-game screenshots](Getting-started) · [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks) · [Dashboard and HUD](Dashboard) · [Frontier notifications](Notifications) · [Server configuration](Difficulty-and-configuration)

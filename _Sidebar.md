@@ -16,6 +16,7 @@
 - [Developer API](Developer-API)
 - [Block reward datapacks](Block-reward-datapacks)
 - [Campaign datapacks](Campaign-datapacks)
+- [Nexus upgrade datapacks](Nexus-upgrade-datapacks)
 - [Directional expansion](Directional-expansion)
 - [Chunk Unlocks](Chunk-Unlocks)
 - [Dimension progression](Dimension-progression)

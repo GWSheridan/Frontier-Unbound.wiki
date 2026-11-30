@@ -70,6 +70,8 @@ Configured payouts save the claim and the Overworld FXP together. A previous per
 
 ## World upgrade tree
 
+From alpha.70, datapacks can add named upgrades to the settings catalogue at activation. [Nexus upgrade datapacks](Nexus-upgrade-datapacks)
+
 Set `upgrades` to a list of node definitions in a world preset. The list replaces the bundled catalogue. An empty list disables world upgrades. Leave the field absent to use the twelve bundled upgrades in 0.1.0-alpha.13. Export an active default world with `/frontier admin export` for a full example.
 
 ```json
