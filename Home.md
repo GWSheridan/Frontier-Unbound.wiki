@@ -40,6 +40,8 @@ The alpha.71 source build lets datapacks add shared mining and combat goals. [Wo
 
 The alpha.72 source build lets datapacks set entry gates and progression for registered dimensions. [Dimension rule datapacks](Dimension-rule-datapacks)
 
+The alpha.73 source build lets datapacks award one-time FXP for native advancements. [Advancement reward datapacks](Advancement-reward-datapacks)
+
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.
 
 [Installation](Installation) · [World setup](World-setup) · [Getting started with in-game screenshots](Getting-started) · [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks) · [Dashboard and HUD](Dashboard) · [Frontier notifications](Notifications) · [Server configuration](Difficulty-and-configuration)

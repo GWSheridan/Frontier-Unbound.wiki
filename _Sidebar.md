@@ -19,6 +19,7 @@
 - [Nexus upgrade datapacks](Nexus-upgrade-datapacks)
 - [World challenge datapacks](World-challenge-datapacks)
 - [Dimension rule datapacks](Dimension-rule-datapacks)
+- [Advancement reward datapacks](Advancement-reward-datapacks)
 - [Directional expansion](Directional-expansion)
 - [Chunk Unlocks](Chunk-Unlocks)
 - [Dimension progression](Dimension-progression)

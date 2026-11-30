@@ -584,6 +584,8 @@ The payout appears in the Frontier overlay. Move, scale, or hide it under **Opti
 
 A preset can configure exact rewards for eligible vanilla or modded advancements. Use **PLAYER** for a separate claim per player or **WORLD** for one claim across the whole world. Both add to the shared Overworld balance. A WORLD reward leaves individual contribution totals unchanged. [Configure advancement FXP](Difficulty-and-configuration#advancement-rewards)
 
+From alpha.73, a datapack can supply exact rewards with its native advancement criteria. The editor marks pack-controlled entries as **Datapack** and shows their settings. [Advancement reward datapacks](Advancement-reward-datapacks)
+
 Configured rewards apply to new completions by survival or adventure players. Existing completion records stay visible in the tab. Saved claims prevent a repeat payout after revocation, re-granting, or restarting the server. Frontier stage, territory, upgrade, and mastery goals award recognition in the tab and stay outside the FXP rule set. Eligible vanilla completions without an exact rule still use the world’s regular advancement reward rules.
 
 ## Edit advancement rewards in-game

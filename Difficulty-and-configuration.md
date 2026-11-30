@@ -68,6 +68,8 @@ Use **Advancement Rewards…** in Modpack Developer setup to edit this section i
 
 Up to 512 exact IDs are supported. An explicit map replaces the bundled exact rules. Use an empty object to remove the exact rules, or omit the field to use the bundled **20 FXP PLAYER** rule for Compass in Stone. Exact rules take priority over the legacy `ADVANCEMENT` rules in `rewards`, including each dimension’s overrides. Remaining eligible advancements follow the existing dimension-aware reward rules.
 
+From alpha.73, advancement reward datapacks replace preset rules for their own IDs at activation. The 512-rule limit applies to the combined settings. [Advancement reward datapacks](Advancement-reward-datapacks)
+
 Eligible advancements have a visible display. In the `frontierunbound` namespace, Personal mining, farming, combat, building, exploration, Nexus crafting, and managed dimension travel goals accept exact rules. [Frontier advancement requirements](Advancements) Frontier automatically grants the shared milestones, so keeping them outside the FXP rules prevents rewards from feeding back into world stages.
 
 Configured payouts save the claim and the Overworld FXP together. A previous per-player claim for the same advancement also prevents a new WORLD payout. [Earning and viewing advancement FXP](Advancements#frontier-xp-rewards)
