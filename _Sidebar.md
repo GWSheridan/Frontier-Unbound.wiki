@@ -27,6 +27,7 @@
 - [Frontier Nexus and World Upgrades](Frontier-Nexus)
 - [JEI integration](JEI-integration)
 - [Jade integration](Jade-integration)
+- [REI integration](REI-integration)
 - [Frontier Dashboard and HUD](Dashboard)
 - [Frontier notifications](Notifications)
 - [Dedicated servers](Dedicated-servers)

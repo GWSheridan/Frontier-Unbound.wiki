@@ -6,6 +6,8 @@ From alpha.75, Just Enough Items can show each tier's recipe and Information pag
 
 From alpha.76, Jade shows the tier, world stage, and spendable FXP when you look at a placed Nexus on Fabric or NeoForge. [Jade integration](Jade-integration)
 
+From alpha.77, Roughly Enough Items shows crafting recipes and the same Nexus guides on Fabric and NeoForge. [REI integration](REI-integration)
+
 Every Nexus tier has a **Prestige** panel. Use it to track and claim all seven personal ranks after completing the world's campaign, through Eternal Pioneer in the alpha.67 source build. [Frontier Prestige](Prestige)
 
 ![The Ancient Nexus with its amber face sits beside an Enchanted Nexus in the Overworld](images/nexus-ancient-block.png)
