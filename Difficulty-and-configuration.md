@@ -44,7 +44,11 @@ Set `dimensions.enabled` to `true` before activating a world to enable dimension
 
 The alpha.72 source build also accepts individual dimension rules from datapacks. The preset still controls whether Dimension progression is enabled. [Dimension rule datapacks](Dimension-rule-datapacks)
 
+## FXP reward rules
+
 Reward rules are read in order. Use an exact registry ID, a `#namespace:tag` for a tagged registry, `namespace:*` for every eligible entry in one mod, or `*` to match all eligible entries. Set `dimension` when a rule applies only in a specific dimension. The first matching rule supplies the reward, including a reward of zero.
+
+From the alpha.82 source build, use **FXP Rule Editor** in Modpack Developer setup to edit the main `rewards` list and export the resulting preset. [Edit FXP rules](World-setup#edit-fxp-rules)
 
 From alpha.68, datapacks can override base mining FXP for specific block IDs. These rules take priority for their blocks and can be updated with Minecraft's `/reload`. [Block reward datapacks](Block-reward-datapacks)
 

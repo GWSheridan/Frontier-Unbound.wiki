@@ -36,7 +36,7 @@ Choose **Advancement Rewards…** to search loaded advancement names or IDs and 
 
 Choose **Export Preset** to save the displayed world configuration under `config/frontierunbound-presets`. Choose **Review** to use it in the new world. The game stores the chosen settings with that world.
 
-If the installed `config/frontierunbound.json` uses Soft or Permanent lock, the pack controls difficulty, progression, expansion mode, and advancement rewards. The Casual Player controls and imported presets can still set the starting width within the installed maximum and turn the starter kit on or off.
+If the installed `config/frontierunbound.json` uses Soft or Permanent lock, the pack controls difficulty, progression, expansion mode, FXP rules, and advancement rewards. The Casual Player controls and imported presets can still set the starting width within the installed maximum and turn the starter kit on or off.
 
 ### Preview progression
 
@@ -63,5 +63,19 @@ Choose a category and search by name or namespaced ID. Sort by **ID** or **Name*
 ![Registry Browser finds Frontier Nexus blocks by name and copies the Advanced Nexus ID](images/registry-browser-blocks.png)
 
 ![Registry Browser shows block and item tags supplied by an enabled example datapack](images/registry-browser-tags.png)
+
+### Edit FXP rules
+
+In the [alpha.82 source build](https://github.com/GWSheridan/Frontier-Unbound/tree/33bb9d909125c3058d40190814a95db9241ba772), open **Modpack Developer → FXP Rule Editor**. The list shows rules in priority order. Search by activity, selector, or dimension to find a rule.
+
+1. Select a rule to edit or choose **Add Rule**. Enter an activity, selector, and FXP amount. Leave **Dimension** blank to match any dimension. **Browse IDs** opens Registry Browser, where you can copy an ID and return to the form.
+2. Set **Priority position** to place the rule in the full list. Position 1 runs first. A matching rule with 0 FXP excludes the entry from later rules.
+3. Choose **Save Rule**, then **Apply to Preset**. Back in Modpack Developer setup, choose **Export Preset** to share the JSON or **Review** to use it when creating the world.
+
+The editor changes the preset’s main `rewards` list. Dimension-specific override lists and datapack rules keep their existing priority. [Reward selectors and overrides](Difficulty-and-configuration#fxp-reward-rules)
+
+![The FXP Rule Editor sets a priority-one stone mining rule to award 7 FXP in the Overworld](images/fxp-rule-dimension.png)
+
+![The ordered FXP rule list shows the stone override followed by a rule for the Basic Nexus](images/fxp-rule-order.png)
 
 For configuration on dedicated servers, follow the server guide. [Dedicated servers](Dedicated-servers)
