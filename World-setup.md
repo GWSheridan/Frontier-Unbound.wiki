@@ -106,4 +106,18 @@ Enabled datapacks supply read-only entries marked **Datapack**. Installed Soft a
 
 ![With Pathfinder selected, the Difficulty Editor shows a 5 FXP first milestone and marks Trailblazer as a datapack preset](images/difficulty-editor-selection.png)
 
+### Edit border rules
+
+In the [alpha.85 source build](https://github.com/GWSheridan/Frontier-Unbound/tree/66fc1056702740bbef65129b549b08236a46ea77), open **Modpack Developer → Border Editor** and choose the Overworld expansion mode.
+
+- **Classic** supports a starting width, a maximum width, and an animation duration from 0 to 1,200 ticks. Use 0 ticks for instant growth.
+- **Directional** supports a starting width and a maximum allocation. Allocation is the current width plus depth minus the starting width. Choose an edge in-game when a milestone makes growth available. [Directional expansion](Directional-expansion)
+- **Chunk Unlocks** starts in one column. Set the cost to open the starting chunk, the base cost of a neighbouring chunk, the total claim limit, and whether a shared corner counts as adjacent. Prices are in spendable FXP, and the limit includes the starting chunk. [Chunk Unlocks](Chunk-Unlocks)
+
+Choose **Apply to Preset** to save the selected mode and its fields, then check the result in **Progression Preview**. Use **Export Preset** to share the settings or **Review** to use them in the new world. Installed Soft and Permanent locks disable Border Editor.
+
+![The Border Editor sets a Classic starting width of 5 blocks, a maximum width of 11, and a 40-tick animation](images/border-editor-classic.png)
+
+![The Border Editor sets a 4 FXP starting chunk price, a 7 FXP neighbour price, a three-chunk limit, and corner adjacency](images/border-editor-chunks.png)
+
 For configuration on dedicated servers, follow the server guide. [Dedicated servers](Dedicated-servers)

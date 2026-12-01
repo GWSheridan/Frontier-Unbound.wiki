@@ -40,6 +40,8 @@ Set `expansionMode` to `CLASSIC`, `DIRECTIONAL`, or `CHUNK` before creating or a
 
 Both prices are positive whole numbers. Difficulty adjusts world stage thresholds. Neighbouring chunks use `chunkRules.cost` as the base price before world upgrade discounts. [Chunk Unlocks](Chunk-Unlocks)
 
+From the alpha.85 source build, **Border Editor** in Modpack Developer setup edits these Overworld settings before world creation. [Edit border rules](World-setup#edit-border-rules)
+
 Set `dimensions.enabled` to `true` before activating a world to enable dimension progression and safe portal travel. Dimension widths, gates, XP pools and reward overrides are set under `dimensions.rules`. [Dimension preset fields and example](Dimension-progression#configure-dimensions)
 
 The alpha.72 source build also accepts individual dimension rules from datapacks. The preset still controls whether Dimension progression is enabled. [Dimension rule datapacks](Dimension-rule-datapacks)

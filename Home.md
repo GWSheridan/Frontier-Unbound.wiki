@@ -64,6 +64,8 @@ The alpha.83 source build adds Progression Editor to Modpack Developer setup. [E
 
 The alpha.84 source build adds Difficulty Editor to Modpack Developer setup. [Edit difficulty presets](World-setup#edit-difficulty-presets)
 
+The alpha.85 source build adds Border Editor for Overworld territory settings. [Edit border rules](World-setup#edit-border-rules)
+
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.
 
 [Installation](Installation) · [World setup](World-setup) · [Getting started with in-game screenshots](Getting-started) · [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks) · [Dashboard and HUD](Dashboard) · [Frontier notifications](Notifications) · [Server configuration](Difficulty-and-configuration)
