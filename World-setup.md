@@ -136,4 +136,18 @@ Enabled datapacks supply read-only entries marked **Datapack rule**. Installed S
 
 ![Linked Nether rule with a 24 Overworld FXP entry gate, a 1.5 expansion multiplier, and a 48-block step requiring 100 Overworld FXP](images/dimension-editor-linked-nether.png)
 
+### Edit world challenges
+
+In the [alpha.87 source build](https://github.com/GWSheridan/Frontier-Unbound/tree/cdd965dee8498f530734103cd78a6fa65f76df6c), open **Modpack Developer → Challenge Editor**. Search by name or ID to find a bundled, custom, or datapack challenge.
+
+1. Select a bundled challenge to set its target and shared FXP reward. Set the target to zero to disable it. Workshop Circuit supports up to six distinct workstation types.
+2. To create a custom challenge, choose **Add Challenge**. Enter a unique namespaced ID, display name, and description. Choose **Mine block** or **Defeat entity**, then use **Pick Registry Entry** to select a block or entity type by name or ID. Set a positive target and a reward from zero to 1,000,000 FXP.
+3. Choose **Save Challenge**, then **Apply to Preset**. Choose **Review** to use the draft in a new world, or **Export Preset** to reuse it. Use **Cancel** in the catalogue to discard pending changes.
+
+Datapack entries are read-only. Datapack and preset definitions share the limit of 64 custom challenges. Installed Soft and Permanent locks allow inspection. Custom challenges track eligible player activity in unlocked Overworld territory and pay a one-time reward into the shared FXP balance. Find active goals under **M → World Challenges**. [World Challenges](World-Challenges) · [Datapack definitions](World-challenge-datapacks)
+
+![Creating Tuff Collection with a target of 3 natural tuff blocks and a reward of 30 shared FXP](images/challenge-editor-custom.png)
+
+![The World Challenges screen shows the completed Tuff Collection and Zombie Patrol goals in the new world](images/challenge-editor-complete.png)
+
 For configuration on dedicated servers, follow the server guide. [Dedicated servers](Dedicated-servers)

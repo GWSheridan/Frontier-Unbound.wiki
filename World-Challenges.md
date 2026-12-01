@@ -142,6 +142,8 @@ For Signal Fires, place a lit campfire on hay or place hay beneath a lit campfir
 
 ## Configure a world preset
 
+From alpha.87, **Modpack Developer → Challenge Editor** edits bundled targets and rewards and creates custom mining or combat goals. [Challenge Editor walkthrough](World-setup#edit-world-challenges)
+
 Use `worldChallenges` in a modpack preset or in `config/frontierunbound.json` before creating or activating the world. Each overridden challenge takes a whole-number `target` and `xp`. Set `target` to `0` to disable the challenge, or set `xp` to `0` to keep the goal without a bonus. Omitted IDs keep their bundled values.
 
 ```json

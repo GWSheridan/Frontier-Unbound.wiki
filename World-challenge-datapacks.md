@@ -37,6 +37,8 @@ Placement checks rely on the world's saved records. A block placed before Fronti
 
 ## Validate and save
 
+From alpha.87, view enabled pack definitions in **Modpack Developer → Challenge Editor**. Entries marked **Datapack** are read-only. [Inspect challenges in world setup](World-setup#edit-world-challenges)
+
 Use `/reload` and then `/frontier admin validate` to check pack changes before activation. Frontier reports malformed definitions, unknown registry entries, and conflicts with an imported preset. Singleplayer world setup checks the same inputs.
 
 Frontier saves the definitions and counters with the active world. Pack edits and removal change what future activations load. Existing goals and earned rewards persist after reload and restart. Use matching Frontier Unbound builds on the client and server to view the custom challenge list. [Commands and backups](Commands-and-backups)

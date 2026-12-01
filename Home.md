@@ -68,6 +68,8 @@ The alpha.85 source build adds Border Editor for Overworld territory settings. [
 
 The alpha.86 source build adds Dimension Editor for entry gates, FXP modes, and territory steps. [Edit dimension rules](World-setup#edit-dimension-rules)
 
+The alpha.87 source build adds Challenge Editor for bundled targets and rewards, plus custom Overworld goals. [Edit world challenges](World-setup#edit-world-challenges)
+
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.
 
 [Installation](Installation) · [World setup](World-setup) · [Getting started with in-game screenshots](Getting-started) · [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks) · [Dashboard and HUD](Dashboard) · [Frontier notifications](Notifications) · [Server configuration](Difficulty-and-configuration)

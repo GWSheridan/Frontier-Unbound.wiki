@@ -58,6 +58,8 @@ From alpha.68, datapacks can override base mining FXP for specific block IDs. Th
 
 Use `worldChallenges` to set shared challenge targets and one-time FXP rewards before activating a world. [Challenge IDs and preset example](World-Challenges#configure-a-world-preset)
 
+From the alpha.87 source build, **Challenge Editor** manages bundled and custom rules in Modpack Developer setup. [Edit world challenges](World-setup#edit-world-challenges)
+
 From alpha.71, datapacks can add shared goals alongside those preset rules for the bundled challenges. [World challenge datapacks](World-challenge-datapacks)
 
 ## Advancement rewards
