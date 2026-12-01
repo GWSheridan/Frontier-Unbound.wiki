@@ -56,6 +56,8 @@ The alpha.79 source build adds Progression Preview to Modpack Developer setup. [
 
 The alpha.80 source build adds read-only diagnostics for saved progression and activation settings. [Frontier diagnostics](Commands-and-backups#frontier-diagnostics)
 
+The alpha.81 source build adds Registry Browser to Modpack Developer setup. [Browse registries](World-setup#browse-registries)
+
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.
 
 [Installation](Installation) · [World setup](World-setup) · [Getting started with in-game screenshots](Getting-started) · [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks) · [Dashboard and HUD](Dashboard) · [Frontier notifications](Notifications) · [Server configuration](Difficulty-and-configuration)

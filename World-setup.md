@@ -52,4 +52,16 @@ Enter a simulated total in **Simulated earned FXP** or step between thresholds w
 
 ![Chunk Unlocks preview at 2 FXP shows that the starting chunk is affordable and the next Trailblazer milestone is at 3 FXP](images/progression-preview-chunks.png)
 
+### Browse registries
+
+In the [alpha.81 source build](https://github.com/GWSheridan/Frontier-Unbound/tree/19e9dbce4c7733f74f4895efe2afa34d56b0be76), open **Modpack Developer → Registry Browser**. To include entries from a datapack, enable it under **More → Data Packs** before opening Frontier setup.
+
+Choose a category and search by name or namespaced ID. Sort by **ID** or **Name**, then select a result to copy its full ID. The browser covers blocks, items, entities, bosses, biomes, structures, dimensions, advancements, recipes, and tags.
+
+**Tags** shows the owning registry beside each readable name and copies the ID with its leading `#`. **Bosses** includes the Ender Dragon, Wither, Frontier Guardian, and entities listed by enabled packs in `#c:bosses` or `#minecraft:bosses`.
+
+![Registry Browser finds Frontier Nexus blocks by name and copies the Advanced Nexus ID](images/registry-browser-blocks.png)
+
+![Registry Browser shows block and item tags supplied by an enabled example datapack](images/registry-browser-tags.png)
+
 For configuration on dedicated servers, follow the server guide. [Dedicated servers](Dedicated-servers)
