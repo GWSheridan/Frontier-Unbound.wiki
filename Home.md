@@ -52,6 +52,8 @@ The alpha.77 source build adds optional Roughly Enough Items guide pages for all
 
 The alpha.78 source build adds optional EMI Port Forward support on Fabric, Forge, and NeoForge. [EMI Port Forward integration](EMI-Port-Forward-integration)
 
+The alpha.79 source build adds Progression Preview to Modpack Developer setup. [Preview progression](World-setup#preview-progression)
+
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.
 
 [Installation](Installation) · [World setup](World-setup) · [Getting started with in-game screenshots](Getting-started) · [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks) · [Dashboard and HUD](Dashboard) · [Frontier notifications](Notifications) · [Server configuration](Difficulty-and-configuration)

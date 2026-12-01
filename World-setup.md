@@ -36,8 +36,20 @@ Choose **Advancement Rewards…** to search loaded advancement names or IDs and 
 
 Choose **Export Preset** to save the displayed world configuration under `config/frontierunbound-presets`. Choose **Review** to use it in the new world. The game stores the chosen settings with that world.
 
-![Modpack Developer setup shows the Advancement Rewards button and the location of the exported preset](images/setup-presets.png)
-
 If the installed `config/frontierunbound.json` uses Soft or Permanent lock, the pack controls difficulty, progression, expansion mode, and advancement rewards. The Casual Player controls and imported presets can still set the starting width within the installed maximum and turn the starter kit on or off.
+
+### Preview progression
+
+In the [alpha.79 source build](https://github.com/GWSheridan/Frontier-Unbound/tree/27c076ee8b01aeec395da32eb268e8a4f6a3f5c5), choose **Progression Preview** in **Modpack Developer** setup after importing your preset. You can also preview the defaults. Any campaign or difficulty definitions loaded from enabled datapacks are included in the preview.
+
+Enter a simulated total in **Simulated earned FXP** or step between thresholds with **Previous milestone** and **Next milestone**. The preview starts at zero and shows the stage, milestone, and next FXP threshold for the effective preset. Choose **Back** to return to the preset.
+
+- **Classic** shows the projected Overworld border size.
+- **Directional** shows the edge growth you could allocate. Choose which edges to grow after creating the world.
+- **Chunk Unlocks** shows the starting chunk cost and whether the simulated balance covers it. The preview assumes you start with zero FXP and spend nothing before that purchase.
+
+![Classic preview at 160 FXP shows Survival, a 16 × 16 border, and the next milestone at 320 FXP](images/progression-preview-classic.png)
+
+![Chunk Unlocks preview at 2 FXP shows that the starting chunk is affordable and the next Trailblazer milestone is at 3 FXP](images/progression-preview-chunks.png)
 
 For configuration on dedicated servers, follow the server guide. [Dedicated servers](Dedicated-servers)
