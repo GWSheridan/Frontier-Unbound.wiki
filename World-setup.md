@@ -120,4 +120,20 @@ Choose **Apply to Preset** to save the selected mode and its fields, then check 
 
 ![The Border Editor sets a 4 FXP starting chunk price, a 7 FXP neighbour price, a three-chunk limit, and corner adjacency](images/border-editor-chunks.png)
 
+### Edit dimension rules
+
+In the [alpha.86 source build](https://github.com/GWSheridan/Frontier-Unbound/tree/d1c2a63d3672299d76851666981a428d8b0421eb), open **Modpack Developer → Dimension Editor**. Turn on **Dimension progression**, then search for a dimension by name or ID. Use the main campaign and Border Editor for the Overworld.
+
+1. Select a dimension. Set the **Entry gate** in earned Overworld FXP and the **Expansion multiplier** that applies alongside world difficulty. Select **Independent** for local FXP, **Shared** for Overworld FXP, or **Linked** for local FXP with additional Overworld gates on expansion steps.
+2. Open the first step to set the starting width. Use **Add Step** or select an existing step to set its base FXP and width. In Linked mode, also set the Overworld FXP required for that step. Base FXP and widths must increase. Linked Overworld gates must stay the same or increase. The Nether needs a starting width of at least 16 blocks, and the End needs at least 256.
+3. Choose **Save Rule**, then **Apply to Preset**. Choose **Review** to create the world or **Export Preset** to reuse the settings. Use **Cancel** in the catalogue to discard edits since opening the editor.
+
+The **Fallback for modded dimensions** entry applies to registered modded dimensions without their own rule. Select one of those dimensions to create its own rule using the fallback as a starting point. Saving a change from Linked to another mode clears the Overworld gates on the expansion steps. Existing local FXP reward rules carry forward and can be authored in preset JSON or a datapack.
+
+Enabled datapacks supply read-only entries marked **Datapack rule**. Installed Soft and Permanent locks allow inspection and disable editing. [Dimension rule datapacks](Dimension-rule-datapacks)
+
+![Dimension Editor catalogue with dimension progression enabled and preset rules for the Nether and End](images/dimension-editor-catalogue.png)
+
+![Linked Nether rule with a 24 Overworld FXP entry gate, a 1.5 expansion multiplier, and a 48-block step requiring 100 Overworld FXP](images/dimension-editor-linked-nether.png)
+
 For configuration on dedicated servers, follow the server guide. [Dedicated servers](Dedicated-servers)

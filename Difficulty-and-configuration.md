@@ -44,6 +44,8 @@ From the alpha.85 source build, **Border Editor** in Modpack Developer setup edi
 
 Set `dimensions.enabled` to `true` before activating a world to enable dimension progression and safe portal travel. Dimension widths, gates, XP pools and reward overrides are set under `dimensions.rules`. [Dimension preset fields and example](Dimension-progression#configure-dimensions)
 
+From the alpha.86 source build, **Dimension Editor** in Modpack Developer setup enables this progression and edits entry gates, FXP modes, multipliers, and territory steps. [Edit dimension rules](World-setup#edit-dimension-rules)
+
 The alpha.72 source build also accepts individual dimension rules from datapacks. The preset still controls whether Dimension progression is enabled. [Dimension rule datapacks](Dimension-rule-datapacks)
 
 ## FXP reward rules

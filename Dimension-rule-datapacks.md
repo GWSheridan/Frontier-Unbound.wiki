@@ -20,6 +20,8 @@ Create a JSON file at `data/<namespace>/frontierunbound/dimensions/<path>.json`.
 
 The file supplies the complete rule for its dimension. Unrelated preset rules, including the preset wildcard, carry forward. For matching file paths in several packs, Minecraft's pack priority selects the definition.
 
+From alpha.86, inspect each effective rule in **Modpack Developer → Dimension Editor** after enabling the pack. Pack-controlled entries are read-only and marked **Datapack rule**. [Inspect rules in world setup](World-setup#edit-dimension-rules)
+
 | Field | Effect |
 | --- | --- |
 | `mode` | `INDEPENDENT` uses local FXP. `SHARED` uses Overworld FXP. `LINKED` uses local FXP and can require earned Overworld FXP at each expansion. |
