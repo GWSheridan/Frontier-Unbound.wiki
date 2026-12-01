@@ -60,6 +60,8 @@ The alpha.81 source build adds Registry Browser to Modpack Developer setup. [Bro
 
 The alpha.82 source build adds an FXP Rule Editor for world presets. [Edit FXP rules](World-setup#edit-fxp-rules)
 
+The alpha.83 source build adds Progression Editor to Modpack Developer setup. [Edit progression milestones](World-setup#edit-progression-milestones)
+
 Use `/frontier stats` in an active world to see your progress. In a fresh Origins world, mine the block beneath the starting column to earn the first expansion. Existing worlds require administrator opt-in because activation restricts access to land outside the starting territory.
 
 [Installation](Installation) · [World setup](World-setup) · [Getting started with in-game screenshots](Getting-started) · [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks) · [Dashboard and HUD](Dashboard) · [Frontier notifications](Notifications) · [Server configuration](Difficulty-and-configuration)

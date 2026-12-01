@@ -16,6 +16,8 @@ The [0.1.0-alpha.69 source build](https://github.com/GWSheridan/Frontier-Unbound
 
 Put an ordered JSON array at `data/frontierunbound/progression_stages.json` in the datapack. Minecraft uses the highest-priority enabled pack that supplies the file. The pack's array replaces the milestone list from the world's activation preset. The preset still supplies difficulty, territory limits, expansion mode, and other settings.
 
+The alpha.83 source build also lets you edit the milestone list in a world preset through **Progression Editor**. An enabled campaign datapack supplies the milestones shown in Progression Preview. [Edit progression milestones](World-setup#edit-progression-milestones)
+
 ```json
 [
   {"xp": 0, "width": 1, "stage": "trailhead", "name": "Trailhead"},

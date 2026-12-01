@@ -78,4 +78,18 @@ The editor changes the preset’s main `rewards` list. Dimension-specific overri
 
 ![The ordered FXP rule list shows the stone override followed by a rule for the Basic Nexus](images/fxp-rule-order.png)
 
+### Edit progression milestones
+
+In the [alpha.83 source build](https://github.com/GWSheridan/Frontier-Unbound/tree/46f78d924110dd1da13be829740344207e0798fb), open **Modpack Developer → Progression Editor**. Search by stage name, stage ID, or base FXP. The list shows base and difficulty-adjusted FXP alongside the configured territory width.
+
+1. Select an existing milestone or choose **Add Milestone**. Enter its **Base FXP** and **Territory width**. Give a named stage a unique ID and display name, or leave both stage fields blank for a territory expansion.
+2. Choose **Save Milestone**. The editor orders milestones by base FXP and validates the whole campaign. FXP and widths must increase. The first and last milestones must be named stages, and the first stage uses 0 FXP and width 1.
+3. Choose **Apply to Preset**, then use **Progression Preview** to check the result at the selected difficulty. Choose **Export Preset** to share the JSON or **Review** to use it in the new world.
+
+Soft and Permanent locks on the installed server preset disable this editor. When an enabled campaign datapack supplies the milestones, **Progression Preview** shows that campaign. [Campaign datapacks](Campaign-datapacks)
+
+![The milestone form sets Quartz Trail to 12 base FXP and 6 blocks of territory width](images/progression-editor-milestone.png)
+
+![The ordered campaign shows Quartz Trail between existing milestones with a 24 FXP requirement at Hard difficulty](images/progression-editor-ordered.png)
+
 For configuration on dedicated servers, follow the server guide. [Dedicated servers](Dedicated-servers)
