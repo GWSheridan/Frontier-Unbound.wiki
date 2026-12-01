@@ -27,6 +27,8 @@ The display name must be 1–48 characters. The multiplier must be a JSON number
 
 Up to 32 named presets can be available in a world. Pack priority selects the file when several packs define the same ID. Enabled pack definitions take precedence over matching preset definitions at activation. The seven built-in difficulties and manual **Custom** remain available. Named presets follow the Custom rules for [difficulty mastery](Advancements#difficulty-mastery).
 
+From the alpha.84 source build, **Difficulty Editor** can create named definitions in a world preset and displays definitions from enabled datapacks as read-only. [Edit difficulty presets](World-setup#edit-difficulty-presets)
+
 ## Select and validate on a server
 
 Enable the datapack before Frontier activation. Add this field to `config/frontierunbound.json` to choose Trailblazer at activation.

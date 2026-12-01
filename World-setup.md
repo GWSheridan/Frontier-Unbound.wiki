@@ -92,4 +92,18 @@ Soft and Permanent locks on the installed server preset disable this editor. Whe
 
 ![The ordered campaign shows Quartz Trail between existing milestones with a 24 FXP requirement at Hard difficulty](images/progression-editor-ordered.png)
 
+### Edit difficulty presets
+
+In the [alpha.84 source build](https://github.com/GWSheridan/Frontier-Unbound/tree/9a07b9e202ae63ea66104967bffc5db5a4152ce0), open **Modpack Developer → Difficulty Editor**.
+
+1. Choose **Add Preset** and enter a namespaced ID, a display name, and an FXP multiplier. The multiplier accepts 0.001 to 10,000 with up to six decimal places. Select an existing named preset to update its name or multiplier.
+2. Use the **Difficulty** selector to choose the difficulty for the world. The editor shows the first milestone requirement for that choice. To remove the selected named preset, choose another difficulty first.
+3. Choose **Apply to Preset**, then **Progression Preview** to check the rest of the campaign. Use **Export Preset** to share the named definitions and selected difficulty, or **Review** to use them in the new world.
+
+Enabled datapacks supply read-only entries marked **Datapack**. Installed Soft and Permanent locks disable editing. [Difficulty preset datapacks](Difficulty-preset-datapacks)
+
+![The Difficulty Editor form sets Pathfinder to a 2.5× FXP multiplier](images/difficulty-editor-preset.png)
+
+![With Pathfinder selected, the Difficulty Editor shows a 5 FXP first milestone and marks Trailblazer as a datapack preset](images/difficulty-editor-selection.png)
+
 For configuration on dedicated servers, follow the server guide. [Dedicated servers](Dedicated-servers)
