@@ -6,6 +6,8 @@ For a fresh world, put any [server settings](Difficulty-and-configuration) in `c
 
 An existing world stays inactive until an administrator confirms activation. Test activation on a copy, since a narrow starting border can block access to players' bases. Choose a suitable `startingWidth` for Classic or Directional. Chunk Unlocks begins in a single column. Have online players gather within the starting territory before running `/frontier admin activate confirm`.
 
+From the alpha.80 source build, run `frontier admin debug` in the server console to compare the world's saved settings with the settings used for activation. The report identifies an unreadable save and invalid settings inputs. [Frontier diagnostics](Commands-and-backups#frontier-diagnostics)
+
 To use custom stages in alpha.69, enable a campaign datapack before activation. `/frontier admin validate` checks the selected campaign. Active worlds retain their saved stages after a reload. [Campaign datapacks](Campaign-datapacks#activate-and-validate)
 
 Frontier XP is cooperative. Everyone contributes to the same world milestone, and `/frontier leaderboard` shows individual contributions. Frontier territory applies in the Overworld. Directional and Chunk Unlocks require a compatible Frontier Unbound client on every connection. [Directional expansion](Directional-expansion) · [Chunk Unlocks](Chunk-Unlocks)

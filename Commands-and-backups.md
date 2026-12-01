@@ -24,6 +24,7 @@
 | `/frontier admin activate` | Explains activation for an existing world. |
 | `/frontier admin activate confirm` | Activates Frontier after checking the starting column and online player positions. |
 | `/frontier admin validate` | Validates the settings file and enabled campaign, upgrade, challenge, dimension, advancement reward, and difficulty preset datapacks for future activations. [Campaign datapacks](Campaign-datapacks#activate-and-validate) [Nexus upgrade datapacks](Nexus-upgrade-datapacks#validate-and-save) [World challenge datapacks](World-challenge-datapacks#validate-and-save) [Dimension rule datapacks](Dimension-rule-datapacks#validate-and-save) [Advancement reward datapacks](Advancement-reward-datapacks#validate-and-save) [Difficulty preset datapacks](Difficulty-preset-datapacks#select-and-validate-on-a-server) |
+| `/frontier admin debug` | Reports progression status, saved settings, and the settings this world would use for activation. [Frontier diagnostics](#frontier-diagnostics) |
 | `/frontier admin rewards` | Shows the active datapack block reward count and details of a rejected reload in alpha.68. [Block reward datapacks](Block-reward-datapacks#check-a-reload) |
 | `/frontier admin export` | Exports the active settings snapshot into the world directory. |
 | `/frontier admin backup` | Creates a timestamped progression backup. |
@@ -41,3 +42,14 @@ Use **Dashboard → Chunk Map** to preview and confirm a neighbouring chunk. On 
 Use **Frontier Nexus → World Upgrades** to review purchases. The owner or a server administrator can use `/frontier upgrade <id> <quotedCost>` with the current upgrade price. For example, `/frontier upgrade nether_wayfinding 90` uses the default price for Nether Wayfinding in a world with a managed Nether. For an in-game purchase above Basic, first open a Nexus of the required tier or higher and stay within use range. The server console can purchase at any tier and still checks the price, balance, prerequisites, and territory rules. [World Upgrades](Frontier-Nexus#buy-world-upgrades)
 
 The main progression file is `data/frontierunbound/progression.json` inside the world directory. Difficulty history and advancement FXP claims are part of that progression file. Back up the full world to preserve player advancement screens alongside the Frontier ledger. Export writes a settings preset for future activation. Backup writes a progression snapshot with the world’s recorded history. Keep full world backups as well as Frontier snapshots. If a progression file cannot be read, preserve it and inspect the server log before repairing a copy.
+
+## Frontier diagnostics
+
+In the [alpha.80 source build](https://github.com/GWSheridan/Frontier-Unbound/tree/78a4c7b12b928f4196fee945a350cc647f03ddfb), run `/frontier admin debug` in game or `frontier admin debug` in the server console. This read-only report requires administrative command permission.
+
+- **World progression** shows whether the world is active, inactive, or has an unreadable save. Active worlds show their saved difficulty, expansion mode, and difficulty lock. If the latest progression write failed, check the server log for details.
+- **Activation settings** checks the settings Frontier would use to activate this world. It applies the server preset, world setup preset, and enabled Frontier settings datapacks. Invalid inputs identify the source of the error. A valid result covers the settings check. Activation still checks the spawn and online player positions.
+
+![Frontier diagnostics shows saved Normal and Classic settings with a valid Hard and Directional activation preset](images/admin-debug-settings.png)
+
+![Frontier diagnostics identifies an invalid world setup preset while the saved progression is active](images/admin-debug-invalid-preset.png)
